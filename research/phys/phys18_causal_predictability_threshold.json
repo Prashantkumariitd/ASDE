@@ -1,0 +1,101 @@
+{
+  "experiment": "PHYS-18",
+  "results": [
+    {
+      "ell_0": 0.5,
+      "noise_std": 0.0,
+      "corr_SX": 0.5932581790766497,
+      "rms_vs_qm": 0.1507407783272099,
+      "chsh": 2.000444760219972,
+      "status": "CLASSICAL_OR_BORDER"
+    },
+    {
+      "ell_0": 0.5,
+      "noise_std": 0.25,
+      "corr_SX": 0.5255617630329484,
+      "rms_vs_qm": 0.14682428157729427,
+      "chsh": 2.0646766702403156,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "ell_0": 1.0,
+      "noise_std": 0.0,
+      "corr_SX": 0.6396838589072869,
+      "rms_vs_qm": 0.14603263375339884,
+      "chsh": 2.0194365985221205,
+      "status": "CLASSICAL_OR_BORDER"
+    },
+    {
+      "ell_0": 1.0,
+      "noise_std": 0.25,
+      "corr_SX": 0.5967984410962087,
+      "rms_vs_qm": 0.14378862001466275,
+      "chsh": 2.033378659755776,
+      "status": "CLASSICAL_OR_BORDER"
+    },
+    {
+      "ell_0": 2.0,
+      "noise_std": 0.0,
+      "corr_SX": 0.7670380093389341,
+      "rms_vs_qm": 0.14159431046153578,
+      "chsh": 2.04368365634163,
+      "status": "CLASSICAL_OR_BORDER"
+    },
+    {
+      "ell_0": 2.0,
+      "noise_std": 0.25,
+      "corr_SX": 0.7345576137002522,
+      "rms_vs_qm": 0.1455964369337815,
+      "chsh": 2.0463612233095967,
+      "status": "CLASSICAL_OR_BORDER"
+    },
+    {
+      "ell_0": 4.0,
+      "noise_std": 0.0,
+      "corr_SX": 0.9126180191683393,
+      "rms_vs_qm": 0.130622175427064,
+      "chsh": 2.1180779350957093,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "ell_0": 4.0,
+      "noise_std": 0.25,
+      "corr_SX": 0.8819984979326528,
+      "rms_vs_qm": 0.1336317320475588,
+      "chsh": 2.0881250002115537,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "ell_0": 8.0,
+      "noise_std": 0.0,
+      "corr_SX": 0.9752352729337526,
+      "rms_vs_qm": 0.09200739413803549,
+      "chsh": 2.311485592125795,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "ell_0": 8.0,
+      "noise_std": 0.25,
+      "corr_SX": 0.9451666198963073,
+      "rms_vs_qm": 0.11519721262463618,
+      "chsh": 2.198154232279247,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "ell_0": 16.0,
+      "noise_std": 0.0,
+      "corr_SX": 0.9935543220651252,
+      "rms_vs_qm": 0.0547065039207105,
+      "chsh": 2.5950967208776743,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "ell_0": 16.0,
+      "noise_std": 0.25,
+      "corr_SX": 0.9639229698133914,
+      "rms_vs_qm": 0.10229141079099198,
+      "chsh": 2.2463518489325454,
+      "status": "VIOLATES_BELL"
+    }
+  ]
+}
