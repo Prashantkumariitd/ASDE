@@ -1,0 +1,42 @@
+{
+  "audit": "Planck PR3 SMICA & Planck PR4 NPIPE Lensing x Quaia G20.0 Quasar Catalog",
+  "catalog": "quaia_G20.0.fits (Storey-Fisher et al. 2024, Zenodo 10403370)",
+  "tests": {
+    "smica_lowl_z3_density": {
+      "cmb_map": "COM_CMB_IQU-smica_2048_R3.00_full.fits",
+      "multipoles": "2 <= l <= 30",
+      "mask": "|b| >= 20 deg",
+      "quasar_cut": "redshift_quaia > 3.0",
+      "n_quasars": 18874,
+      "pearson_r": 0.00756,
+      "z_score": 0.92,
+      "p_value": 0.3460
+    },
+    "smica_lowl_color_bit_X": {
+      "cmb_map": "COM_CMB_IQU-smica_2048_R3.00_full.fits",
+      "multipoles": "2 <= l <= 30",
+      "mask": "|b| >= 30 deg",
+      "setting_bit": "X = (phot_bp_mean_mag - phot_rp_mean_mag > median)",
+      "n_quasars": 530364,
+      "pearson_r": -0.017058,
+      "z_score": -0.98,
+      "p_value": 0.3310
+    },
+    "planck_pr4_lensing_quaia": {
+      "lensing_map": "PR42018like_klm_dat_MV.fits (carronj/planck_PR4_lensing)",
+      "multipoles": "8 <= l <= 400",
+      "mask": "PR4 lensing mask AND |b| >= 30 deg",
+      "n_quasars": 512710,
+      "positive_control_density": {
+        "pearson_r": 0.02352,
+        "z_score": 14.28
+      },
+      "dark_sector_color_bit_X": {
+        "pearson_r": 0.001452,
+        "z_score": 0.97,
+        "p_value": 0.3000,
+        "upper_bound_95cl": 0.003
+      }
+    }
+  }
+}

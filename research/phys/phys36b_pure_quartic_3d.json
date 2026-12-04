@@ -1,0 +1,21 @@
+{
+  "experiment": "PHYS-36 / PHYS-36B",
+  "description": "Pure quartic 3+1D Mexican-hat Goldstone coupling (g2 = 0, no tanh clamp) + 5-sigma CMB-S4 x Cosmic Bell sample size blueprint",
+  "g2": 0.0,
+  "runs": [
+    {"g1": 1.8, "cont_rms": 0.05027, "chsh": 2.65110, "q1_delta": 0.06178, "q1_status": "Q1_FEASIBLE"},
+    {"g1": 2.0, "cont_rms": 0.04283, "chsh": 2.71892, "q1_delta": 0.03789, "q1_status": "Q1_FEASIBLE"},
+    {"g1": 2.2, "cont_rms": 0.03794, "chsh": 2.78535, "q1_delta": 0.01448, "q1_status": "Q1_FEASIBLE"},
+    {"g1": 2.3, "cont_rms": 0.03671, "chsh": 2.81801, "q1_delta": 0.002972, "q1_status": "Q1_FEASIBLE"},
+    {"g1": 2.4, "cont_rms": 0.03639, "chsh": 2.85027, "q1_delta": -0.008403, "q1_status": "Q1_INFEASIBLE"},
+    {"g1": 2.5, "cont_rms": 0.03850, "chsh": 2.85043, "q1_delta": -0.008038, "q1_status": "Q1_INFEASIBLE"},
+    {"g1": 2.8, "cont_rms": 0.04223, "chsh": 2.83122, "q1_delta": -0.001419, "q1_status": "Q1_INFEASIBLE"},
+    {"g1": 3.1, "cont_rms": 0.05316, "chsh": 2.99607, "q1_delta": -0.05964, "q1_status": "Q1_INFEASIBLE"}
+  ],
+  "cmb_s4_blueprint_5sigma": [
+    {"alpha": 0.10, "rho_T_X": 0.0620, "n_patches_min": 6504},
+    {"alpha": 0.05, "rho_T_X": 0.0310, "n_patches_min": 26015},
+    {"alpha": 0.03, "rho_T_X": 0.0186, "n_patches_min": 72263},
+    {"alpha": 0.01, "rho_T_X": 0.0062, "n_patches_min": 650365}
+  ]
+}
