@@ -1,0 +1,11 @@
+{
+  "experiment": "PHYS-37",
+  "description": "Complete mediator-derived 3+1D effective action V_eff = -0.5 * [alpha1*u + alpha2*(E1.E2)]^2 including the u^2 self-term",
+  "runs": [
+    {"alpha1": 0.5, "alpha2": 4.40, "g1_eff": 2.20, "cont_rms": 0.03688, "chsh": 2.81424, "q1_delta": 0.004296, "q1_status": "Q1_FEASIBLE"},
+    {"alpha1": 0.8, "alpha2": 2.75, "g1_eff": 2.20, "cont_rms": 0.03665, "chsh": 2.85974, "q1_delta": -0.01175, "q1_status": "Q1_INFEASIBLE"},
+    {"alpha1": 1.0, "alpha2": 2.20, "g1_eff": 2.20, "cont_rms": 0.03803, "chsh": 2.90213, "q1_delta": -0.02670, "q1_status": "Q1_INFEASIBLE"},
+    {"alpha1": 1.2, "alpha2": 1.85, "g1_eff": 2.22, "cont_rms": 0.04215, "chsh": 2.96061, "q1_delta": -0.04734, "q1_status": "Q1_INFEASIBLE"},
+    {"alpha1": 1.5, "alpha2": 1.50, "g1_eff": 2.25, "cont_rms": 0.05419, "chsh": 3.06595, "q1_delta": -0.08453, "q1_status": "Q1_INFEASIBLE"}
+  ]
+}

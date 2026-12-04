@@ -48,9 +48,10 @@ Simulation & Cont. RMS & CHSH $|S|$ & NPA $Q_1$ $\delta^*$ \\
 3+1D PDE + SDE ($g_2=-0.47\,\tanh$) & $0.03649$ & $2.70821$ & $+4.19\times 10^{-2}$ \\
 3+1D Pure Quartic ($g_1=2.0,\,g_2=0$) & $0.04283$ & $2.71892$ & $+3.79\times 10^{-2}$ \\
 3+1D Pure Quartic ($g_1=2.3,\,g_2=0$) & $0.03671$ & $2.81801$ & $+2.97\times 10^{-3}$ \\
+3+1D Mediator Action ($\alpha_1=0.5,\,\alpha_2=4.4$) & $0.03688$ & $2.81424$ & $+4.30\times 10^{-3}$ \\
 \bottomrule
 \end{tabular}
-\caption{Summary of relativistic PDE and unweighted forward Langevin SDE results (\texttt{PHYS-31C}--\texttt{36B}).}
+\caption{Summary of relativistic PDE, forward Langevin SDE, and mediator-derived 3+1D results (\texttt{PHYS-31C}--\texttt{37}).}
 \end{table}
 
 \section{Empirical Bounds: NIST, Hensen, and Planck 2018}
@@ -58,10 +59,10 @@ Simulation & Cont. RMS & CHSH $|S|$ & NPA $Q_1$ $\delta^*$ \\
 \item \textbf{NIST \texttt{19\_45} ($182{,}652{,}095$ trials):} $I(X;Y)=4.787\times 10^{-9}$~bits, Eberhard $J=+1.103\times 10^{-5}$ ($2.42\sigma$), minimum Hall $M=3.71\times 10^{-5}$.
 \item \textbf{Hensen et al.\ (2015) ($245$ trials):} $\mathrm{CHSH}=2.4225\pm 0.2038$ ($p=0.0392$), minimum Hall $M=0.1408$, $Q_1$ $\delta^*=+0.1306$.
 \item \textbf{Planck 2018 PR3:} Low-$\ell$ ($\ell=2$--$30$) likelihood excludes Valentini suppression at $k_Q=10^{-3}\,\mathrm{Mpc}^{-1}$ ($\Delta\chi^2=+40.28$), while $k_Q=2\times 10^{-4}\,\mathrm{Mpc}^{-1}$ remains allowed ($\Delta\chi^2=-1.69$). On the Galactic-cut SMICA map ($|b|\ge 20^\circ$), $\mathrm{corr}(15^\circ\text{--}35^\circ)=-0.00971$ ($n=1781$), excluding standard curvature perturbations ($\alpha=1.0$) as the common-cause field and requiring $\alpha\lesssim 0.10$.
-\item \textbf{Planck PR3/PR4 $\times$ Quaia All-Sky Quasar Audit:} Cross-correlating SMICA $T$ ($\ell\le 30$) against $530{,}364$ Quaia quasars ($|b|\ge 30^\circ$) using a Cosmic-Bell-style color bit $X=(\mathrm{BP}-\mathrm{RP}>\mathrm{median})$ yields $r=-0.017058$ ($-0.98\sigma$, $p=0.3310$). Using Planck PR4 NPIPE lensing convergence $\kappa$ ($8\le\ell\le 400$) on $512{,}710$ quasars, the positive control recovers quasar clustering at $+14.28\sigma$ ($r=0.02352$), while the color bit yields $r(\kappa,X)=+0.001452$ ($+0.97\sigma$, $p=0.3000$), bounding linear static-color cosmic coupling to $<0.3\%$ (95\% CL).
+\item \textbf{Planck PR3/PR4 $\times$ Quaia All-Sky Quasar Audit:} Cross-correlating SMICA $T$ ($\ell\le 30$) against $530{,}364$ Quaia quasars ($|b|\ge 30^\circ$) using a Cosmic-Bell-style color bit $X=(\mathrm{BP}-\mathrm{RP}>\mathrm{median})$ yields $r=-0.017058$ ($-0.98\sigma$, $p=0.3310$). Using Planck PR4 NPIPE lensing convergence $\kappa$ ($8\le\ell\le 400$) on $512{,}710$ quasars, the positive control recovers quasar clustering at $+14.28\sigma$ ($r=0.02352$), while the color bit yields $r(\kappa,X)=+0.001452$ ($+0.97\sigma$, $p=0.3000$), bounding linear static-color cosmic coupling to $<0.3\%$ (95\% CL). In SMICA polarization ($2\le\ell\le 60$), $E$-mode correlation is null ($r=-0.018126$, $-1.34\sigma$, $p=0.1450$), and an initial $+2.43\sigma$ $B$-mode excess drops to $+1.07\sigma$ ($r=+0.010357$, $p=0.2860$, $N=326{,}691$) after mask apodization, $|b|\ge 45^\circ$, and $1/\sin|b|$ dust detrending.
 \end{itemize}
 
 \section{Falsifiable Predictions and Limitations}
-Eliminating the ad-hoc $\tanh(8u)$ term via a pure quartic coupling ($g_1\in[2.0,2.3]$, $g_2=0$, \texttt{PHYS-36B}) preserves $Q_1$ feasibility while approaching $3.67\%$ RMS. The model predicts (i) decay of $\mathrm{CHSH}\to 2$ when RNG past cones separate beyond $\ell_{\mathrm{dark}}$, and (ii) a $5\sigma$ CMB-S4 + time-tagged Cosmic Bell correlation requiring $N_{\mathrm{patches}}\ge 6{,}504$ ($\alpha=0.10$) to $\ge 650{,}365$ ($\alpha=0.01$). Key open gaps remain: deriving $V$ from a fundamental action and testing against raw time-tagged Cosmic Bell quasar photon bitstreams.
+Eliminating the ad-hoc $\tanh(8u)$ term via a pure quartic coupling ($g_1\in[2.0,2.3]$, $g_2=0$, \texttt{PHYS-36B}) preserves $Q_1$ feasibility, and integrating out a single heavy scalar mediator $\chi$ with $\mathcal{L}_{\mathrm{med}}=\chi[\alpha_1 u+\alpha_2(\mathbf{E}_1\cdot\mathbf{E}_2)]-\frac{1}{2}\chi^2$ (\texttt{PHYS-37}) reproduces singlet correlations at $\alpha_1=0.5,\,\alpha_2=4.40$ ($3.69\%$ RMS, $\mathrm{CHSH}=2.81424$, $\delta^*=+4.30\times 10^{-3}$) even with the $\alpha_1^2 u^2$ self-term included. The model predicts (i) decay of $\mathrm{CHSH}\to 2$ when RNG past cones separate beyond $\ell_{\mathrm{dark}}$, and (ii) a $5\sigma$ CMB-S4 + time-tagged Cosmic Bell correlation requiring $N_{\mathrm{patches}}\ge 6{,}504$ ($\alpha=0.10$) to $\ge 650{,}365$ ($\alpha=0.01$). The primary remaining empirical gap is testing against raw time-tagged Cosmic Bell quasar photon bitstreams.
 
 \end{document}

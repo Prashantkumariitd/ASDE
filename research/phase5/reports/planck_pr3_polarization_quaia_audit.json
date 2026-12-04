@@ -1,0 +1,18 @@
+{
+  "audit": "Planck PR3 SMICA E-mode & B-mode Polarization x Quaia G20.0 Quasars",
+  "cmb_map": "COM_CMB_IQU-smica_2048_R3.00_full.fits",
+  "multipoles": "2 <= l <= 60",
+  "baseline_b30": {
+    "mask": "|b| >= 30 deg",
+    "n_quasars": 530225,
+    "E_mode": {"pearson_r": -0.018126, "z_score": -1.34, "p_value": 0.1450},
+    "B_mode_unapodized": {"pearson_r": 0.041918, "z_score": 2.43, "p_value": 0.0050, "note": "Confounded by sharp-mask E->B leakage and Galactic dust reddening"}
+  },
+  "dust_and_leakage_kill_test": {
+    "mask": "apodized (30-45 deg) + |b| >= 45 deg",
+    "detrending": "1/sin(|b|) subtracted from BP-RP",
+    "n_quasars": 326691,
+    "n_mocks": 500,
+    "B_mode_clean": {"pearson_r": 0.010357, "z_score": 1.07, "p_value": 0.2860}
+  }
+}
