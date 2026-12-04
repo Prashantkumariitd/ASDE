@@ -1,0 +1,47 @@
+{
+  "experiment": "PHYS-22",
+  "results": [
+    {
+      "L_ir_gpc": 14.0,
+      "corr_3Gpc": 0.3077502872847587,
+      "gz_quadrupole": 0.0,
+      "sigma_superhorizon": 0.0,
+      "cmb_status": "CMB_ALLOWED"
+    },
+    {
+      "L_ir_gpc": 100.0,
+      "corr_3Gpc": 0.4790411123208578,
+      "gz_quadrupole": 1.7202699124766593e-06,
+      "sigma_superhorizon": 7.331913070384813e-05,
+      "cmb_status": "CMB_ALLOWED"
+    },
+    {
+      "L_ir_gpc": 10000.0,
+      "corr_3Gpc": 0.6847477634736707,
+      "gz_quadrupole": 1.7206226044939946e-06,
+      "sigma_superhorizon": 0.00013969270475958916,
+      "cmb_status": "CMB_ALLOWED"
+    },
+    {
+      "L_ir_gpc": 100000000.0,
+      "corr_3Gpc": 0.8430809747944674,
+      "gz_quadrupole": 1.7206153495270484e-06,
+      "sigma_superhorizon": 0.00023588458599311518,
+      "cmb_status": "CMB_ALLOWED"
+    },
+    {
+      "L_ir_gpc": 1e+16,
+      "corr_3Gpc": 0.9407918119480193,
+      "gz_quadrupole": 1.7205829041338184e-06,
+      "sigma_superhorizon": 0.00041755341757046804,
+      "cmb_status": "CMB_ALLOWED"
+    },
+    {
+      "L_ir_gpc": 1e+30,
+      "corr_3Gpc": 0.9841649326873928,
+      "gz_quadrupole": 1.7204685895996163e-06,
+      "sigma_superhorizon": 0.000834586136637494,
+      "cmb_status": "CMB_ALLOWED"
+    }
+  ]
+}
