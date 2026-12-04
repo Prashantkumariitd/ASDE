@@ -1,0 +1,103 @@
+{
+  "experiment": "PHYS-21",
+  "n_s": 0.965,
+  "R_s_gpc": 0.01,
+  "results": [
+    {
+      "L_ir_gpc": 14.0,
+      "d_sx_gpc": 1.0,
+      "corr_SX": 0.4703255670980229,
+      "acc_X": 0.651575,
+      "chsh": 2.1946966482981445,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "L_ir_gpc": 14.0,
+      "d_sx_gpc": 3.0,
+      "corr_SX": 0.30775028674137805,
+      "acc_X": 0.59621,
+      "chsh": 2.125115701475188,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "L_ir_gpc": 14.0,
+      "d_sx_gpc": 6.0,
+      "corr_SX": 0.2034246416184031,
+      "acc_X": 0.564515,
+      "chsh": 2.072644223014798,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "L_ir_gpc": 100.0,
+      "d_sx_gpc": 1.0,
+      "corr_SX": 0.6016922254062724,
+      "acc_X": 0.69894,
+      "chsh": 2.26064900415285,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "L_ir_gpc": 100.0,
+      "d_sx_gpc": 3.0,
+      "corr_SX": 0.4790411120199954,
+      "acc_X": 0.65399,
+      "chsh": 2.2017935841732736,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "L_ir_gpc": 100.0,
+      "d_sx_gpc": 6.0,
+      "corr_SX": 0.3992135287631981,
+      "acc_X": 0.62737,
+      "chsh": 2.16081837083503,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "L_ir_gpc": 10000.0,
+      "d_sx_gpc": 1.0,
+      "corr_SX": 0.75897260497595,
+      "acc_X": 0.764305,
+      "chsh": 2.3575660705300225,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "L_ir_gpc": 10000.0,
+      "d_sx_gpc": 3.0,
+      "corr_SX": 0.6847477632240031,
+      "acc_X": 0.73237,
+      "chsh": 2.3199975949607454,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "L_ir_gpc": 10000.0,
+      "d_sx_gpc": 6.0,
+      "corr_SX": 0.6364238597971693,
+      "acc_X": 0.710245,
+      "chsh": 2.290387525188361,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "L_ir_gpc": 100000000.0,
+      "d_sx_gpc": 1.0,
+      "corr_SX": 0.8800269135599003,
+      "acc_X": 0.826355,
+      "chsh": 2.4787203477661484,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "L_ir_gpc": 100000000.0,
+      "d_sx_gpc": 3.0,
+      "corr_SX": 0.8430809746226997,
+      "acc_X": 0.80493,
+      "chsh": 2.4385498938666075,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "L_ir_gpc": 100000000.0,
+      "d_sx_gpc": 6.0,
+      "corr_SX": 0.8190272802084327,
+      "acc_X": 0.7924,
+      "chsh": 2.417009517666848,
+      "status": "VIOLATES_BELL"
+    }
+  ]
+}
