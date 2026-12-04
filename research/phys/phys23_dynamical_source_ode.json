@@ -1,0 +1,54 @@
+{
+  "experiment": "PHYS-23",
+  "results": [
+    {
+      "tau": 0.0,
+      "chsh_ideal": 2.002573784067802,
+      "chsh_causal": 2.003935741615009,
+      "max_bias": 0.0078714859437751,
+      "status": "CLASSICAL_BOUND"
+    },
+    {
+      "tau": 0.25,
+      "chsh_ideal": 2.1822257240710137,
+      "chsh_causal": 2.142660120214287,
+      "max_bias": 0.00652762298996975,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "tau": 0.5,
+      "chsh_ideal": 2.290475830471953,
+      "chsh_causal": 2.246715654946469,
+      "max_bias": 0.0074828848909409326,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "tau": 1.0,
+      "chsh_ideal": 2.346370232176078,
+      "chsh_causal": 2.3612602155905225,
+      "max_bias": 0.006846043623626811,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "tau": 1.5,
+      "chsh_ideal": 2.2749197104232466,
+      "chsh_causal": 2.3994668345784973,
+      "max_bias": 0.007801305524597994,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "tau": 2.0,
+      "chsh_ideal": 2.1826849737465506,
+      "chsh_causal": 2.4060774079500105,
+      "max_bias": 0.006129597197898424,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "tau": 3.0,
+      "chsh_ideal": 2.0740773354314737,
+      "chsh_causal": 2.4225537440437033,
+      "max_bias": 0.005174335296927241,
+      "status": "VIOLATES_BELL"
+    }
+  ]
+}
