@@ -1,0 +1,21 @@
+{
+  "audit": "NIST 02_54 PureQRNG Vacuum-Memory & Setting-Switch Audit",
+  "dataset": "02_54_CH_pockel_100kHz.run4.afterTimingfix2.dat.compressed.build.hdf5",
+  "repetition_rate_hz": 100000,
+  "trial_spacing_us": 10,
+  "eberhard_J": {
+    "all_trials": {"N": 203681006, "J": 1.392261e-5, "z_sigma": 3.45},
+    "same_settings_t_minus_1": {"N": 50915300, "J": 7.959117e-6, "z_sigma": 0.97},
+    "flip_both_settings_t_minus_1": {"N": 50924406, "J": 1.766010e-5, "z_sigma": 2.20},
+    "difference_z_sigma": -0.85
+  },
+  "alice_fixed_setting_autocorrelation": [
+    {"lag_trials": 1, "lag_us": 10, "r": 7.348022e-5, "z_sigma": 0.74},
+    {"lag_trials": 2, "lag_us": 20, "r": 1.492454e-4, "z_sigma": 1.51},
+    {"lag_trials": 5, "lag_us": 50, "r": 4.015508e-4, "z_sigma": 4.05},
+    {"lag_trials": 10, "lag_us": 100, "r": 2.589544e-4, "z_sigma": 2.61},
+    {"lag_trials": 100, "lag_us": 1000, "r": 4.338100e-4, "z_sigma": 4.38},
+    {"lag_trials": 1000, "lag_us": 10000, "r": 2.364571e-4, "z_sigma": 2.39}
+  ],
+  "interpretation": "No >=10 us setting-switch memory in Eberhard J (Z = -0.85 sigma). Flat +2.4 to +4.4 sigma click-rate autocorrelation from 50 us to 10 ms reflects slow laser-intensity drift rather than sub-millisecond vacuum memory."
+}

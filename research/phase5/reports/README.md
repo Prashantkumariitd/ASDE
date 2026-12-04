@@ -1,0 +1,23 @@
+# Empirical Audits & Database Reports (`Phase 5`)
+
+This directory contains all real-data audits on public Bell-test, CMB, and quasar datasets, as well as the Neon PostgreSQL run inventory.
+
+## Key Empirical Reports
+
+- **NIST Loophole-Free Bell Audits:**
+  - `nist_19_45_empirical_audit.json` & `nist_19_45_deep_dive.json`: $182{,}652{,}095$ trials; setting–setting mutual information $I(X;Y)=4.787\times 10^{-9}$~bits, Eberhard $J=+1.103\times 10^{-5}$ ($+2.42\sigma$), Hall $M=3.71\times 10^{-5}$.
+  - `nist_02_54_vacuum_memory_audit.json`: $203{,}681{,}006$ trials ($100\,\mathrm{kHz}$ / $10\,\mu\text{s}$ spacing); $J=+1.392\times 10^{-5}$ ($+3.45\sigma$), no-switch vs. both-switched difference $Z=-0.85\sigma$ (null $\ge 10\,\mu\text{s}$ setting-switch memory).
+- **Hensen et al. (2015):**
+  - `hensen_2015_empirical_audit.json`: $245$ trials; $\mathrm{CHSH}=2.4225\pm 0.2038$ ($p=0.0392$), Hall $M=0.1408$, $Q_1\,\delta^*=+0.1306$.
+- **Planck 2018 PR3 & Valentini Low-$\ell$ Test:**
+  - `valentini_planck_lowl_test.json`: Tests large-scale suppression $k_Q$ against $\ell=2\text{--}30$ ($\Lambda\mathrm{CDM}\ \chi^2=20.14$). Excludes $k_Q=10^{-3}\,\mathrm{Mpc}^{-1}$ ($\Delta\chi^2=+40.28$); $k_Q=2\times 10^{-4}\,\mathrm{Mpc}^{-1}$ remains allowed ($\Delta\chi^2=-1.69$).
+- **Planck PR3/PR4 $\times$ Quaia All-Sky Quasar Audits (`quaia_G20.0.fits`):**
+  - `planck_pr4_lensing_quaia_audit.json`:
+    - SMICA $T$ ($\ell\le 30$) $\times$ $z>3$ density ($N=18{,}874$): $r=+0.00756$ ($+0.92\sigma$, $p=0.3460$).
+    - SMICA $T$ ($\ell\le 30$) $\times$ color bit $X=(\mathrm{BP}-\mathrm{RP}>\mathrm{med})$ ($N=530{,}364$, $|b|\ge 30^\circ$): $r=-0.017058$ ($-0.98\sigma$, $p=0.3310$).
+    - Planck PR4 NPIPE lensing $\kappa$ ($8\le\ell\le 400$, $N=512{,}710$): positive control $r(\kappa, Q_{\mathrm{density}})=+0.02352$ (**$+14.28\sigma$**); color bit $r(\kappa, X)=+0.001452$ ($+0.97\sigma$, $p=0.3000$, 95% CL upper bound $<0.3\%$).
+  - `planck_pr3_polarization_quaia_audit.json`:
+    - SMICA $E$-mode ($2\le\ell\le 60$, $N=530{,}225$): $r=-0.018126$ ($-1.34\sigma$, $p=0.1450$).
+    - SMICA $B$-mode kill-test (apodized mask, $|b|\ge 45^\circ$, $1/\sin|b|$ dust detrending, $N=326{,}691$, $500$ mocks): $r=+0.010357$ ($+1.07\sigma$, $p=0.2860$).
+- **Neon PostgreSQL & Archive Audits (`PHYS-04*`, `PHYS-05*`):**
+  - `PHYS-04E_NEON_INVENTORY_20261117T060515Z.json` and `PHYS-04F_RECORD_RECONCILIATION_20261117T060708Z.json` snapshot the Neon PostgreSQL table schemas, row counts, and reconciled run records.
