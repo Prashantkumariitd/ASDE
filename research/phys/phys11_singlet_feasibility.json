@@ -1,0 +1,165 @@
+{
+  "experiment": "PHYS-11",
+  "results": [
+    {
+      "ell_0": 0.2,
+      "noise_std": 0.25,
+      "K": 6,
+      "mi_lambda_xy_bits": 0.26761582389530986,
+      "mi_xy_bits": 0.02205813082231444,
+      "singlet_l1_error": 3.7470027081099033e-16,
+      "reconstructed_chsh": 2.8284271247461903,
+      "verdict": "SINGLET_FEASIBLE"
+    },
+    {
+      "ell_0": 0.2,
+      "noise_std": 0.25,
+      "K": 12,
+      "mi_lambda_xy_bits": 0.2804976648046126,
+      "mi_xy_bits": 0.02205612406565513,
+      "singlet_l1_error": 8.881784197001252e-16,
+      "reconstructed_chsh": 2.82842712474619,
+      "verdict": "SINGLET_FEASIBLE"
+    },
+    {
+      "ell_0": 0.2,
+      "noise_std": 0.5,
+      "K": 6,
+      "mi_lambda_xy_bits": 0.22531133678046766,
+      "mi_xy_bits": 0.015801197395790292,
+      "singlet_l1_error": 8.465450562766819e-16,
+      "reconstructed_chsh": 2.82842712474619,
+      "verdict": "SINGLET_FEASIBLE"
+    },
+    {
+      "ell_0": 0.2,
+      "noise_std": 0.5,
+      "K": 12,
+      "mi_lambda_xy_bits": 0.23637169952297132,
+      "mi_xy_bits": 0.015799821391913202,
+      "singlet_l1_error": 3.0531133177191805e-15,
+      "reconstructed_chsh": 2.828427124746191,
+      "verdict": "SINGLET_FEASIBLE"
+    },
+    {
+      "ell_0": 0.5,
+      "noise_std": 0.25,
+      "K": 6,
+      "mi_lambda_xy_bits": 0.2998008656227176,
+      "mi_xy_bits": 0.024512311929149447,
+      "singlet_l1_error": 6.661338147750939e-16,
+      "reconstructed_chsh": 2.8284271247461903,
+      "verdict": "SINGLET_FEASIBLE"
+    },
+    {
+      "ell_0": 0.5,
+      "noise_std": 0.25,
+      "K": 12,
+      "mi_lambda_xy_bits": 0.31401424000834033,
+      "mi_xy_bits": 0.02450986295591031,
+      "singlet_l1_error": 4.579669976578771e-16,
+      "reconstructed_chsh": 2.8284271247461894,
+      "verdict": "SINGLET_FEASIBLE"
+    },
+    {
+      "ell_0": 0.5,
+      "noise_std": 0.5,
+      "K": 6,
+      "mi_lambda_xy_bits": 0.25159478021904713,
+      "mi_xy_bits": 0.017542160245867293,
+      "singlet_l1_error": 1.1102230246251565e-15,
+      "reconstructed_chsh": 2.8284271247461903,
+      "verdict": "SINGLET_FEASIBLE"
+    },
+    {
+      "ell_0": 0.5,
+      "noise_std": 0.5,
+      "K": 12,
+      "mi_lambda_xy_bits": 0.26380903464202765,
+      "mi_xy_bits": 0.017540493843035708,
+      "singlet_l1_error": 8.298917109073045e-15,
+      "reconstructed_chsh": 2.8284271247461894,
+      "verdict": "SINGLET_FEASIBLE"
+    },
+    {
+      "ell_0": 1.0,
+      "noise_std": 0.25,
+      "K": 6,
+      "mi_lambda_xy_bits": 0.3560543190340809,
+      "mi_xy_bits": 0.03126615579121257,
+      "singlet_l1_error": 5.967448757360216e-16,
+      "reconstructed_chsh": 2.82842712474619,
+      "verdict": "SINGLET_FEASIBLE"
+    },
+    {
+      "ell_0": 1.0,
+      "noise_std": 0.25,
+      "K": 12,
+      "mi_lambda_xy_bits": 0.37243533647011995,
+      "mi_xy_bits": 0.031262711058618387,
+      "singlet_l1_error": 8.604228440844963e-16,
+      "reconstructed_chsh": 2.82842712474619,
+      "verdict": "SINGLET_FEASIBLE"
+    },
+    {
+      "ell_0": 1.0,
+      "noise_std": 0.5,
+      "K": 6,
+      "mi_lambda_xy_bits": 0.2973352695425443,
+      "mi_xy_bits": 0.02231522583398591,
+      "singlet_l1_error": 1.3877787807814457e-15,
+      "reconstructed_chsh": 2.8284271247461894,
+      "verdict": "SINGLET_FEASIBLE"
+    },
+    {
+      "ell_0": 1.0,
+      "noise_std": 0.5,
+      "K": 12,
+      "mi_lambda_xy_bits": 0.31146142573587615,
+      "mi_xy_bits": 0.02231290474685675,
+      "singlet_l1_error": 7.632783294297951e-16,
+      "reconstructed_chsh": 2.82842712474619,
+      "verdict": "SINGLET_FEASIBLE"
+    },
+    {
+      "ell_0": 2.0,
+      "noise_std": 0.25,
+      "K": 6,
+      "mi_lambda_xy_bits": 0.5590077113286642,
+      "mi_xy_bits": 0.06400813276398178,
+      "singlet_l1_error": 5.689893001203927e-16,
+      "reconstructed_chsh": 2.8284271247461903,
+      "verdict": "SINGLET_FEASIBLE"
+    },
+    {
+      "ell_0": 2.0,
+      "noise_std": 0.25,
+      "K": 12,
+      "mi_lambda_xy_bits": 0.5815698751244089,
+      "mi_xy_bits": 0.06399989227235892,
+      "singlet_l1_error": 3.191891195797325e-16,
+      "reconstructed_chsh": 2.82842712474619,
+      "verdict": "SINGLET_FEASIBLE"
+    },
+    {
+      "ell_0": 2.0,
+      "noise_std": 0.5,
+      "K": 6,
+      "mi_lambda_xy_bits": 0.4574113458574278,
+      "mi_xy_bits": 0.04506925046025699,
+      "singlet_l1_error": 9.853229343548264e-16,
+      "reconstructed_chsh": 2.828427124746189,
+      "verdict": "SINGLET_FEASIBLE"
+    },
+    {
+      "ell_0": 2.0,
+      "noise_std": 0.5,
+      "K": 12,
+      "mi_lambda_xy_bits": 0.47719920821031286,
+      "mi_xy_bits": 0.0450636125920658,
+      "singlet_l1_error": 4.579669976578771e-16,
+      "reconstructed_chsh": 2.82842712474619,
+      "verdict": "SINGLET_FEASIBLE"
+    }
+  ]
+}
