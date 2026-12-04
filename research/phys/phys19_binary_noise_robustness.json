@@ -1,0 +1,185 @@
+{
+  "experiment": "PHYS-19",
+  "results": [
+    {
+      "ell_0": 0.5,
+      "noise_std": 0.0,
+      "acc_X": 0.7028,
+      "acc_Y": 0.704715,
+      "max_bias": 0.008056629419068739,
+      "chsh": 2.261048258537321,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "ell_0": 0.5,
+      "noise_std": 0.25,
+      "acc_X": 0.677155,
+      "acc_Y": 0.680175,
+      "max_bias": 0.009918410334689225,
+      "chsh": 2.222577690558952,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "ell_0": 0.5,
+      "noise_std": 0.5,
+      "acc_X": 0.634815,
+      "acc_Y": 0.63712,
+      "max_bias": 0.007866543255573571,
+      "chsh": 2.161623047343598,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "ell_0": 0.5,
+      "noise_std": 1.0,
+      "acc_X": 0.581375,
+      "acc_Y": 0.58289,
+      "max_bias": 0.00951439047008317,
+      "chsh": 2.0984719698850824,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "ell_0": 1.0,
+      "noise_std": 0.0,
+      "acc_X": 0.72178,
+      "acc_Y": 0.724435,
+      "max_bias": 0.014604518988013161,
+      "chsh": 2.298274137668617,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "ell_0": 1.0,
+      "noise_std": 0.25,
+      "acc_X": 0.70478,
+      "acc_Y": 0.70715,
+      "max_bias": 0.010491898922730966,
+      "chsh": 2.269893927629532,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "ell_0": 1.0,
+      "noise_std": 0.5,
+      "acc_X": 0.667645,
+      "acc_Y": 0.670725,
+      "max_bias": 0.014428745184885204,
+      "chsh": 2.218253766287018,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "ell_0": 1.0,
+      "noise_std": 1.0,
+      "acc_X": 0.612655,
+      "acc_Y": 0.615675,
+      "max_bias": 0.011863199582912876,
+      "chsh": 2.154064088492217,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "ell_0": 2.0,
+      "noise_std": 0.0,
+      "acc_X": 0.77808,
+      "acc_Y": 0.785205,
+      "max_bias": 0.014194266782534309,
+      "chsh": 2.392942474178184,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "ell_0": 2.0,
+      "noise_std": 0.25,
+      "acc_X": 0.76221,
+      "acc_Y": 0.7682,
+      "max_bias": 0.014828835951024275,
+      "chsh": 2.369692566020885,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "ell_0": 2.0,
+      "noise_std": 0.5,
+      "acc_X": 0.72702,
+      "acc_Y": 0.73247,
+      "max_bias": 0.01309582073502379,
+      "chsh": 2.3092821044369987,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "ell_0": 2.0,
+      "noise_std": 1.0,
+      "acc_X": 0.66328,
+      "acc_Y": 0.66539,
+      "max_bias": 0.012963896239497267,
+      "chsh": 2.2213363562315047,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "ell_0": 4.0,
+      "noise_std": 0.0,
+      "acc_X": 0.865625,
+      "acc_Y": 0.86901,
+      "max_bias": 0.006303082589347681,
+      "chsh": 2.5557423062581632,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "ell_0": 4.0,
+      "noise_std": 0.25,
+      "acc_X": 0.843955,
+      "acc_Y": 0.847185,
+      "max_bias": 0.00744592481407526,
+      "chsh": 2.5108426522338023,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "ell_0": 4.0,
+      "noise_std": 0.5,
+      "acc_X": 0.79877,
+      "acc_Y": 0.79963,
+      "max_bias": 0.01178702113520983,
+      "chsh": 2.4272074171996083,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "ell_0": 4.0,
+      "noise_std": 1.0,
+      "acc_X": 0.71451,
+      "acc_Y": 0.715485,
+      "max_bias": 0.01056083031047074,
+      "chsh": 2.2999852782392756,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "ell_0": 8.0,
+      "noise_std": 0.0,
+      "acc_X": 0.92817,
+      "acc_Y": 0.93096,
+      "max_bias": 0.009772875383947659,
+      "chsh": 2.676927317648842,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "ell_0": 8.0,
+      "noise_std": 0.25,
+      "acc_X": 0.893695,
+      "acc_Y": 0.89548,
+      "max_bias": 0.011528624406083638,
+      "chsh": 2.6056102628168745,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "ell_0": 8.0,
+      "noise_std": 0.5,
+      "acc_X": 0.8345,
+      "acc_Y": 0.83653,
+      "max_bias": 0.014130239169302809,
+      "chsh": 2.491150797148094,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "ell_0": 8.0,
+      "noise_std": 1.0,
+      "acc_X": 0.73941,
+      "acc_Y": 0.740595,
+      "max_bias": 0.0124331818261543,
+      "chsh": 2.3362308207839675,
+      "status": "VIOLATES_BELL"
+    }
+  ]
+}
