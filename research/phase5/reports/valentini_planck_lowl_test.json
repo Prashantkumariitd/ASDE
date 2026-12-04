@@ -1,0 +1,48 @@
+{
+  "experiment": "VALENTINI_PLANCK_LOWL",
+  "chi2_lcdm": 20.13624068396736,
+  "results": [
+    {
+      "k_Q_mpc_inv": 0.0,
+      "l_Q": 0.0,
+      "chi2": 20.13624068396736,
+      "delta_chi2": 0.0,
+      "status": "ALLOWED (<2sig)"
+    },
+    {
+      "k_Q_mpc_inv": 0.0002,
+      "l_Q": 2.774,
+      "chi2": 18.444645403105376,
+      "delta_chi2": -1.6915952808619856,
+      "status": "ALLOWED (<2sig)"
+    },
+    {
+      "k_Q_mpc_inv": 0.0005,
+      "l_Q": 6.9350000000000005,
+      "chi2": 28.1843966566646,
+      "delta_chi2": 8.048155972697238,
+      "status": "TENSION (2-3sig)"
+    },
+    {
+      "k_Q_mpc_inv": 0.001,
+      "l_Q": 13.870000000000001,
+      "chi2": 60.41473217844943,
+      "delta_chi2": 40.27849149448207,
+      "status": "EXCLUDED (>3sig)"
+    },
+    {
+      "k_Q_mpc_inv": 0.002,
+      "l_Q": 27.740000000000002,
+      "chi2": 171.17464078624883,
+      "delta_chi2": 151.03840010228146,
+      "status": "EXCLUDED (>3sig)"
+    },
+    {
+      "k_Q_mpc_inv": 0.005,
+      "l_Q": 69.35000000000001,
+      "chi2": 391.9157470715436,
+      "delta_chi2": 371.77950638757625,
+      "status": "EXCLUDED (>3sig)"
+    }
+  ]
+}
