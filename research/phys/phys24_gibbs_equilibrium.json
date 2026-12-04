@@ -1,0 +1,61 @@
+{
+  "experiment": "PHYS-24",
+  "results": [
+    {
+      "beta": 0.0,
+      "ess_frac": 1.0,
+      "ideal_chsh": 2.001153348271158,
+      "causal_chsh": 1.997103153182865,
+      "cont_rms": 0.15076629557922755,
+      "status": "CLASSICAL_BOUND"
+    },
+    {
+      "beta": 0.5,
+      "ess_frac": 0.9800724220638999,
+      "ideal_chsh": 2.1488586381837687,
+      "causal_chsh": 2.1022771288898867,
+      "cont_rms": 0.15403690851415955,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "beta": 1.0,
+      "ess_frac": 0.9222199684955312,
+      "ideal_chsh": 2.2855167670591565,
+      "causal_chsh": 2.204503962499004,
+      "cont_rms": 0.1632209225406806,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "beta": 2.0,
+      "ess_frac": 0.7374859744163793,
+      "ideal_chsh": 2.5105457090908154,
+      "causal_chsh": 2.388365977722743,
+      "cont_rms": 0.19356829824428623,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "beta": 4.0,
+      "ess_frac": 0.4117947799742481,
+      "ideal_chsh": 2.7203935409920947,
+      "causal_chsh": 2.6199543351153625,
+      "cont_rms": 0.25951702374853325,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "beta": 8.0,
+      "ess_frac": 0.1847433733606402,
+      "ideal_chsh": 2.5796048486608303,
+      "causal_chsh": 2.6719663131814624,
+      "cont_rms": 0.3018945964902986,
+      "status": "VIOLATES_BELL"
+    },
+    {
+      "beta": 12.0,
+      "ess_frac": 0.11844936386471908,
+      "ideal_chsh": 2.3680409138485894,
+      "causal_chsh": 2.601481992511627,
+      "cont_rms": 0.2950910687273228,
+      "status": "VIOLATES_BELL"
+    }
+  ]
+}
