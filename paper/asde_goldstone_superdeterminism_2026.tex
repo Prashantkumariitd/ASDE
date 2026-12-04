@@ -1,0 +1,64 @@
+\documentclass[11pt,twocolumn]{article}
+\usepackage[margin=0.75in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{hyperref}
+
+\title{Causal-Past Goldstone Field Dynamics for Bell Correlations:\\
+Quantum-Feasible 3+1D Simulations and Empirical Bounds from NIST, Hensen, and Planck 2018}
+\author{Prashant Kumar \and ASDE Research Swarm}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We investigate whether a local, relativistically causal, measurement-dependent hidden-variable mechanism can reproduce quantum singlet correlations across continuous measurement angles while remaining consistent with experimental random-number-generator (RNG) independence and Cosmic Microwave Background (CMB) bounds. Using linear/semidefinite programming (NPA $Q_1$), 1+1D and 3+1D relativistic nonlinear Klein--Gordon simulations, and forward-in-time Langevin dynamics on $S^2$, we show that: (1) a single-mode linear Gaussian common-cause field requires setting--setting mutual information $I(X;Y)\ge 6.75\times 10^{-3}$~bits, which is excluded by our audit of $182{,}652{,}095$ NIST Bell trials ($I(X;Y)=4.787\times 10^{-9}$~bits); (2) a two-mode $U(1)$ Mexican-hat Goldstone field ($\lambda_{\mathrm{MH}}=20$) eliminates $I(X;Y)$ and stabilizes radial amplitude blowup; and (3) a parity-symmetric, $SO(3)$-invariant source coupling $V(\boldsymbol{\lambda};\mathbf{E}_1,\mathbf{E}_2)$ evolved via a pure forward-in-time Langevin SDE reproduces $-\cos(\Delta\theta)$ to $3.65\%$ RMS in 3+1D with $\mathrm{CHSH}=2.70821$ and strict NPA $Q_1$ feasibility ($\delta^*=+4.189\times 10^{-2}$). Finally, an analysis of the Planck 2018 SMICA map ($|b|\ge 20^\circ$) rules out identifying this long-range field with standard curvature perturbations ($\alpha=1.0$), constraining any viable common cause to a decoupled dark Goldstone sector ($\alpha \lesssim 0.10$).
+\end{abstract}
+
+\section{Introduction and Scope}
+Bell's theorem excludes local hidden-variable models that satisfy measurement independence. Relaxing measurement independence via a common cause $\Omega$ in the shared causal past $J^-(S)\cap J^-(X)\cap J^-(Y)$ remains logically open, but requires an explicit relativistic field dynamics that avoids ad hoc per-angle optimization, preserves no-signalling, and satisfies empirical bounds. We report a systematic computational and empirical audit conducted within the Autonomous Scientific Discovery Engine (ASDE).
+
+\section{NPA $Q_1$ Audit and Causal-Field Obstructions}
+Previous phenomenological Gaussian common-cause models (\texttt{PHYS-09-08}) yielded exact no-signalling CHSH violations, yet dual-solver SDP audits (SCS and CLARABEL) establish that separations $d\le 2.0$ are strictly $Q_1$-infeasible ($\delta^*\in[-0.330,-0.011]$) even when $\mathrm{CHSH}<2\sqrt{2}$, while $d=4.0$ sits on the $Q_1$ boundary ($\delta^*\approx -7\times 10^{-8}$).
+
+In a 1+1D Lorentz-invariant causal-cone embedding (\texttt{PHYS-10}--\texttt{12}), a single scalar field requires $I(X;Y)\ge 6.75\times 10^{-3}$~bits to reproduce the singlet. Replacing this with two independent fields $(\phi_1,\phi_2)$ eliminates $I(X;Y)$, yet fixed rotationally invariant detector laws on uniform $\boldsymbol{\lambda}$ remain classically bounded ($\mathrm{CHSH}=1.95172\le 2$, \texttt{PHYS-16}).
+
+\section{3+1D Mexican-Hat Goldstone PDE + Forward Langevin SDE}
+We model two independent two-component fields $\mathbf{E}_1,\mathbf{E}_2\in\mathbb{R}^2$ governed by the relativistic Klein--Gordon equation with a Mexican-hat potential:
+\begin{equation}
+\partial_t^2 \mathbf{E}_a - \nabla^2 \mathbf{E}_a + \lambda_{\mathrm{MH}}(\|\mathbf{E}_a\|^2 - 1)\mathbf{E}_a = 0, \quad a\in\{1,2\}.
+\end{equation}
+Unstabilized Gaussian amplitudes ($\lambda_{\mathrm{MH}}=0$) suffer fourth-power Boltzmann blowup ($\mathrm{CHSH}=3.996$, $Q_1$-infeasible, \texttt{PHYS-29}--\texttt{30}). At $\lambda_{\mathrm{MH}}=20$--$50$, the radial mode stabilizes onto the Goldstone circle. At the source $S$, an initially uniform spin $\boldsymbol{\lambda}_0\in S^2$ evolves forward in time under the parity-symmetric tangent-plane Langevin SDE
+\begin{equation}
+d\boldsymbol{\lambda} = -\nabla_{S^2} V(\boldsymbol{\lambda};\mathbf{E}_1,\mathbf{E}_2)\,dt + \sqrt{2}\,d\mathbf{W}_{S^2},
+\end{equation}
+with $V = -(\mathbf{E}_1\cdot\mathbf{E}_2)[3.06\,u - 0.47\,\tanh(8u)]$ and $u=(\mathbf{E}_1\cdot\boldsymbol{\lambda})(\mathbf{E}_2\cdot\boldsymbol{\lambda})$. Spin-1/2 detectors measure $A=\mathrm{sgn}(\mathbf{x}\cdot\boldsymbol{\lambda})$ and $B=-\mathrm{sgn}(\mathbf{y}\cdot\boldsymbol{\lambda})$.
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Simulation & Cont. RMS & CHSH $|S|$ & NPA $Q_1$ $\delta^*$ \\
+\midrule
+1+1D PDE ($dx=0.10$) & $0.0211\pm 0.0018$ & $2.850\pm 0.028$ & --- \\
+1+1D PDE ($dx=0.05$) & $0.0265\pm 0.0023$ & $2.814\pm 0.036$ & $+8.83\times 10^{-3}$ \\
+1+1D Forward SDE & $0.02724$ & $2.77287$ & $+1.96\times 10^{-2}$ \\
+3+1D PDE + SDE & $0.03649$ & $2.70821$ & $+4.19\times 10^{-2}$ \\
+\bottomrule
+\end{tabular}
+\caption{Summary of relativistic PDE and unweighted forward Langevin SDE results (\texttt{PHYS-31C}--\texttt{35}).}
+\end{table}
+
+\section{Empirical Bounds: NIST, Hensen, and Planck 2018}
+\begin{itemize}
+\item \textbf{NIST \texttt{19\_45} ($182{,}652{,}095$ trials):} $I(X;Y)=4.787\times 10^{-9}$~bits, Eberhard $J=+1.103\times 10^{-5}$ ($2.42\sigma$), minimum Hall $M=3.71\times 10^{-5}$.
+\item \textbf{Hensen et al.\ (2015) ($245$ trials):} $\mathrm{CHSH}=2.4225\pm 0.2038$ ($p=0.0392$), minimum Hall $M=0.1408$, $Q_1$ $\delta^*=+0.1306$.
+\item \textbf{Planck 2018 PR3:} Low-$\ell$ ($\ell=2$--$30$) likelihood excludes Valentini suppression at $k_Q=10^{-3}\,\mathrm{Mpc}^{-1}$ ($\Delta\chi^2=+40.28$), while $k_Q=2\times 10^{-4}\,\mathrm{Mpc}^{-1}$ remains allowed ($\Delta\chi^2=-1.69$). On the Galactic-cut SMICA map ($|b|\ge 20^\circ$), $\mathrm{corr}(15^\circ\text{--}35^\circ)=-0.00971$ ($n=1781$), excluding standard curvature perturbations ($\alpha=1.0$) as the common-cause field and requiring $\alpha\lesssim 0.10$.
+\end{itemize}
+
+\section{Falsifiable Predictions and Limitations}
+The model predicts (i) decay of $\mathrm{CHSH}\to 2$ when RNG past cones separate beyond the dark Goldstone correlation length $\ell_{\mathrm{dark}}$, and (ii) non-zero CMB--setting cross-correlation if $\alpha>0.01$ in future CMB-S4 + Cosmic Bell datasets. Key open gaps remain: deriving the source potential $V$ from a fundamental quantum/classical action, and testing against raw Cosmic Bell quasar photon bitstreams.
+
+\end{document}
