@@ -1,0 +1,86 @@
+{
+  "experiment": "PHYS-28",
+  "L_ir_gpc": 100000000.0,
+  "results": [
+    {
+      "rng_type": "Quasar_3Gpc",
+      "alpha": 1.0,
+      "rho_TX": 0.617619235365798,
+      "snr_100": 6.17619235365798,
+      "snr_1000": 19.530835104875393,
+      "verdict": "FALSIFIABLE_N100"
+    },
+    {
+      "rng_type": "Quasar_3Gpc",
+      "alpha": 0.3,
+      "rho_TX": 0.18181942344031188,
+      "snr_100": 1.8181942344031188,
+      "snr_1000": 5.749635009299932,
+      "verdict": "FALSIFIABLE_N1000"
+    },
+    {
+      "rng_type": "Quasar_3Gpc",
+      "alpha": 0.1,
+      "rho_TX": 0.0638754578535848,
+      "snr_100": 0.6387545785358479,
+      "snr_1000": 2.0199193340341806,
+      "verdict": "BELOW_3SIGMA"
+    },
+    {
+      "rng_type": "Quasar_3Gpc",
+      "alpha": 0.03,
+      "rho_TX": 0.015733680295771012,
+      "snr_100": 0.15733680295771013,
+      "snr_1000": 0.4975426571154809,
+      "verdict": "BELOW_3SIGMA"
+    },
+    {
+      "rng_type": "Quasar_3Gpc",
+      "alpha": 0.01,
+      "rho_TX": 0.0054613232983444825,
+      "snr_100": 0.05461323298344482,
+      "snr_1000": 0.17270220661311844,
+      "verdict": "BELOW_3SIGMA"
+    },
+    {
+      "rng_type": "CMB_14Gpc",
+      "alpha": 1.0,
+      "rho_TX": 0.7730853752592939,
+      "snr_100": 7.730853752592939,
+      "snr_1000": 24.447106115853533,
+      "verdict": "FALSIFIABLE_N100"
+    },
+    {
+      "rng_type": "CMB_14Gpc",
+      "alpha": 0.3,
+      "rho_TX": 0.23195294847492592,
+      "snr_100": 2.319529484749259,
+      "snr_1000": 7.334996271724454,
+      "verdict": "FALSIFIABLE_N1000"
+    },
+    {
+      "rng_type": "CMB_14Gpc",
+      "alpha": 0.1,
+      "rho_TX": 0.0799410783659294,
+      "snr_100": 0.799410783659294,
+      "snr_1000": 2.5279588624634823,
+      "verdict": "BELOW_3SIGMA"
+    },
+    {
+      "rng_type": "CMB_14Gpc",
+      "alpha": 0.03,
+      "rho_TX": 0.021234565476429785,
+      "snr_100": 0.21234565476429784,
+      "snr_1000": 0.6714959202949663,
+      "verdict": "BELOW_3SIGMA"
+    },
+    {
+      "rng_type": "CMB_14Gpc",
+      "alpha": 0.01,
+      "rho_TX": 0.0082017576035844,
+      "snr_100": 0.082017576035844,
+      "snr_1000": 0.2593623484393109,
+      "verdict": "BELOW_3SIGMA"
+    }
+  ]
+}
