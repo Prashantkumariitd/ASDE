@@ -1,0 +1,19 @@
+{
+  "audit": "NIST 02_54 PureQRNG Sub-Trial Arrival-Slot Timing Test (20-Block Bootstrap)",
+  "dataset": "02_54_CH_pockel_100kHz.run4.afterTimingfix2.dat.compressed.build.hdf5",
+  "blocks": 20,
+  "bootstrap_resamples": 1000,
+  "alice": {
+    "mean_slot_00": 7.5427,
+    "Z_01_vs_00": -1.59,
+    "Z_10_vs_00": -1.22,
+    "Z_11_vs_00": -1.16
+  },
+  "bob": {
+    "mean_slot_00": 7.4556,
+    "Z_01_vs_00": -1.86,
+    "Z_10_vs_00": -1.87,
+    "Z_11_vs_00": -1.32
+  },
+  "conclusion": "No statistically significant sub-trial arrival-slot timing shift across any setting transition for either Alice or Bob."
+}
