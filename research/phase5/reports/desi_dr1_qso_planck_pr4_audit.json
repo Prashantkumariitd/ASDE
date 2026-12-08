@@ -3,10 +3,16 @@
   "n_quasars_total": 1223391,
   "positive_control_density": {"r": 0.02788, "z_sigma": 3.90},
   "squeezed_bispectrum_proxy_2_15_x_20_120": {"r": -0.03211, "z_sigma": -1.35, "p_value": 0.1880},
-  "weighted_ntile_detrended_2pt_mark": {
+  "weighted_ntile_detrended_b20": {
     "NGC": {"N": 793219, "r": -0.00517, "z_sigma": -0.84, "p_value": 0.4033},
     "SGC": {"N": 430172, "r": -0.02702, "z_sigma": -3.51, "p_value": 0.0033},
     "combined": {"N": 1223391, "r": -0.01373, "z_sigma": -2.86, "p_value": 0.0067}
   },
-  "interpretation": "Squeezed bispectrum is null (p=0.1880). The -2.86 sigma 2-pt redshift-residual correlation is absent in the larger NGC sample (-0.84 sigma, p=0.4033) and isolated to SGC (-3.51 sigma), pointing to regional SGC imaging/dust systematics rather than a universal isotropic common-cause field."
+  "clean_pr4_mask_b30_ntile_cscb_kill_test": {
+    "n_mocks": 500,
+    "NGC": {"N_pix": 23409, "r": -0.00519, "z_sigma": -0.86, "p_value": 0.4140},
+    "SGC": {"N_pix": 15808, "r": -0.02944, "z_sigma": -3.50, "p_value": "<0.002 (0/500)"},
+    "direct_contrast_NGC_minus_SGC": {"diff": 0.02425, "z_sigma": 2.18, "p_value": 0.0240}
+  },
+  "interpretation": "Squeezed bispectrum is null (p=0.1880). After PR4 lensing mask, |b|>=30 deg, and weighted NTILE+csc|b| detrending, NGC remains null (-0.86 sigma) while SGC remains -3.50 sigma (0/500 mocks); however, the direct paired-mock NGC-SGC contrast is modest (+2.18 sigma, p=0.0240) and requires look-elsewhere correction across ~15+ sky splits plus DESI imaging/random-catalog checks before claiming an anomaly."
 }
