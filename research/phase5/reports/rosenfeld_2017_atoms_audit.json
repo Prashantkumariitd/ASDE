@@ -1,0 +1,73 @@
+﻿{
+  "audit": "Rosenfeld et al. (PRL 119, 010402, 2017 / Zenodo 22936124) Entangled-Atom Audit",
+  "runs": {
+    "2016-04-15": {
+      "Psi+": {
+        "N": 5147,
+        "CHSH_S": 2.19766,
+        "S_error": 0.04646,
+        "I_XY_bits": 2.2772e-05,
+        "ns_max_A": 0.02472,
+        "ns_max_B": 0.01003,
+        "min_hall_M": 0.06589,
+        "q1_delta": 0.21753,
+        "q1_status": "Q1_FEASIBLE"
+      },
+      "Psi-": {
+        "N": 5054,
+        "CHSH_S": 2.24619,
+        "S_error": 0.04646,
+        "I_XY_bits": 5.1845e-05,
+        "ns_max_A": 0.02684,
+        "ns_max_B": 0.02445,
+        "min_hall_M": 0.08206,
+        "q1_delta": 0.20172,
+        "q1_status": "Q1_FEASIBLE"
+      },
+      "temporal_checks": {
+        "N_total": 10201,
+        "median_dt_sec": 20.49,
+        "S_same_prev": 2.2622,
+        "S_flip_prev": 2.1966,
+        "Z_same_minus_flip": 0.7,
+        "S_short_dt": 2.2272,
+        "S_long_dt": 2.2159,
+        "Z_short_minus_long_dt": 0.17
+      }
+    },
+    "2016-06-14": {
+      "Psi+": {
+        "N": 5082,
+        "CHSH_S": 2.0488,
+        "S_error": 0.04812,
+        "I_XY_bits": 0.00014664,
+        "ns_max_A": 0.0201,
+        "ns_max_B": 0.02122,
+        "min_hall_M": 0.01627,
+        "q1_delta": 0.26909,
+        "q1_status": "Q1_FEASIBLE"
+      },
+      "Psi-": {
+        "N": 5120,
+        "CHSH_S": 2.14169,
+        "S_error": 0.04698,
+        "I_XY_bits": 0.00027372,
+        "ns_max_A": 0.01971,
+        "ns_max_B": 0.02628,
+        "min_hall_M": 0.04723,
+        "q1_delta": 0.22904,
+        "q1_status": "Q1_FEASIBLE"
+      },
+      "temporal_checks": {
+        "N_total": 10202,
+        "median_dt_sec": 46.26,
+        "S_same_prev": 2.0903,
+        "S_flip_prev": 2.1342,
+        "Z_same_minus_flip": -0.46,
+        "S_short_dt": 2.1132,
+        "S_long_dt": 2.0773,
+        "Z_short_minus_long_dt": 0.53
+      }
+    }
+  }
+}

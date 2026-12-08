@@ -23,5 +23,6 @@ This directory contains all real-data audits on public Bell-test, CMB, and quasa
   - `quasar_optical_polarization_planck_audit.json`: Cross-correlates 355 polarized quasars (`J/A+A/441/915`, Hutsemékers+ 2005) against Planck $Q/U$ (`+0.93 sigma`, `p=0.3435`) and $T, E, B, \kappa$ (all `-1.31` to `+1.33 sigma`).
   - `cosmic_bell_2018_counts_audit.json`: NPA $Q_1$ & Hall $M$ audit on Cosmic Bell 2018 Pair 1 (`N=17,633`, `S=2.6457`, `M>=0.2152`, `Q1_FEASIBLE`) and Pair 2 (`N=12,420`, `S=2.6281`, `M>=0.2094`, `Q1_FEASIBLE`).
   - `eth_zurich_2023_audit.json`: Storz et al. (Nature 2023) superconducting-circuit Bell test (`N=1,048,575`, `S=2.07473 +/- 0.00334`, `I(X;Y)=2.067e-7` bits, `Q1=+0.2660`); 32-block bootstrap multi-delay $R(\tau)$ (`lags=1..50`) is null across all 4 transitions (`|Z| <= 1.14 sigma`).
+  - `rosenfeld_2017_atoms_audit.json`: Rosenfeld et al. (PRL 119, 010402, 2017 / Zenodo 22936124) entangled-atom Bell test (`20,403` heralded pairs across `2016-04-15` and `2016-06-14`); setting-switch & $\Delta t$ splits are all null (`Z = -0.46` to `+0.70 sigma`).
 - **Neon PostgreSQL & Archive Audits (`PHYS-04*`, `PHYS-05*`):**
   - `PHYS-04E_NEON_INVENTORY_20261117T060515Z.json` and `PHYS-04F_RECORD_RECONCILIATION_20261117T060708Z.json` snapshot the Neon PostgreSQL table schemas, row counts, and reconciled run records.
