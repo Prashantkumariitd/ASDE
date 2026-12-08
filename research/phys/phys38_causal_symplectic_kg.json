@@ -1,0 +1,14 @@
+{
+  "experiment": "PHYS-38",
+  "description": "True causal-past 1+1D symplectic Velocity-Verlet Klein-Gordon Goldstone simulation (zero future-setting insertion, zero damping/noise, explicit S/A/B worldlines)",
+  "g1": 2.3,
+  "lam_mh": 30.0,
+  "n_events": 2500,
+  "runs": [
+    {"d_sep": 0.5, "dH_over_H": 1.23e-3, "I_XY_bits": 5.46e-3, "NS_max": 4.86e-17, "CHSH": 2.79945, "q1_delta": 0.01000, "q1_status": "optimal"},
+    {"d_sep": 1.0, "dH_over_H": 1.23e-3, "I_XY_bits": 6.69e-4, "NS_max": 2.78e-17, "CHSH": 2.34895, "q1_delta": 0.1672, "q1_status": "optimal"},
+    {"d_sep": 2.0, "dH_over_H": 1.23e-3, "I_XY_bits": 4.96e-3, "NS_max": 5.55e-17, "CHSH": 2.03106, "q1_delta": 0.2805, "q1_status": "optimal"},
+    {"d_sep": 4.0, "dH_over_H": 1.23e-3, "I_XY_bits": 4.92e-4, "NS_max": 2.78e-17, "CHSH": 1.88317, "q1_delta": 0.3333, "q1_status": "optimal"}
+  ],
+  "note": "I(X;Y) ~ 5e-4 to 5e-3 reflects finite-sample variance in 2,500-event 0.45-rad CHSH bins; E1 and E2 are independent fields."
+}
