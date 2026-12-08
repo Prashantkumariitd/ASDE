@@ -1,0 +1,22 @@
+{
+  "audit": "Cosmic Bell 2018 (arXiv:1808.05966) Exact Quasar Sky Positions on Planck PR3/PR4",
+  "quasars": {
+    "B0350-073": {"pair": "1A", "ra_deg": 58.127300, "dec_deg": -7.183976, "z": 0.964, "gal_l": 196.6, "gal_b": -42.7, "T_uK": 58.467, "T_z": 1.33, "E_uK": 0.340, "E_z": 0.79, "B_uK": 0.360, "B_z": 1.01, "kappa": -0.051, "kappa_z": -0.61},
+    "B0422+004": {"pair": "2A", "ra_deg": 66.195175, "dec_deg": 0.601758, "z": 0.268, "gal_l": 193.6, "gal_b": -31.8, "T_uK": -75.761, "T_z": -1.73, "E_uK": 0.318, "E_z": 0.74, "B_uK": 0.317, "B_z": 0.89, "kappa": -0.043, "kappa_z": -0.52},
+    "J0831+5245": {"pair": "1B/2B", "ra_deg": 127.923750, "dec_deg": 52.754860, "z": 3.911, "gal_l": 165.8, "gal_b": 36.2, "T_uK": 18.809, "T_z": 0.42, "E_uK": -0.088, "E_z": -0.19, "B_uK": 0.197, "B_z": 0.55, "kappa": 0.137, "kappa_z": 1.66}
+  },
+  "pairwise_product_vs_10000_random_pairs": {
+    "pair_1_9.3sigma": {
+      "T_prod": 1100.0, "T_p": 0.3082,
+      "E_prod": -0.02978, "E_p": 0.6750,
+      "B_prod": 0.07088, "B_p": 0.3229,
+      "kappa_prod": -0.00693, "kappa_p": 0.1925
+    },
+    "pair_2_7.1sigma": {
+      "T_prod": -1425.0, "T_p": 0.2459,
+      "E_prod": -0.02786, "E_p": 0.6861,
+      "B_prod": 0.06250, "B_p": 0.3547,
+      "kappa_prod": -0.00582, "kappa_p": 0.2336
+    }
+  }
+}
