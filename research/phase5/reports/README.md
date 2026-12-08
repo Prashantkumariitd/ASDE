@@ -20,5 +20,7 @@ This directory contains all real-data audits on public Bell-test, CMB, and quasa
     - SMICA $E$-mode ($2\le\ell\le 60$, $N=530{,}225$): $r=-0.018126$ ($-1.34\sigma$, $p=0.1450$).
     - SMICA $B$-mode kill-test (apodized mask, $|b|\ge 45^\circ$, $1/\sin|b|$ dust detrending, $N=326{,}691$, $500$ mocks): $r=+0.010357$ ($+1.07\sigma$, $p=0.2860$).
   - `cosmic_bell_2018_planck_audit.json`: Checks the exact 3 Cosmic Bell 2018 quasar directions (`B0350-073`, `B0422+004`, `J0831+5245`) on Planck $T, E, B, \kappa$ (all $-1.73\sigma$ to $+1.66\sigma$; pairwise $p=0.1925\text{--}0.6861$).
+  - `quasar_optical_polarization_planck_audit.json`: Cross-correlates 355 polarized quasars (`J/A+A/441/915`, Hutsemékers+ 2005) against Planck $Q/U$ (`+0.93 sigma`, `p=0.3435`) and $T, E, B, \kappa$ (all `-1.31` to `+1.33 sigma`).
+  - `cosmic_bell_2018_counts_audit.json`: NPA $Q_1$ & Hall $M$ audit on Cosmic Bell 2018 Pair 1 (`N=17,633`, `S=2.6457`, `M>=0.2152`, `Q1_FEASIBLE`) and Pair 2 (`N=12,420`, `S=2.6281`, `M>=0.2094`, `Q1_FEASIBLE`).
 - **Neon PostgreSQL & Archive Audits (`PHYS-04*`, `PHYS-05*`):**
   - `PHYS-04E_NEON_INVENTORY_20261117T060515Z.json` and `PHYS-04F_RECORD_RECONCILIATION_20261117T060708Z.json` snapshot the Neon PostgreSQL table schemas, row counts, and reconciled run records.

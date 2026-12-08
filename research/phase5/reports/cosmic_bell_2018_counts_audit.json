@@ -1,0 +1,27 @@
+{
+  "audit": "Cosmic Bell 2018 (Rauch et al., PRL 121, 080403 / arXiv:1808.05966) Coincidence Count Audit",
+  "Pair_1_B0350_J0831": {
+    "N_tot": 17633,
+    "CHSH_S": 2.64573,
+    "S_error": 0.024,
+    "I_XY_bits": 6.1539e-06,
+    "ns_max_A": 0.01023,
+    "ns_max_B": 0.01109,
+    "min_tv_max": 0.10762,
+    "min_hall_M": 0.21524,
+    "q1_delta": 0.064127,
+    "q1_status": "Q1_FEASIBLE"
+  },
+  "Pair_2_B0422_J0831": {
+    "N_tot": 12420,
+    "CHSH_S": 2.62805,
+    "S_error": 0.02804,
+    "I_XY_bits": 0.00013959,
+    "ns_max_A": 0.03153,
+    "ns_max_B": 0.01562,
+    "min_tv_max": 0.10468,
+    "min_hall_M": 0.20935,
+    "q1_delta": 0.040821,
+    "q1_status": "Q1_FEASIBLE"
+  }
+}
