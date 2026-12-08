@@ -1,0 +1,16 @@
+{
+  "audit": "NIST 02_54 PureQRNG Multi-Delay Transition-Response R(tau) (20-Block Bootstrap)",
+  "dataset": "02_54_CH_pockel_100kHz.run4.afterTimingfix2.dat.compressed.build.hdf5",
+  "blocks": 20,
+  "bootstrap_resamples": 1000,
+  "transition_classes": ["(0,0)", "(0,1)", "(1,0)", "(1,1)"],
+  "delays": [
+    {"lag": 1, "delay_us": 10, "J_00": 8.24e-6, "Z_01_vs_00": 0.09, "Z_10_vs_00": 1.22, "Z_11_vs_00": 0.51},
+    {"lag": 2, "delay_us": 20, "J_00": 2.18e-5, "Z_01_vs_00": -0.40, "Z_10_vs_00": -1.21, "Z_11_vs_00": -1.96},
+    {"lag": 5, "delay_us": 50, "J_00": 1.05e-5, "Z_01_vs_00": 0.41, "Z_10_vs_00": 0.90, "Z_11_vs_00": 0.01},
+    {"lag": 10, "delay_us": 100, "J_00": 8.40e-6, "Z_01_vs_00": 0.79, "Z_10_vs_00": 0.03, "Z_11_vs_00": 1.38},
+    {"lag": 20, "delay_us": 200, "J_00": 1.50e-5, "Z_01_vs_00": 0.68, "Z_10_vs_00": -0.54, "Z_11_vs_00": -0.75},
+    {"lag": 50, "delay_us": 500, "J_00": 1.08e-5, "Z_01_vs_00": 0.04, "Z_10_vs_00": 0.96, "Z_11_vs_00": 0.11}
+  ],
+  "conclusion": "Clean null across all 4 transition classes and all delays from 10 us to 500 us (all |Z| <= 1.96 sigma under 20-block bootstrap)."
+}
