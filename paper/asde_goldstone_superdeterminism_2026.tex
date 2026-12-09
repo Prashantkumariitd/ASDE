@@ -66,28 +66,71 @@ Simulation & Cont. RMS & CHSH $|S|$ & NPA $Q_1$ $\delta^*$ \\
 Eliminating the ad-hoc $\tanh(8u)$ term via bilinear-in-$\lambda$ reweighting ($g_1\in[2.0,2.3]$, $g_2=0$, \texttt{PHYS-36B}) and an algebraic auxiliary-mediator construction $\mathcal{L}_{\mathrm{med}}=\chi[\alpha_1 u+\alpha_2(\mathbf{E}_1\cdot\mathbf{E}_2)]-\frac{1}{2}\chi^2$ (\texttt{PHYS-37}, $\alpha_1=0.5,\,\alpha_2=4.40$, $3.69\%$ $12\times 12$ grid RMS, $\mathrm{CHSH}=2.81424$, $\delta^*=+4.30\times 10^{-3}$) preserves $Q_1$ feasibility. However, these reweightings still insert $(a,b)$ phenomenologically and lack a propagating $\partial_\mu\chi\,\partial^\mu\chi$ kinetic term. Key open gaps remain: deriving $P(\lambda\mid a,b)$ from a covariant common-past action, running dual-certified SDP and full-grid convergence checks, and testing multi-delay NIST transition responses $R(\tau)$ alongside raw time-tagged Cosmic Bell photon bitstreams.
 
 \section{Cosmological Phase-Space, Fractal Bounds, and Decoupled Dark Sector}
-To evaluate whether early-universe chaotic dynamics, reheating thermalisation, or fractal invariant sets can sustain superdeterministic Bell correlations, we establish four quantitative results:
+
+\subsection{FLRW Hubble Contraction, Butterfly Chaos, and Attractor Dynamics}
+To test whether early-universe chaotic dynamics or cosmological expansion can generate or sustain causal-past Bell correlations, we extend the two-mode 1+1D Mexican-hat Klein--Gordon system ($L=12.0$, $dx=0.1$, $dt=0.025$, $t_S=1.0$, $t_M=2.0$, $\lambda_{\mathrm{MH}}=30.0$, $g_1=2.3$, canonical $0.45\,\mathrm{rad}$ CHSH bins) to an expanding Friedmann--Lema\^{\i}tre--Robertson--Walker (FLRW) background with Hubble friction $-3H\partial_t\mathbf{E}_a$ and an active phase-mixing quartic potential $V_{\mathrm{mix}} = \frac{1}{2}g_{\mathrm{mix}}(\mathbf{E}_1\cdot\mathbf{E}_2)^2$:
+\begin{equation}
+\partial_t^2 \mathbf{E}_a + 3H\partial_t \mathbf{E}_a - \nabla^2\mathbf{E}_a + \lambda_{\mathrm{MH}}(\|\mathbf{E}_a\|^2 - 1)\mathbf{E}_a + g_{\mathrm{mix}}(\mathbf{E}_1\cdot\mathbf{E}_2)\mathbf{E}_b = 0,
+\end{equation}
+with $(a,b)\in\{(1,2),(2,1)\}$. We measure the Finite-Time Lyapunov Exponent ($\mathrm{FTLE}$) from twin trajectories perturbed by $\epsilon_0=10^{-6}$ and the Grassberger--Procaccia correlation dimension $D_2$ in the unnormalized 8D local phase-space embedding $(\mathbf{E}_1(x_A), \mathbf{E}_2(x_B), \boldsymbol{\pi}_1(x_S), \boldsymbol{\pi}_2(x_S))$.
+
+Turning on chaotic phase mixing ($g_{\mathrm{mix}} \in [2.0, 25.0]$) drives $\mathrm{FTLE}$ positive ($+2.6939$ to $+4.0353$), which scrambles causal-past phase memory and collapses Bell correlations below the classical bound ($\mathrm{CHSH} = 1.97692 \to 1.62970$, $\mathrm{NS}_{\max}\le 1.11\times 10^{-16}$). Conversely, pure Hubble friction ($H=0.40, g_{\mathrm{mix}}=0$) yields a contracting attractor ($\mathrm{FTLE}=-0.7214$), reduces $D_2$ from $4.636$ ($H=0$) to $3.330$, and preserves short-range ($d_{\mathrm{sep}}=0.5$) violation in a $25{,}000$-event high-precision audit at $\mathrm{CHSH} = 2.44050 \pm 0.0211$ ($N_{\mathrm{binned}}=2{,}026$), with $I(X;Y) = 5.98\times 10^{-6}$~bits ($60\times$ below the finite-sample null expectation $3.56\times 10^{-4}$~bits) and $\mathrm{NS}_{\max}=0$. Adding a discrete $m$-well locking potential $V_{\mathrm{lock}}(\theta)=-\epsilon_{\mathrm{lock}}\cos(m\theta)$ ($\epsilon_{\mathrm{lock}}=2.0$) compresses $D_2$ further to $2.802$ at $d_{\mathrm{sep}}=2.0$, but fails to rescue strong separated violation ($\mathrm{CHSH}=2.05071\pm 0.0532$ for $m=4$; $2.00055\pm 0.0140$ for $m=8$).
+
+\subsection{Causal Horizon, Reheating Thermalisation, and IR Complexity Bounds}
+Evaluating the radiation-dominated horizon $D_H = 2ct$ and entropy $S_H/k_B = \frac{2\pi^2}{45}g_{*s}(T/\hbar c)^3 \cdot \frac{\pi}{6}D_H^3$ at $t=0.1\,\mathrm{s}$ ($T=2.72\,\mathrm{MeV}$, $g_{*s}=10.75$, $\log_{10}B_H=63.30$) side-by-side with reheating benchmarks $T_{\mathrm{reh}}\in\{10\,\mathrm{MeV}, 100\,\mathrm{GeV}, 10^{15}\,\mathrm{GeV}\}$ reveals two geometric and thermodynamic bottlenecks:
 \begin{enumerate}
-\item \textbf{Single-Portal CMB \texttt{NO-GO} ($M < 1$):} Using the full correlated covariance matrix of ACT DR6.02 CMB-only bandpowers ($\ell = 501\text{--}2500$), a joint TT+EE generalized least-squares fit yields $\Delta C_\ell/C_\ell = -0.00195 \pm 0.00295$ (95\%~UB $0.00578 \implies \alpha_{\max} = 0.0760$). For an unrescaled unified portal ($g_1 = \alpha$, $H=0.40$), $\mathrm{CHSH} > 2$ requires $\alpha_{\min} = 0.2500$ ($M = 0.304 < 1$), while the Hall 2016 singlet bound ($\alpha_{\min} = 0.1382$) gives $M = 0.550 < 1$ (and $M = 0.381 < 1$ against Planck PR3 TT damping $\alpha_{\max}=0.0526$), excluding any single-parameter CMB-to-Bell portal.
-\item \textbf{Butterfly Chaos and Unweighted Fractals \texttt{NO-GO}:} Positive-Lyapunov phase mixing ($\mathrm{FTLE} = +2.69\text{ to }+4.04$) scrambles causal-past memory and collapses $\mathrm{CHSH} < 2$ ($1.977 \to 1.630$, $\mathrm{NS}_{\max} \le 1.11\times 10^{-16}$), whereas Hubble friction ($H=0.40$, $\mathrm{FTLE}=-0.7214$) compresses the unnormalized correlation dimension ($D_2: 4.636 \to 3.330$) and preserves short-range $\mathrm{CHSH}=2.4405 \pm 0.0211$ ($I(X;Y)=5.98\times 10^{-6}$). Unweighted dynamical $D_8$ fractal maps ($D_2 = 0.133\text{--}0.144$) remain classically bounded ($\mathrm{CHSH} \le 1.981$), confirming that an explicit measurement-dependent measure $P(\lambda \mid x,y)$ is mandatory.
-\item \textbf{Post-Inflationary Light-Cone and Decoupled Dark Goldstone Window:} A post-inflationary $t=0.1\,\mathrm{s}$ ($g_{*s}=10.75$) comoving horizon ($\chi_H = 3.15\times 10^{-5}\,\mathrm{Mpc}$) is $3.18\times 10^8\times$ smaller than opposite-sky Cosmic Bell quasars ($\sim 10\,\mathrm{Gpc}$), requiring $\ge 19.6$ pre-inflationary $e$-folds ($\ge 60.4$ at $T_{\mathrm{reh}}=10^{15}\,\mathrm{GeV}$). Moreover, NIST's $3.095\times 10^7$ causal bits exceed the $\ell \le 2500$ CMB IR capacity ($44{,}860$~bits at $\alpha \le 0.10$) by $689.9\times$. A decoupled two-mode dark Goldstone sector freezing out at the QCD--charm epoch ($T_{\mathrm{dec}} = 0.20\text{--}2.00\,\mathrm{GeV}$, symmetry scale $f_a = 9.3\text{--}50.2\,\mathrm{TeV}$) bypasses primary CMB TT/EE bounds, retains $6.2\times 10^{49}$--$9.8\times 10^{51}$ Kibble--Zurek topological domains, and predicts $\Delta N_{\mathrm{eff}} = 0.0712\text{--}0.1111$ ($2.37\sigma\text{--}3.70\sigma$ at CMB-S4) and $\Delta Y_p = +0.00092\text{ to }+0.00144$.
-\item \textbf{Continuous-Angle Lower Bound on Fractal Invariant Sets:} On an interior $D_8$-symmetric Cantor invariant set, exact $\mathrm{CHSH} = 2.82843$, Hall $M = 0.27614$, and $\mathrm{NS}_{\max} \le 2.22\times 10^{-16}$ hold at the four canonical angles. However, sweeping $64$ continuous angles in $[0,\pi]$ reveals that middle-third Cantor sets ($D \le 0.8548$, $f_{\mathrm{gap}} \ge 1/9$) produce permanent $\mathrm{RMS} \ge 1.05\%$ deviations from $-\cos\theta$ and $\ge 5.35^\circ$ angular gaps, excluded by $1\%$ optical Bell sweeps. Viable $D_8$ invariant-set models are forced into the fat-fractal regime $D \ge 0.9196$ ($\mathrm{RMS} = 0.613\%$) and $D \ge 0.9575$ for $<1\%$ peak single-angle error ($\mathrm{NS}_{\max}=3.33\times 10^{-16}$).
+\item \textbf{Light-Cone Deficit:} At $t=0.1\,\mathrm{s}$, the comoving horizon $\chi_H = 3.15\times 10^{-5}\,\mathrm{Mpc}$ is $3.18\times 10^8$ times smaller than the comoving separation of opposite-sky Cosmic Bell quasars ($\sim 10\,\mathrm{Gpc}$ at $z\sim 2$), requiring $\ge 19.6$ pre-inflationary $e$-folds ($\ge 60.4$ $e$-folds at $T_{\mathrm{reh}}=10^{15}\,\mathrm{GeV}$).
+\item \textbf{CMB IR Capacity:} Under $\alpha \le 0.10$, each CMB harmonic mode carries at most $c_{\mathrm{mode}} = \frac{1}{2}\log_2(1+\alpha^2) = 0.00718$~bits, capping the observable sky at $6.4$~bits ($\ell \le 30$) and $44{,}860$~bits ($\ell \le 2500$). The minimal causal bit budget of the NIST dataset ($3.095\times 10^7$~bits across $3.86\times 10^8$ trials) exceeds this CMB IR ceiling by $689.92\times$, forcing any viable laboratory carrier into a decoupled UV or dark sector that survives reheating thermalisation.
 \end{enumerate}
 
-\begin{table}[h]
+\subsection{Full-Covariance Planck PR3 and ACT DR6.02 Exclusion ($M < 1$)}
+Cosmic Bell's $8{,}017$-bit causal minimum fits nominally within $44{,}860$~bits only if distributed into $\ell \ge 1{,}057$ (full sky) or $\ell \ge 1{,}264$ (Planck $f_{\mathrm{sky}}=0.70$). Testing this against Planck PR3 binned spectra excludes packing the excess ($\Delta C_\ell/C_\ell = 0.00559$) into the TT damping tail ($\ell=501\text{--}1500$): the observed residual is $-0.00106\pm 0.00141$ ($\Delta\chi^2_{\mathrm{diag}}=+21.62$, tightening $\alpha_{\mathrm{eff}}\le 0.0526$ at 95\% CL, max capacity $3{,}983.4$~bits).
+
+To avoid diagonal-error approximations in high-$\ell$ polarization, we evaluate the generalized least-squares (GLS) estimator $\hat{A} = (\mathbf{1}^T\Sigma_{\mathrm{frac}}^{-1}\mathbf{r})/(\mathbf{1}^T\Sigma_{\mathrm{frac}}^{-1}\mathbf{1})$ for a fractional shift $A=\alpha^2$ using the full correlated covariance matrix $\Sigma_{\mathrm{frac}}$ of the ACT DR6.02 foreground-marginalized CMB-only dataset (\texttt{dr6\_data\_cmbonly.fits}, $\ell=501\text{--}2500$). Joint TT+EE yields $\hat{A} = -0.00195\pm 0.00295$ (95\% UB $0.00578 \implies \alpha_{\max}=0.0760$). Comparing this directly against the unrescaled Bell threshold ($g_1=\alpha$ at $H=0.40, d_{\mathrm{sep}}=0.5$, where $\alpha=0.10$ gives $\mathrm{CHSH}=1.99006$ and $\mathrm{CHSH}>2$ requires $\alpha_{\min}=0.2500$) and the Hall 2016 singlet bound ($\alpha_{\min}=0.1382$) establishes a decisive no-go margin $M \equiv \alpha_{\max}/\alpha_{\min} < 1$ (Table~\ref{tab:exclusion}).
+
+\begin{table*}[t]
 \centering
 \small
 \begin{tabular}{@{}lcccc@{}}
 \toprule
-Model / Assumption & $\alpha_{\min}$ & $\alpha_{\max}$ & Margin $M$ & Verdict \\
+Model / Assumption & $\alpha_{\min}$ ($\mathrm{CHSH}>2$) & $\alpha_{\max}$ (TT+EE Full Cov) & Margin $M=\alpha_{\max}/\alpha_{\min}$ & Verdict \\
 \midrule
 Direct Unified Portal ($g_1=\alpha,\,H=0.40$) & $0.2500$ & $0.0760$ & $0.304$ & \texttt{NO-GO} ($M<1$) \\
 Hall 2016 Singlet Bound ($M_{\mathrm{Hall}}=2\alpha$) & $0.1382$ & $0.0760$ & $0.550$ & \texttt{NO-GO} ($M<1$) \\
-Planck Damping Tail ($\ell=501\text{--}1500$) & $0.1382$ & $0.0526$ & $0.381$ & \texttt{NO-GO} ($M<1$) \\
-Decoupled Dark Sector ($\alpha_{\mathrm{Bell}}\neq\alpha_{\mathrm{CMB}}$) & N/A & $0.0760$ & N/A & Testable via $\Delta N_{\mathrm{eff}}$ \\
+Planck PR3 TT Damping ($\ell=501\text{--}1500$) & $0.1382$ & $0.0526$ & $0.381$ & \texttt{NO-GO} ($M<1$) \\
+Decoupled Dark Sector ($\alpha_{\mathrm{Bell}}\neq\alpha_{\mathrm{CMB}}$) & N/A (2 params) & $0.0760$ & N/A & Testable via $\Delta N_{\mathrm{eff}}$ \\
 \bottomrule
 \end{tabular}
-\caption{Consolidated full-covariance exclusion table ($M \equiv \alpha_{\max}/\alpha_{\min}$).}
+\caption{Consolidated full-covariance exclusion table unifying the CMB power-spectrum ceiling $\alpha_{\max}$ and unrescaled Bell-steering threshold $\alpha_{\min}$.}
+\label{tab:exclusion}
+\end{table*}
+
+\subsection{Surviving Pathways: Decoupled Dark Goldstone ($\Delta N_{\mathrm{eff}}$) and Fat-Fractal Bounds}
+Two pathways evade the single-portal CMB exclusion while remaining falsifiable:
+
+\paragraph{1. Decoupled Dark Goldstone Sector ($\Delta N_{\mathrm{eff}}$).}
+Two real massless dark Goldstones decoupling at $T_{\mathrm{dec}}$ contribute $\Delta N_{\mathrm{eff}} = \frac{8}{7}(10.75/g_{*s}(T_{\mathrm{dec}}))^{4/3}$ and shift primordial Helium-4 by $\Delta Y_p \approx 0.013\,\Delta N_{\mathrm{eff}}$, with derivative-coupling freeze-out scale $f_a \sim (M_{\mathrm{Pl,red}} T_{\mathrm{dec}}^3 / \sqrt{\pi^2 g_*/90})^{1/4}$. Post-QCD decoupling ($T_{\mathrm{dec}}<100\,\mathrm{MeV}$, $g_{*s}=10.75$) yields $\Delta N_{\mathrm{eff}}=1.1429$, excluded by Planck+BAO ($\le 0.28$). Freeze-out in the QCD--charm window ($T_{\mathrm{dec}}=0.20\text{--}2.00\,\mathrm{GeV}$, $g_{*s}=61.75\text{--}86.25$) corresponds to $f_a = 9.3\text{--}50.2\,\mathrm{TeV}$, retains $6.20\times 10^{49}$--$9.75\times 10^{51}$ Kibble--Zurek topological domains, and predicts $\Delta N_{\mathrm{eff}} = 0.0712\text{--}0.1111$ ($2.37\sigma\text{--}3.70\sigma$ sensitivity at CMB-S4) with $\Delta Y_p = +0.00092\text{ to }+0.00144$.
+
+\paragraph{2. Continuous-Angle Lower Bound on Fractal Invariant Sets.}
+Purely forward-in-time unweighted $D_8$ fractal maps ($D_2=0.133\text{--}0.144$) remain classically bounded ($\mathrm{CHSH}\le 1.981$), confirming that a joint $(x,y,\lambda)$ invariant-set measure is required. Equipping an interior $D_8$-symmetric Cantor set (depth $3$--$6$, $64$--$512$ points) with Hall's conditional density reproduces exact $\mathrm{CHSH}=2.82843$, $M_{\mathrm{Hall}}=0.27614$, and $\mathrm{NS}_{\max}\le 2.22\times 10^{-16}$ at the four canonical angles. However, sweeping $64$ continuous angles in $[0,\pi]$ across generalized Cantor gap fractions $f_{\mathrm{gap}}\in[1/3, 1/129]$ (Table~\ref{tab:fractal}) shows that middle-third Cantor sets ($f_{\mathrm{gap}}=1/3$, $D=0.6309$) retain permanent $15.0^\circ$ gaps and $3.18\%$ RMS deviations at all depths. Optical Bell sweeps at $1\%$ precision exclude all $D \le 0.8548$ ($f_{\mathrm{gap}}\ge 1/9$), forcing viable $D_8$ invariant-set models into the fat-fractal regime $D \ge 0.9196$ ($D \ge 0.9575$ for $<1\%$ peak single-angle error, $\mathrm{NS}_{\max}=3.33\times 10^{-16}$).
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{@{}cccccc@{}}
+\toprule
+$f_{\mathrm{gap}}$ & $D_{\mathrm{analytic}}$ & Max Gap & RMS vs.\ $-\cos\theta$ & Max $|\mathrm{Err}|$ & 1\% Bell Test \\
+\midrule
+$0.3333$ & $0.6309$ & $15.062^\circ$ & $0.03178$ & $0.07700$ & Excluded \\
+$0.2000$ & $0.7565$ & $9.184^\circ$ & $0.01928$ & $0.04705$ & Excluded \\
+$0.1111$ & $0.8548$ & $5.347^\circ$ & $0.01048$ & $0.01795$ & Excluded \\
+$0.0588$ & $0.9196$ & $3.136^\circ$ & $0.00613$ & $0.01076$ & Pass ($<1\%$) \\
+$0.0303$ & $0.9575$ & $1.948^\circ$ & $0.00305$ & $0.00945$ & Pass ($<1\%$) \\
+$0.0154$ & $0.9781$ & $1.333^\circ$ & $0.00157$ & $0.00356$ & Pass ($<1\%$) \\
+\bottomrule
+\end{tabular}
+\caption{Continuous $64$-angle optical Bell sweep on interior $D_8$ Cantor invariant sets ($\mathrm{NS}_{\max}=3.33\times 10^{-16}$ throughout).}
+\label{tab:fractal}
 \end{table}
 
 \end{document}
