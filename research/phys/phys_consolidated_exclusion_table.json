@@ -1,0 +1,71 @@
+{
+  "gls_act_dr6": {
+    "TT": {
+      "n_bins": 34,
+      "A_hat": -0.000882,
+      "sig_A": 0.003134,
+      "A_95": 0.006143,
+      "alpha_max": 0.0784
+    },
+    "EE": {
+      "n_bins": 34,
+      "A_hat": -0.004164,
+      "sig_A": 0.005108,
+      "A_95": 0.010011,
+      "alpha_max": 0.1001
+    },
+    "joint_TT_EE": {
+      "n_bins": 68,
+      "A_hat": -0.001953,
+      "sig_A": 0.002948,
+      "A_95": 0.005778,
+      "alpha_max": 0.076
+    }
+  },
+  "chsh_vs_alpha": [
+    {
+      "alpha": 0.05,
+      "CHSH": 1.97831
+    },
+    {
+      "alpha": 0.1,
+      "CHSH": 1.99006
+    },
+    {
+      "alpha": 0.25,
+      "CHSH": 2.02505
+    },
+    {
+      "alpha": 0.5,
+      "CHSH": 2.08219
+    },
+    {
+      "alpha": 0.75,
+      "CHSH": 2.13748
+    },
+    {
+      "alpha": 1.0,
+      "CHSH": 2.19051
+    },
+    {
+      "alpha": 1.25,
+      "CHSH": 2.24095
+    },
+    {
+      "alpha": 1.5,
+      "CHSH": 2.28855
+    },
+    {
+      "alpha": 2.0,
+      "CHSH": 2.37463
+    },
+    {
+      "alpha": 2.3,
+      "CHSH": 2.42029
+    }
+  ],
+  "alpha_min_chsh_gt_2": 0.25,
+  "alpha_max_cmb_full_cov": 0.076,
+  "margin_M_direct": 0.304,
+  "margin_M_hall_singlet": 0.5499
+}
