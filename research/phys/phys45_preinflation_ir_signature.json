@@ -1,0 +1,57 @@
+{
+  "experiment": "PHYS-45",
+  "alpha_max": 0.1,
+  "B_cosmic_bell": 8017.0,
+  "l_min_required": {
+    "full_sky": 1057,
+    "planck": 1264,
+    "cmbs4": 1672
+  },
+  "bands": [
+    {
+      "band": "Low-l (l=2..30)",
+      "l_min": 2,
+      "l_max": 30,
+      "cap_bits": 6.4,
+      "dCl_over_Cl": 0.01,
+      "snr_planck": 0.18,
+      "snr_cmbs4": 0.13
+    },
+    {
+      "band": "Acoustic (l=31..500)",
+      "l_min": 31,
+      "l_max": 500,
+      "cap_bits": 1787.5,
+      "dCl_over_Cl": 0.01,
+      "snr_planck": 2.95,
+      "snr_cmbs4": 2.23
+    },
+    {
+      "band": "Damping (l=501..1500)",
+      "l_min": 501,
+      "l_max": 1500,
+      "cap_bits": 14348.1,
+      "dCl_over_Cl": 0.005587,
+      "snr_planck": 4.67,
+      "snr_cmbs4": 3.53
+    },
+    {
+      "band": "High-l (l=1501..2500)",
+      "l_min": 1501,
+      "l_max": 2500,
+      "cap_bits": 28689.0,
+      "dCl_over_Cl": 0.002794,
+      "snr_planck": 1.16,
+      "snr_cmbs4": 2.5
+    },
+    {
+      "band": "Full (l=2..2500)",
+      "l_min": 2,
+      "l_max": 2500,
+      "cap_bits": 44860.3,
+      "dCl_over_Cl": 0.001787,
+      "snr_planck": 2.64,
+      "snr_cmbs4": 2.0
+    }
+  ]
+}

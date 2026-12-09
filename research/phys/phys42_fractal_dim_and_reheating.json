@@ -1,0 +1,60 @@
+{
+  "experiment": "PHYS-42",
+  "dimension_runs": [
+    {
+      "H": 0.0,
+      "g_mix": 0.0,
+      "D2_corr": 4.583,
+      "D_pca": 7.931,
+      "pi_std": 0.7128
+    },
+    {
+      "H": 0.15,
+      "g_mix": 0.0,
+      "D2_corr": 4.549,
+      "D_pca": 7.938,
+      "pi_std": 0.478
+    },
+    {
+      "H": 0.4,
+      "g_mix": 0.0,
+      "D2_corr": 4.511,
+      "D_pca": 7.958,
+      "pi_std": 0.2904
+    },
+    {
+      "H": 0.0,
+      "g_mix": 10.0,
+      "D2_corr": 4.612,
+      "D_pca": 7.959,
+      "pi_std": 0.8123
+    },
+    {
+      "H": 0.4,
+      "g_mix": 10.0,
+      "D2_corr": 4.223,
+      "D_pca": 7.954,
+      "pi_std": 0.2978
+    }
+  ],
+  "reheating_survival": [
+    {
+      "target": "NIST 386M (causal min)",
+      "B_target": 30950000.0,
+      "cmb_ir_ratio": 689.924,
+      "needs_decoupled_uv": true
+    },
+    {
+      "target": "Cosmic Bell 100k (causal)",
+      "B_target": 8017.0,
+      "cmb_ir_ratio": 0.179,
+      "needs_decoupled_uv": false
+    },
+    {
+      "target": "CMB-S4 6504 patches",
+      "B_target": 6504.0,
+      "cmb_ir_ratio": 0.145,
+      "needs_decoupled_uv": false
+    }
+  ]
+}

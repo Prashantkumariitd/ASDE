@@ -15,3 +15,15 @@
 
 ## 3. Infrastructure (`Phase 6`)
 - Added `asde/director.py` (`ResearchDirector`, `AutonomousController`), passed interrupted-resume acceptance test (`run_phase6_6c0b307c90d94f92`), and executed Valentini swarm run (`run_phase6_830e3238a47a49e7`).
+
+## 4. Cosmological Phase-Space, Entropy & High-l CMB Bounds (`PHYS-39` to `PHYS-47B`)
+- **PHYS-39 / PHYS-41 / PHYS-43 / PHYS-44 (FLRW Attractor vs. Butterfly Chaos):**
+  - Generic butterfly chaos (`g_mix > 0`, `FTLE = +2.69 to +4.04`) destroys causal-past Bell correlations (`CHSH = 1.977 -> 1.630`, `NS <= 1.11e-16`).
+  - FLRW Hubble contraction (`H = 0.40`, `FTLE = -0.7214`) compresses unnormalized correlation dimension `D2: 4.636 -> 3.330` and preserves short-range `CHSH = 2.44050 +/- 0.0211` (`N = 2026`, `I(X;Y) = 5.98e-6`, `NS = 0.00`).
+  - Discrete multi-well locking (`m = 4, 8`) compresses `D2` further to `2.802` but does not rescue strong Bell violation at `d_sep = 2.0` (`CHSH = 2.051 +/- 0.053` for `m=4`; `2.001 +/- 0.014` for `m=8`).
+- **PHYS-40 / PHYS-42 (Light-Cone & Reheating Thermalisation Bounds):**
+  - Post-inflationary `t = 0.1 s` (`T = 2.72 MeV`, `g_*s = 10.75`, `chi_H = 3.15e-5 Mpc`) is `3.18e8x` smaller than opposite-sky Cosmic Bell quasars (`~10 Gpc`), requiring `>= 19.6` pre-inflationary e-folds (`>= 60.4` e-folds at `T_reh = 1e15 GeV`).
+  - Under `alpha <= 0.10`, CMB IR modes (`l <= 2500`) hold at most `44,860 bits` (`6.4 bits` at `l <= 30`). NIST's `3.095e7` causal bits exceed this by `689.92x`, forcing a decoupled UV / dark Goldstone sector.
+- **PHYS-45 / PHYS-46 / PHYS-47B (Planck PR3 + ACT DR6.02 Damping-Tail & High-l Audit):**
+  - Packing Cosmic Bell's `8,017` causal bits into `l = 501..1500` (`dCl/Cl = 0.00559`) is excluded by Planck PR3 TT (`-0.00106 +/- 0.00141`, `dChi2_diag = +21.62`, `alpha_eff <= 0.0526` at 95% CL, `max_bits = 3,983.4`) and disfavored by ACT DR6.02 CMB-only EE (`-0.00529 +/- 0.00357`, `dChi2_diag = +7.10`).
+  - High-l (`l = 1501..2500`) remains open in both Planck PR3 TT (`+0.00178 +/- 0.00274`) and ACT DR6.02 CMB-only TT (`+0.00078 +/- 0.00300`, `ub95 = 0.00666`, `alpha_eff <= 0.0816`), leaving the spread `0.18%-0.28%` window open for CMB-S4 (`N_patches >= 6,504`).

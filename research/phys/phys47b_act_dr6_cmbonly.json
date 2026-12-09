@@ -1,0 +1,61 @@
+{
+  "experiment": "PHYS-47B",
+  "TT_cmbonly": [
+    {
+      "band": "Damping (l=501..1500)",
+      "n_bins": 18,
+      "mean_frac_res": 0.000689,
+      "err_frac_res": 0.002749,
+      "ub95_frac_excess": 0.006076,
+      "alpha_ub95": 0.0779,
+      "delta_chi2_diag": 3.12
+    },
+    {
+      "band": "High-l (l=1501..2500)",
+      "n_bins": 15,
+      "mean_frac_res": 0.000782,
+      "err_frac_res": 0.003,
+      "ub95_frac_excess": 0.006663,
+      "alpha_ub95": 0.0816,
+      "delta_chi2_diag": 0.38
+    },
+    {
+      "band": "Full (l=501..2500)",
+      "n_bins": 34,
+      "mean_frac_res": 0.001067,
+      "err_frac_res": 0.001982,
+      "ub95_frac_excess": 0.004952,
+      "alpha_ub95": 0.0704,
+      "delta_chi2_diag": -0.13
+    }
+  ],
+  "EE_cmbonly": [
+    {
+      "band": "Damping (l=501..1500)",
+      "n_bins": 18,
+      "mean_frac_res": -0.005292,
+      "err_frac_res": 0.00357,
+      "ub95_frac_excess": 0.006996,
+      "alpha_ub95": 0.0836,
+      "delta_chi2_diag": 7.1
+    },
+    {
+      "band": "High-l (l=1501..2500)",
+      "n_bins": 15,
+      "mean_frac_res": 0.010452,
+      "err_frac_res": 0.006078,
+      "ub95_frac_excess": 0.022366,
+      "alpha_ub95": 0.1496,
+      "delta_chi2_diag": -1.37
+    },
+    {
+      "band": "Full (l=501..2500)",
+      "n_bins": 34,
+      "mean_frac_res": 0.000364,
+      "err_frac_res": 0.003035,
+      "ub95_frac_excess": 0.006313,
+      "alpha_ub95": 0.0795,
+      "delta_chi2_diag": 0.23
+    }
+  ]
+}

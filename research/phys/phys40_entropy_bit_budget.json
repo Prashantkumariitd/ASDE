@@ -1,0 +1,84 @@
+{
+  "experiment": "PHYS-40",
+  "epochs": [
+    {
+      "epoch": "t=0.1s (g*=10.75)",
+      "T_GeV": 0.002716938225910493,
+      "g_star_s": 10.75,
+      "D_H_cm": 5995849160.0,
+      "s_cm3": 1.2308512569587882e+34,
+      "log10_S_H_kB": 63.14275629158205,
+      "log10_B_H_bits": 63.30193083053692,
+      "chi_today_Mpc": 3.148996545824108e-05,
+      "t_sec": 0.1
+    },
+    {
+      "epoch": "T_reh=10 MeV",
+      "T_GeV": 0.01,
+      "g_star_s": 10.75,
+      "D_H_cm": 442598794.63516986,
+      "s_cm3": 6.137143541673037e+35,
+      "log10_S_H_kB": 61.44499558395992,
+      "log10_B_H_bits": 61.60417012291479,
+      "chi_today_Mpc": 8.555629088609625e-06,
+      "t_sec": 0.007381753323413657
+    },
+    {
+      "epoch": "T_reh=100 GeV",
+      "T_GeV": 100.0,
+      "g_star_s": 106.75,
+      "D_H_cm": 1.4045283738868826,
+      "s_cm3": 6.094326261149738e+48,
+      "log10_S_H_kB": 48.94651587423721,
+      "log10_B_H_bits": 49.105690413192065,
+      "chi_today_Mpc": 5.835687737631271e-10,
+      "t_sec": 2.342501181078549e-11
+    },
+    {
+      "epoch": "T_reh=1e15 GeV",
+      "T_GeV": 1000000000000000.0,
+      "g_star_s": 106.75,
+      "D_H_cm": 1.4045283738868828e-26,
+      "s_cm3": 6.094326261149736e+87,
+      "log10_S_H_kB": 9.946515874237205,
+      "log10_B_H_bits": 10.105690413192066,
+      "chi_today_Mpc": 5.835687737631272e-23,
+      "t_sec": 2.3425011810785495e-37
+    }
+  ],
+  "cosmic_bell_chi_mpc": 10000.0,
+  "bit_budget_table": [
+    {
+      "target": "NIST 386M (causal min)",
+      "B_target": 30945620.000000004,
+      "log10_dGamma_over_Gamma": -9315559.85441921,
+      "frac_B_H_01s": 1.5440748803056348e-56
+    },
+    {
+      "target": "NIST 386M (full 2b/tr)",
+      "B_target": 772000000.0,
+      "log10_dGamma_over_Gamma": -232395156.6525935,
+      "frac_B_H_01s": 3.8520016971576265e-55
+    },
+    {
+      "target": "Cosmic Bell 100k (causal)",
+      "B_target": 8017.000000000001,
+      "log10_dGamma_over_Gamma": -2413.3574752381373,
+      "frac_B_H_01s": 4.0001939904291057e-60
+    },
+    {
+      "target": "Cosmic Bell 100k (full)",
+      "B_target": 200000.0,
+      "log10_dGamma_over_Gamma": -60205.99913279624,
+      "frac_B_H_01s": 9.97927900818038e-59
+    },
+    {
+      "target": "CMB-S4 6504 patches",
+      "B_target": 6504.0,
+      "log10_dGamma_over_Gamma": -1957.8990917985336,
+      "frac_B_H_01s": 3.2452615334602595e-60
+    }
+  ],
+  "alpha_cmb_bound": 0.1,
+  "M_singlet_hall_2016": 0.276434
+}

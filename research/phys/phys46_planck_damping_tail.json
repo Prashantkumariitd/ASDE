@@ -1,0 +1,95 @@
+{
+  "experiment": "PHYS-46",
+  "TT": [
+    {
+      "band": "Acoustic (l=31..500)",
+      "n_bins": 16,
+      "mean_frac_res": 0.003424,
+      "err_frac_res": 0.003546,
+      "ub95_frac_excess": 0.010373,
+      "alpha_ub95": 0.1018,
+      "max_bits_ub95": 1853.9,
+      "pred_dCl_over_Cl": 0.01,
+      "delta_chi2_diag": 2.51
+    },
+    {
+      "band": "Damping (l=501..1500)",
+      "n_bins": 33,
+      "mean_frac_res": -0.001057,
+      "err_frac_res": 0.001411,
+      "ub95_frac_excess": 0.002766,
+      "alpha_ub95": 0.0526,
+      "max_bits_ub95": 3983.4,
+      "pred_dCl_over_Cl": 0.00559,
+      "delta_chi2_diag": 21.62
+    },
+    {
+      "band": "High-l (l=1501..2500)",
+      "n_bins": 34,
+      "mean_frac_res": 0.001776,
+      "err_frac_res": 0.002736,
+      "ub95_frac_excess": 0.00714,
+      "alpha_ub95": 0.0845,
+      "max_bits_ub95": 20511.9,
+      "pred_dCl_over_Cl": 0.00279,
+      "delta_chi2_diag": -0.28
+    },
+    {
+      "band": "Full (l=31..2500)",
+      "n_bins": 83,
+      "mean_frac_res": -2.9e-05,
+      "err_frac_res": 0.001183,
+      "ub95_frac_excess": 0.002318,
+      "alpha_ub95": 0.0481,
+      "max_bits_ub95": 10435.8,
+      "pred_dCl_over_Cl": 0.00179,
+      "delta_chi2_diag": 2.37
+    }
+  ],
+  "EE": [
+    {
+      "band": "Acoustic (l=31..500)",
+      "n_bins": 16,
+      "mean_frac_res": 0.003479,
+      "err_frac_res": 0.00656,
+      "ub95_frac_excess": 0.016337,
+      "alpha_ub95": 0.1278,
+      "max_bits_ub95": 2911.1,
+      "pred_dCl_over_Cl": 0.01,
+      "delta_chi2_diag": 0.71
+    },
+    {
+      "band": "Damping (l=501..1500)",
+      "n_bins": 33,
+      "mean_frac_res": -0.000142,
+      "err_frac_res": 0.00569,
+      "ub95_frac_excess": 0.011152,
+      "alpha_ub95": 0.1056,
+      "max_bits_ub95": 15992.3,
+      "pred_dCl_over_Cl": 0.00559,
+      "delta_chi2_diag": 1.01
+    },
+    {
+      "band": "High-l (l=1501..2500)",
+      "n_bins": 17,
+      "mean_frac_res": 0.082803,
+      "err_frac_res": 0.116529,
+      "ub95_frac_excess": 0.311201,
+      "alpha_ub95": 0.5579,
+      "max_bits_ub95": 781190.5,
+      "pred_dCl_over_Cl": 0.00279,
+      "delta_chi2_diag": -0.03
+    },
+    {
+      "band": "Full (l=31..2500)",
+      "n_bins": 66,
+      "mean_frac_res": 0.001523,
+      "err_frac_res": 0.004295,
+      "ub95_frac_excess": 0.009942,
+      "alpha_ub95": 0.0997,
+      "max_bits_ub95": 44594.2,
+      "pred_dCl_over_Cl": 0.00179,
+      "delta_chi2_diag": -0.12
+    }
+  ]
+}

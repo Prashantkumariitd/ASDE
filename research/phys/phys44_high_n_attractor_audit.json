@@ -1,0 +1,42 @@
+{
+  "experiment": "PHYS-44",
+  "total_events_per_case": 25000,
+  "runs": [
+    {
+      "H": 0.4,
+      "eps_lock": 0.0,
+      "m_wells": 4,
+      "d_sep": 0.5,
+      "CHSH": 2.4405,
+      "CHSH_SE": 0.0211,
+      "I_XY_bits": 5.975e-06,
+      "I_null_floor": 0.000356,
+      "NS_max": 0.0,
+      "n_binned": 2026
+    },
+    {
+      "H": 0.4,
+      "eps_lock": 2.0,
+      "m_wells": 4,
+      "d_sep": 2.0,
+      "CHSH": 2.05071,
+      "CHSH_SE": 0.05325,
+      "I_XY_bits": 3.002e-05,
+      "I_null_floor": 0.0007331,
+      "NS_max": 0.0,
+      "n_binned": 984
+    },
+    {
+      "H": 0.4,
+      "eps_lock": 2.0,
+      "m_wells": 8,
+      "d_sep": 2.0,
+      "CHSH": 2.00055,
+      "CHSH_SE": 0.01397,
+      "I_XY_bits": 0.0003312,
+      "I_null_floor": 0.0004492,
+      "NS_max": 1.11e-16,
+      "n_binned": 1606
+    }
+  ]
+}

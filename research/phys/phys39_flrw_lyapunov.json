@@ -1,0 +1,66 @@
+{
+  "experiment": "PHYS-39",
+  "elapsed_s": 108.3,
+  "runs": [
+    {
+      "H_hubble": 0.0,
+      "g_chaos": 0.0,
+      "FTLE_mean": -0.154,
+      "pi_rms": 0.9948,
+      "CHSH": 2.05148,
+      "I_XY_bits": 0.001732,
+      "NS_max": 5.551e-17,
+      "n_binned": 229
+    },
+    {
+      "H_hubble": 0.0,
+      "g_chaos": 2.0,
+      "FTLE_mean": -0.1568,
+      "pi_rms": 0.9936,
+      "CHSH": 2.0498,
+      "I_XY_bits": 0.001946,
+      "NS_max": 5.551e-17,
+      "n_binned": 228
+    },
+    {
+      "H_hubble": 0.0,
+      "g_chaos": 8.0,
+      "FTLE_mean": -0.1634,
+      "pi_rms": 0.9813,
+      "CHSH": 2.00798,
+      "I_XY_bits": 0.001049,
+      "NS_max": 1.11e-16,
+      "n_binned": 227
+    },
+    {
+      "H_hubble": 0.15,
+      "g_chaos": 0.0,
+      "FTLE_mean": -0.3715,
+      "pi_rms": 0.671,
+      "CHSH": 2.24728,
+      "I_XY_bits": 0.002662,
+      "NS_max": 0.0,
+      "n_binned": 216
+    },
+    {
+      "H_hubble": 0.15,
+      "g_chaos": 2.0,
+      "FTLE_mean": -0.3756,
+      "pi_rms": 0.6704,
+      "CHSH": 2.25152,
+      "I_XY_bits": 0.002603,
+      "NS_max": 1.11e-16,
+      "n_binned": 218
+    },
+    {
+      "H_hubble": 0.4,
+      "g_chaos": 2.0,
+      "FTLE_mean": -0.7214,
+      "pi_rms": 0.4076,
+      "CHSH": 2.4299,
+      "I_XY_bits": 0.0002671,
+      "NS_max": 1.11e-16,
+      "n_binned": 209
+    }
+  ]
+}
