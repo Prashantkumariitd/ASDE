@@ -34,3 +34,6 @@
   - **Hall 2016 Singlet Bound (`M_Hall = 2*alpha`):** `M = 0.0760 / 0.1382 = 0.550 < 1` -> **`NO-GO`**.
   - **Planck Damping Tail (`l = 501..1500`):** `M = 0.0526 / 0.1382 = 0.381 < 1` -> **`NO-GO`**.
   - **Decoupled Dark Sector (`alpha_Bell != alpha_CMB`):** Unconstrained by primary CMB power spectra; awaits time-resolved Cosmic Bell quasar bitstreams.
+- **Path 1 & Path 2 Deep-Dive (`phys_dark_sector_fractal_iset.json`, `phys_path1_path2_deep_dive.json`, `phys_palmer_d2_lower_bound.json`):**
+  - **Path 1 (Decoupled Dark Goldstone):** QCD–charm freeze-out (`T_dec = 0.20–2.00 GeV`, `f_a = 9.3–50.2 TeV`) preserves `6.20e49–9.75e51` Kibble–Zurek topological domains and predicts `Delta N_eff = 0.0712–0.1111` (`2.37–3.70 sigma` at CMB-S4) and `Delta Y_p = +0.00092 to +0.00144`.
+  - **Path 2 (Palmer IST Fat-Fractal Bound):** Unweighted dynamical fractal maps remain bounded (`CHSH <= 1.981`). On an interior `D_8`-symmetric Cantor set with Hall measure (`CHSH = 2.82843`, `NS_max <= 3.33e-16`), 64-angle continuous sweeps exclude `D <= 0.8548` (`RMS >= 1.05%`, `Max Gap >= 5.35 deg`), forcing viable models into `D >= 0.9196` (`RMS = 0.613%`) and `D >= 0.9575` (`Max |Err| < 1%`).
