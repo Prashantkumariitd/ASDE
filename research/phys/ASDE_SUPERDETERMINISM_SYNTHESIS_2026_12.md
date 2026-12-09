@@ -27,3 +27,10 @@
 - **PHYS-45 / PHYS-46 / PHYS-47B (Planck PR3 + ACT DR6.02 Damping-Tail & High-l Audit):**
   - Packing Cosmic Bell's `8,017` causal bits into `l = 501..1500` (`dCl/Cl = 0.00559`) is excluded by Planck PR3 TT (`-0.00106 +/- 0.00141`, `dChi2_diag = +21.62`, `alpha_eff <= 0.0526` at 95% CL, `max_bits = 3,983.4`) and disfavored by ACT DR6.02 CMB-only EE (`-0.00529 +/- 0.00357`, `dChi2_diag = +7.10`).
   - High-l (`l = 1501..2500`) remains open in both Planck PR3 TT (`+0.00178 +/- 0.00274`) and ACT DR6.02 CMB-only TT (`+0.00078 +/- 0.00300`, `ub95 = 0.00666`, `alpha_eff <= 0.0816`), leaving the spread `0.18%-0.28%` window open for CMB-S4 (`N_patches >= 6,504`).
+- **Consolidated Full-Covariance Exclusion & Margin $M = \alpha_{\max}/\alpha_{\min}$ (`phys_consolidated_exclusion_table.json`):**
+  - Full-covariance GLS joint TT+EE bound on ACT DR6.02 CMB-only (`l = 501..2500`): `dCl/Cl = -0.00195 +/- 0.00295`, 95% UB `0.00578` -> `alpha_max(TT+EE) = 0.0760`.
+  - Unrescaled causal-past Goldstone Bell threshold (`g1 = alpha`, `H = 0.40`): `CHSH = 1.99006` at `alpha = 0.10`, crossing `CHSH > 2` at `alpha_min = 0.2500` (`CHSH = 2.02505`); Hall 2016 singlet bound `alpha_min = 0.1382`.
+  - **Direct Unified Portal (`g1 = alpha`):** `M = 0.0760 / 0.2500 = 0.304 < 1` -> **`NO-GO`**.
+  - **Hall 2016 Singlet Bound (`M_Hall = 2*alpha`):** `M = 0.0760 / 0.1382 = 0.550 < 1` -> **`NO-GO`**.
+  - **Planck Damping Tail (`l = 501..1500`):** `M = 0.0526 / 0.1382 = 0.381 < 1` -> **`NO-GO`**.
+  - **Decoupled Dark Sector (`alpha_Bell != alpha_CMB`):** Unconstrained by primary CMB power spectra; awaits time-resolved Cosmic Bell quasar bitstreams.
