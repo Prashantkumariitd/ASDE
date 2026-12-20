@@ -1,0 +1,32 @@
+\documentclass[11pt,twocolumn]{article}
+\usepackage[margin=0.75in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{hyperref}
+
+\title{Cosmological Phase-Space, Dark-Goldstone $\Delta N_{\mathrm{eff}}$,\\
+Fat-Fractal, and Symplectic Gravity Constraints on Superdeterminism}
+\author{Prashant Kumar \and ASDE Research Swarm}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We investigate whether early-universe chaotic dynamics, reheating thermalisation, fractal invariant sets, or gravitational dephasing can sustain superdeterministic Bell correlations. Using FLRW Klein--Gordon simulations, ACT DR6.02 + Planck PR3 + DESI DR1 bounds, and optical/optomechanical Bell sweeps, we show: (1) positive-Lyapunov butterfly chaos ($\mathrm{FTLE}=+2.69\text{ to }+4.04$) destroys Bell correlations ($\mathrm{CHSH}<2$), whereas Hubble friction ($H=0.40$, $\mathrm{FTLE}=-0.7214$) compresses $D_2$ ($4.636\to 3.330$) and preserves short-range $\mathrm{CHSH}=2.4405\pm 0.0211$; (2) a post-inflationary $t=0.1\,\mathrm{s}$ comoving horizon ($\chi_H=3.15\times 10^{-5}\,\mathrm{Mpc}$) is $3.18\times 10^8\times$ smaller than opposite-sky Cosmic Bell quasars; (3) under the single-portal modelling identification $\alpha_{\mathrm{Bell}}=\alpha_{\mathrm{CMB}}$, full-covariance ACT DR6.02 TT+EE ($\alpha_{\max}=0.0760$) yields $M=\alpha_{\max}/\alpha_{\min}=0.304\text{--}0.550 < 1$, whereas a decoupled QCD--charm dark Goldstone ($f_a=9.3\text{--}50.2\,\mathrm{TeV}$) predicts $\Delta N_{\mathrm{eff}}=0.0712\text{--}0.1111$ for CMB-S4; (4) $D_8$ Cantor invariant sets require $D\ge 0.9781$ at $0.3\%$ optical precision (note that Marinkovic et al.\ 2018 has $\chi^2_{\mathrm{QM}}/\mathrm{dof}=9.88$, so dispersion-rescaled data do not yet exclude $D\le 0.9196$ at $>2\sigma$); and (5) energy-conserving symplectic gravitational dephasing evades Gran Sasso X-ray heating and predicts Bell collapse at $\tau_{\mathrm{crit}}=1.19\,\mu\mathrm{s}$ ($m=10^{-14}\,\mathrm{kg}$) and $0.30\,\mu\mathrm{s}$ for BMV.
+\end{abstract}
+
+\section{FLRW Attractor vs.\ Butterfly Chaos}
+Extending the 1+1D Mexican-hat Klein--Gordon system ($L=12.0, dx=0.1, dt=0.025, \lambda_{\mathrm{MH}}=30.0, g_1=2.3$) with Hubble friction $-3H\partial_t\mathbf{E}_a$ and quartic mixing $V_{\mathrm{mix}}=\frac{1}{2}g_{\mathrm{mix}}(\mathbf{E}_1\cdot\mathbf{E}_2)^2$ demonstrates that positive-Lyapunov chaos ($g_{\mathrm{mix}}>0$, $\mathrm{FTLE}=+2.69\text{ to }+4.04$) scrambles causal-past phase memory ($\mathrm{CHSH}=1.977\to 1.630$, $\mathrm{NS}_{\max}\le 1.11\times 10^{-16}$). Pure Hubble contraction ($H=0.40, g_{\mathrm{mix}}=0$) compresses the unnormalized 8D correlation dimension ($D_2: 4.636\to 3.330$) and maintains $\mathrm{CHSH}=2.44050\pm 0.0211$ ($N=2{,}026$ of $25{,}000$ events, $I(X;Y)=5.98\times 10^{-6}\ll 3.56\times 10^{-4}$ null expectation).
+
+\section{Conditional Single-Portal Exclusion and $\Delta N_{\mathrm{eff}}$ Window}
+At $t=0.1\,\mathrm{s}$ ($T=2.72\,\mathrm{MeV}, g_{*s}=10.75$), $\chi_H=3.15\times 10^{-5}\,\mathrm{Mpc}$ falls short of opposite-sky Cosmic Bell quasars ($\sim 10\,\mathrm{Gpc}$) by $3.18\times 10^8\times$, requiring $\ge 19.6$ pre-inflationary $e$-folds ($\ge 60.4$ at $T_{\mathrm{reh}}=10^{15}\,\mathrm{GeV}$). Under a heuristic Gaussian-channel analogy ($c_{\mathrm{mode}}=\frac{1}{2}\log_2(1+\alpha^2)$ at $\alpha\le 0.10$), CMB modes ($\ell\le 2500$) hold $\sim 44{,}860$~bits.
+
+Using the full correlated covariance matrix of ACT DR6.02 CMB-only bandpowers (\texttt{dr6\_data\_cmbonly.fits}, $\ell=501\text{--}2500$), a joint TT+EE GLS fit yields $\Delta C_\ell/C_\ell = -0.00195\pm 0.00295$ ($95\%$~UB $0.00578\implies \alpha_{\max}=0.0760$). Under the explicit single-portal modelling assumption $\alpha_{\mathrm{Bell}}=\alpha_{\mathrm{CMB}}$ (with $g_1=\alpha$ requiring $\alpha_{\min}=0.2500$ for $\mathrm{CHSH}>2$, or Hall's singlet $\alpha_{\min}=0.1382$), we obtain $M=\alpha_{\max}/\alpha_{\min}=0.304\text{--}0.550 < 1$. This conditional exclusion does not constrain a decoupled dark sector ($\alpha_{\mathrm{Bell}}\neq\alpha_{\mathrm{CMB}}$). For two decoupled real Goldstones freezing out at $T_{\mathrm{dec}}=0.20\text{--}2.00\,\mathrm{GeV}$ ($f_a=9.3\text{--}50.2\,\mathrm{TeV}$), $\Delta N_{\mathrm{eff}}=0.0712\text{--}0.1111$ remains allowed at $95\%$~CL by ACT DR6 + Planck + DESI DR1 + BBN ($N_{\mathrm{eff}}=2.89\pm 0.11$, physical $95\%$~UB $0.1374$) at $2.05\sigma\text{--}2.41\sigma$ tension, providing a $2.37\sigma\text{--}3.70\sigma$ target for CMB-S4.
+
+\section{Fat-Fractal Bounds and Symplectic Gravitational Dephasing}
+Unweighted dynamical $D_8$ fractal maps ($D_2=0.133\text{--}0.144$) remain classically bounded ($\mathrm{CHSH}\le 1.981$). On an interior $D_8$ Cantor set with Hall's measure, summed chained-Bell inequalities ($K=2\dots 64$) cancel gaps ($|\Delta I_K|/K < 10^{-5}$), whereas $64$-angle continuous sweeps require $D\ge 0.9781$ at $0.3\%$ optical precision and $D\ge 0.9889$ at $0.1\%$ precision ($5\sigma$-testable with $4.57\times 10^4$--$6.85\times 10^5$ coincidences/angle). On Marinkovic et al.\ (2018, Zenodo \texttt{4084706}), Poisson-only errors give $\chi^2_{\mathrm{QM}}=286.45$ ($\mathrm{dof}=29$, $\chi^2/\mathrm{dof}=9.88$), indicating unmodeled phase-drift systematics; rescaling by $9.88$ reduces $\Delta\chi^2$ to $+0.43\text{ to }+2.77$ ($<1.7\sigma$), so that dataset alone does not exclude $D\le 0.9196$.
+
+Finally, replacing stochastic Di\'osi--Penrose collapse with energy-conserving symplectic gravitational dephasing ($\omega_G = G m^2/(\hbar R_0)$ at $R_0=0.54\times 10^{-10}\,\mathrm{m}$) avoids Gran Sasso X-ray heating and predicts Bell collapse ($\phi_G > 1.3916\,\mathrm{rad}$) at $\tau_{\mathrm{crit}}=1.19\,\mu\mathrm{s}$ for $m=10^{-14}\,\mathrm{kg}$ and $0.30\,\mu\mathrm{s}$ for BMV ($2\times 10^{-14}\,\mathrm{kg}$).
+
+\end{document}

@@ -1,0 +1,72 @@
+\documentclass[11pt,twocolumn]{article}
+\usepackage[margin=0.75in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{hyperref}
+
+\title{Causal-Past Goldstone Field Dynamics for Bell Correlations:\\
+3+1D Simulations, Predictability Limits, and Structural Obstructions}
+\author{Prashant Kumar \and ASDE Research Swarm}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We investigate whether a local, relativistically causal, measurement-dependent hidden-variable model can approximate quantum singlet correlations across continuous measurement angles without faster-than-light signalling or setting--setting mutual information $I(X;Y)$. Using 1+1D and 3+1D relativistic nonlinear Klein--Gordon simulations and forward-in-time Langevin dynamics on $S^2$, we establish both positive approximations and sharp structural obstructions: (1) a single-mode linear Gaussian common-cause field forces $I(X;Y)\ge 6.75\times 10^{-3}$~bits; (2) a two-mode $U(1)$ Mexican-hat Goldstone field ($\lambda_{\mathrm{MH}}=20\text{--}50$) eliminates $I(X;Y)$ and stabilizes radial amplitude blowup; (3) a parity-symmetric source coupling $V(\boldsymbol{\lambda};\mathbf{E}_1,\mathbf{E}_2)$ evolved via a forward Langevin SDE approximates $-\cos(\Delta\theta)$ to $3.65\%$--$4.28\%$ RMS in 3+1D ($\mathrm{CHSH}=2.70821$--$2.81801$); and (4) a true causal-past symplectic Klein--Gordon model (\texttt{PHYS-38}) with zero future-setting insertion achieves $\mathrm{CHSH}=2.79945$ at $d_{\mathrm{sep}}=0.5$ ($\mathrm{NS}_{\max}\le 5.55\times 10^{-17}$) and decays naturally to $1.88317$ at $d_{\mathrm{sep}}=4.0$. Crucially, we document key limitations omitted from naive accounts: reproducing $\mathrm{CHSH}>2.5$ via causal-past predictability (\texttt{PHYS-18/19}) requires high source-to-setting predictability ($r_{SX}=0.99355$), degrades from $\mathrm{CHSH}=2.5951$ to $2.2464$ under $\sigma_{\mathrm{RNG}}=0.25$ noise, requires tuned $g_1\in[2.0,2.3]$ (overshooting Tsirelson's bound for $g_1\ge 2.4$), and relies on phenomenological source reweighting in the 3+1D sector.
+\end{abstract}
+
+\section{Introduction and Scope}
+Bell's theorem excludes local hidden-variable models satisfying measurement independence, $P(\lambda\mid x,y)=P(\lambda)$. Relaxing measurement independence via a common cause in the shared causal past $J^-(S)\cap J^-(X)\cap J^-(Y)$ remains logically open, but requires an explicit relativistic field dynamics that avoids per-angle optimization, preserves no-signalling, and respects setting-independence bounds. Here we report the theoretical and numerical progression (\texttt{PHYS-09-08} through \texttt{PHYS-38}) within the Autonomous Scientific Discovery Engine (ASDE), foregrounding both working causal approximations and their failure modes.
+
+\section{Causal-Cone Obstructions and Setting Predictability}
+In a 1+1D Lorentz-invariant causal-cone embedding (\texttt{PHYS-10}--\texttt{12}), a single shared scalar field forces $I(X;Y)\ge 6.75\times 10^{-3}$~bits. Introducing two independent fields $(\mathbf{E}_1,\mathbf{E}_2)\in\mathbb{R}^2$ (spanning the equatorial $S^1\subset S^2$ submanifold) eliminates $I(X;Y)=0$, yet fixed rotationally invariant detector laws on uniform $\boldsymbol{\lambda}\in S^2$ remain classically bounded ($\mathrm{CHSH}=1.95172\le 2$, \texttt{PHYS-16}).
+
+To generate local settings without retrocausality, Alice and Bob read their binary settings $X,Y\in\{0,1\}$ from the local field phases $\theta_A=\arg(\mathbf{E}_1(x_A,t_M))$ and $\theta_B=\arg(\mathbf{E}_2(x_B,t_M))$ (within $0.45\,\mathrm{rad}$ canonical windows). In the predictability-threshold audit (\texttt{PHYS-18/19}), varying the correlation length $\ell_0\in[0.5,16.0]$ and additive RNG noise $\sigma_{\mathrm{RNG}}\in[0.0,1.0]$ reveals a strict trade-off:
+\begin{itemize}
+\item At $\ell_0=16.0$ and $\sigma_{\mathrm{RNG}}=0$, source--setting predictability reaches $r_{SX}=0.99355$ with $\mathrm{CHSH}=2.59510$ ($5.47\%$ RMS).
+\item Adding moderate local RNG noise ($\sigma_{\mathrm{RNG}}=0.25$) drops predictability to $r_{SX}=0.96392$ and degrades $\mathrm{CHSH}$ to $2.24635$ ($10.23\%$ RMS); at $\ell_0=0.5$, $\mathrm{CHSH}$ hovers near the classical boundary ($2.0004$--$2.0647$).
+\end{itemize}
+Thus, causal-past models are highly sensitive to genuine local RNG entropy.
+
+\section{3+1D Mexican-Hat Goldstone PDE + Forward Langevin SDE}
+We evolve two independent two-component fields $\mathbf{E}_1,\mathbf{E}_2\in\mathbb{R}^2$ under the relativistic Klein--Gordon equation with Mexican-hat stabilization:
+\begin{equation}
+\partial_t^2 \mathbf{E}_a - \nabla^2 \mathbf{E}_a + \lambda_{\mathrm{MH}}(\|\mathbf{E}_a\|^2 - 1)\mathbf{E}_a = 0, \quad a\in\{1,2\}.
+\end{equation}
+Unstabilized Gaussian amplitudes ($\lambda_{\mathrm{MH}}=0$) suffer fourth-power Boltzmann blowup ($\mathrm{CHSH}=3.996$, \texttt{PHYS-29}--\texttt{30}). At $\lambda_{\mathrm{MH}}=20$--$50$, the radial mode stabilizes onto $S^1$. At the source $S$, an initially uniform spin $\boldsymbol{\lambda}_0\in S^2$ evolves forward in time under the parity-symmetric tangent-plane Langevin SDE
+\begin{equation}
+d\boldsymbol{\lambda} = -\nabla_{S^2} V(\boldsymbol{\lambda};\mathbf{E}_1,\mathbf{E}_2)\,dt + \sqrt{2}\,d\mathbf{W}_{S^2},
+\end{equation}
+with $V = -(\mathbf{E}_1\cdot\mathbf{E}_2)[g_1 u + g_2\tanh(8u)]$ and $u=(\mathbf{E}_1\cdot\boldsymbol{\lambda})(\mathbf{E}_2\cdot\boldsymbol{\lambda})$ (embedding $\mathbf{E}_a\in\mathbb{R}^2\hookrightarrow\mathbb{R}^3$ with $z=0$). Detectors output $A=\mathrm{sgn}(\mathbf{x}\cdot\boldsymbol{\lambda})$ and $B=-\mathrm{sgn}(\mathbf{y}\cdot\boldsymbol{\lambda})$.
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Simulation & Cont. RMS & CHSH $|S|$ \\
+\midrule
+1+1D PDE ($dx=0.10$) & $0.0211\pm 0.0018$ & $2.850\pm 0.028$ \\
+1+1D PDE ($dx=0.05$) & $0.0265\pm 0.0023$ & $2.814\pm 0.036$ \\
+1+1D Forward SDE & $0.02724$ & $2.77287$ \\
+3+1D PDE + SDE ($g_2=-0.47\,\tanh$) & $0.03649$ & $2.70821$ \\
+3+1D Pure Quartic ($g_1=2.0,\,g_2=0$) & $0.04283$ & $2.71892$ \\
+3+1D Bilinear-in-$\lambda$ ($g_1=2.3,\,g_2=0$) & $0.03671$ & $2.81801$ \\
+3+1D Algebraic Mediator ($\alpha_1=0.5,\,\alpha_2=4.4$) & $0.03688$ & $2.81424$ \\
+\bottomrule
+\end{tabular}
+\caption{Summary of relativistic PDE, forward Langevin SDE, and 3+1D reweighting approximations (\texttt{PHYS-31C}--\texttt{37}). Note: for $2\times 2$ binary tables, NPA $Q_1$ feasibility reduces to $|S|\le 2\sqrt{2}$ and is not an independent discriminator.}
+\end{table}
+
+\section{True Causal-Past Symplectic Klein--Gordon (\texttt{PHYS-38})}
+To eliminate phenomenological $(a,b)$ insertion in \texttt{PHYS-36B/37}, \texttt{PHYS-38} evolves $(\mathbf{E}_1,\mathbf{E}_2)$ via energy-conserving Velocity-Verlet Klein--Gordon dynamics ($|\Delta H/H|=1.23\times 10^{-3}$, zero damping/noise) from $t=0$ to $t_S=1.0$ and $t_M=2.0$ ($2{,}500$ events). The source $S$ weights $\boldsymbol{\lambda}$ using only local fields at $(0,t_S)$, while Alice and Bob read forward-propagated phases at $(\pm d_{\mathrm{sep}},t_M)$. This yields $\mathrm{NS}_{\max}\le 5.55\times 10^{-17}$ and natural causal decay with separation: $\mathrm{CHSH}=2.79945$ ($d_{\mathrm{sep}}=0.5$) $\to 2.34895$ ($1.0$) $\to 2.03106$ ($2.0$) $\to 1.88317$ ($4.0$).
+
+\section{Limitations and Open Theoretical Gaps}
+\begin{enumerate}
+\item \textbf{Approximate, Tuned Reproduction:} The 3+1D models approximate $-\cos(\Delta\theta)$ to $3.65\%$--$4.28\%$ RMS rather than exact QM reproduction; coupling $g_1$ is tuned to $[2.0,2.3]$, and $g_1\ge 2.4$ produces superquantum correlations ($|S|>2\sqrt{2}$).
+\item \textbf{Missing Covariant Mediator:} \texttt{PHYS-37} uses an algebraic auxiliary field $\mathcal{L}_{\mathrm{med}}=\chi[\alpha_1 u+\alpha_2(\mathbf{E}_1\cdot\mathbf{E}_2)]-\frac{1}{2}\chi^2$ without a propagating $\partial_\mu\chi\,\partial^\mu\chi$ kinetic term.
+\item \textbf{RNG Noise Sensitivity:} Causal-past models degrade rapidly under injected local RNG noise (\texttt{PHYS-18/19}).
+\end{enumerate}
+
+\end{document}
