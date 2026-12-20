@@ -38,6 +38,14 @@ We present a uniform empirical audit of public Bell-test and cosmological datase
 \end{abstract}
 
 % =====================================================================
+\section{Estimators and statistical methods}
+For each Bell dataset we evaluate setting--setting mutual information $I(X;Y) = \sum_{x,y} P(x,y)\log_2\!\bigl[P(x,y)/(P(x)P(y))\bigr]$ and, for NIST photonic trials, Eberhard's $J$ statistic~\cite{Eberhard1993} normalised by total trials $N$,
+\begin{equation}
+J = \frac{N_{++}(a_1,b_1) - N_{+0}(a_1,b_2) - N_{0+}(a_2,b_1) - N_{++}(a_2,b_2)}{N},
+\end{equation}
+where $J>0$ violates local realism without fair-sampling assumptions. Temporal setting-switch memory at lag $\tau$ is quantified via the transition-response contrast $R(\tau) = \langle O_t \mid X_t \neq X_{t-\tau}\rangle - \langle O_t \mid X_t = X_{t-\tau}\rangle$ (and analogously for sub-trial arrival-slot means across the four joint transition classes $\{00,01,10,11\}$). For every null test with observed standard error $\sigma_{\mathrm{obs}}$, we report the two-sided $95\%$~CL Minimum Detectable Effect $\MDE = 1.96\,\sigma_{\mathrm{obs}}$.
+
+% =====================================================================
 \section{Laboratory Bell audits and minimum detectable effects}
 \begin{itemize}
 \item \textbf{NIST photonic Bell tests (\texttt{19\_45} and \texttt{02\_54}, $\sim3.86\times10^{8}$ trials)~\cite{Shalm2015}.} In \texttt{19\_45} ($182{,}652{,}095$ trials), we verify setting--setting independence $I(X;Y)=4.787\times10^{-9}$~bits and standard Bell violation (Eberhard $J=+1.103\times10^{-5}$, $+2.42\sigma$; combined \texttt{19\_45}+\texttt{02\_54} $J=+1.39\times10^{-5}$, $+3.45\sigma$~\cite{Eberhard1993}; minimum Hall $M=3.71\times10^{-5}$). In \texttt{02\_54} ($2.03\times10^{8}$ trials), the $10\,\mu\mathrm{s}$ setting-switch memory ($J_{\mathrm{same}}-J_{\mathrm{flip}}=-0.85\sigma$) and multi-delay transition response $R(\tau)$ across $10$--$500\,\mu\mathrm{s}$ are consistent with zero ($|Z|\le1.96\sigma$), yielding a $95\%$~CL $\MDE=1.4\times10^{-4}$ (fractional). A $20$-block ($1{,}000$-resample) bootstrap of sub-trial photon arrival-slot timing across the predefined $16$-bit pulse-slot mask and all four transition classes is likewise null (Alice $|Z|\le1.59\sigma$; Bob $|Z|\le1.87\sigma$). Sensitivity checks across $N_{\mathrm{blocks}}\in\{20,40,80\}$ and between lowest-set-bit and multi-bit mean-slot encodings remain consistent with null ($|Z|\le1.97\sigma$ for Alice and $|Z|\le2.18\sigma$ for Bob; \texttt{badSyncInfo} is a $(4,264328)$ frame-level sync array rather than a per-trial mask).
