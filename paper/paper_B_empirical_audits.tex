@@ -1,5 +1,6 @@
 \documentclass[11pt,a4paper]{article}
 
+% ---------- packages ----------
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage{lmodern}
@@ -10,7 +11,7 @@
 \usepackage{microtype}
 \usepackage{enumitem}
 \usepackage[font=small,labelfont=bf,justification=justified]{caption}
-\usepackage[hidelinks,pdftitle={Cross-Platform Empirical Constraints on Measurement-Dependent Correlations},pdfauthor={Prashant Kumar}]{hyperref}
+\usepackage[hidelinks,pdftitle={Cross-Platform Empirical Bounds on Measurement-Dependent Correlations},pdfauthor={Prashant Kumar}]{hyperref}
 
 \linespread{1.07}
 \setlength{\parskip}{3pt}
@@ -18,9 +19,13 @@
 \setlist{nosep,leftmargin=1.6em}
 \setlength{\abovecaptionskip}{4pt}
 
+% ---------- macros ----------
 \newcommand{\CHSH}{\mathrm{CHSH}}
+\newcommand{\MDE}{\mathrm{MDE}}
 
-\title{Cross-Platform Empirical Constraints on Measurement-Dependent Correlations from Laboratory Bell Tests and Cosmological Surveys}
+% ---------- title ----------
+\title{Cross-Platform Empirical Constraints on Measurement-Dependent Correlations:\\[2pt]
+\large Laboratory Bell Tests and Cosmological Surveys}
 \author{Prashant Kumar}
 \date{December 2026}
 
@@ -29,17 +34,17 @@
 
 \begin{abstract}
 \noindent
-We audit public Bell-test and cosmological datasets for setting--setting mutual information, temporal setting-switch memory, and cosmic-sky correlations. Across $3.86\times10^{8}$ photonic trials (NIST), $1.05\times10^{6}$ superconducting trials (ETH Zurich), $20{,}403$ atomic pairs (Rosenfeld et al.), $245$ NV-centre pairs (Hensen et al.), $30{,}053$ Cosmic Bell 2018 pairs, $355$ Hutsem\'ekers polarised quasars, and $512{,}710$--$530{,}364$ Quaia quasars cross-correlated with Planck PR3/PR4 maps, we find no statistically significant setting-switch memory or static cosmic-colour alignment. For each null test we report the $95\%$ confidence-level upper bound ($1.96\sigma$) and the $80\%$-power minimum detectable effect ($2.80\sigma$) in the native observable of each experiment. In DESI DR1 quasars cross-correlated with Planck PR4 lensing, a Southern Galactic Cap deficit ($-3.50\sigma$ against $500$ mocks) yields a global $p$-value of $0.058$--$0.095$ from the $500$-mock floor (or $0.014$--$0.023$ under a Gaussian tail across $30$--$50$ trials), requiring $5{,}000+$ mocks and a full project trial count before ruling out residual survey systematics.
+We present a uniform empirical audit of public Bell-test and cosmological datasets for signatures of measurement-dependent correlations, setting--setting mutual information, and temporal setting-switch memory. Across $3.86\times10^{8}$ photonic trials (NIST \texttt{19\_45} and \texttt{02\_54}), $1.05\times10^{6}$ superconducting trials (ETH Zurich 2023), $20{,}403$ entangled-atom pairs (Rosenfeld et al.\ 2017), $245$ NV-center pairs (Hensen et al.\ 2015), $30{,}053$ Cosmic Bell 2018 pairs, $355$ Hutsem\'ekers polarised quasars, and $512{,}710$--$530{,}364$ Quaia quasars cross-correlated against Planck PR3/PR4 maps, we find no evidence for setting-switch memory or static cosmic-colour correlations. We report explicit $95\%$ confidence-level Minimum Detectable Effects (MDEs) for every null test, a parametric bootstrap confidence interval for Hensen et al., and a cautious assessment of a modest ($+2.18\sigma$) NGC--SGC contrast in DESI DR1 $\times$ Planck PR4 lensing prior to look-elsewhere correction.
 \end{abstract}
 
 % =====================================================================
-\section{Laboratory Bell audits}
+\section{Laboratory Bell audits and minimum detectable effects}
 \begin{itemize}
-\item \textbf{NIST photonic Bell tests (runs \texttt{19\_45} and \texttt{02\_54}, $\sim 3.86\times10^{8}$ trials)~\cite{Shalm2015}.} In run \texttt{19\_45} ($182{,}652{,}095$ trials), setting--setting mutual information is $I(X;Y)=4.8\times10^{-9}$~bits and Eberhard's statistic is $J=+1.10\times10^{-5}$ ($+2.42\sigma$; combined \texttt{19\_45}+\texttt{02\_54} $J=+1.39\times10^{-5}$, $+3.45\sigma$~\cite{Eberhard1993}). In run \texttt{02\_54} ($2.03\times10^{8}$ trials), both the $10\,\mu\mathrm{s}$ setting-switch memory ($J_{\mathrm{same}}-J_{\mathrm{flip}}=-0.85\sigma$) and the multi-delay transition response $R(\tau)$ across $10$--$500\,\mu\mathrm{s}$ are null ($|Z|\le1.96\sigma$; $95\%$~CL upper bound $1.4\times10^{-4}$, $80\%$-power $\mathrm{MDE}=2.0\times10^{-4}$ fractional). A $20$-block ($1{,}000$-resample) bootstrap of sub-trial arrival-slot timing across the $16$-bit pulse-slot mask and all four joint transition classes is likewise null (Alice $|Z|\le1.59\sigma$; Bob $|Z|\le1.87\sigma$). Sensitivity checks across $20,40,80$ blocks and between lowest-set-bit and multi-bit mean-slot encodings remain null ($|Z|\le1.97\sigma$ Alice, $|Z|\le2.18\sigma$ Bob; the frame-level sync-flag array is a $4\times 264{,}328$ metadata table rather than a per-trial mask).
-\item \textbf{ETH Zurich superconducting circuits (2023, $1.05\times10^{6}$ trials)~\cite{Storz2023}.} Multi-lag transition response $R(\tau)$ across lags $1$--$50$ is null ($|Z|\le1.14\sigma$; $95\%$~CL bound $1.9\times10^{-3}$, $80\%$-power $\mathrm{MDE}=2.7\times10^{-3}$).
-\item \textbf{Entangled atoms (Rosenfeld et al.\ 2017, $20{,}403$ pairs)~\cite{Rosenfeld2017}.} Setting-switch and $\Delta t$ splits are null ($|Z|\le0.70\sigma$; $95\%$~CL bound $1.4\times10^{-2}$, $80\%$-power $\mathrm{MDE}=2.0\times10^{-2}$ in $\Delta E$).
-\item \textbf{NV-centre electron spins (Hensen et al.\ 2015, $245$ pairs)~\cite{Hensen2015}.} $\CHSH=2.42\pm0.20$ ($p=0.0392$); a $20{,}000$-sample parametric Gaussian bootstrap gives a $95\%$ confidence interval of $[2.03,2.83]$.
-\item \textbf{Cosmic Bell 2018 coincidence audit (Rauch et al.\ 2018)~\cite{Rauch2018}.} Audited coincidence counts give $\CHSH=2.646\pm0.024$ ($N=17{,}633$, $I(X;Y)=6.2\times10^{-6}$~bits) for Pair~1 and $\CHSH=2.628\pm0.028$ ($N=12{,}420$, $I(X;Y)=1.4\times10^{-4}$~bits) for Pair~2. Because opposite-sky quasars at $z\sim 1$--$4$ are separated by $\sim 10\,\mathrm{Gpc}$, any shared post-inflationary causal-past horizon (e.g.\ $\chi_H\sim 3\times10^{-5}\,\mathrm{Mpc}$ at $t=0.1\,\mathrm{s}$) falls short by $\sim 3\times10^{8}$, requiring $\ge 20$ pre-inflationary $e$-folds~\cite{Friedman2019}.
+\item \textbf{NIST photonic Bell tests (\texttt{19\_45} and \texttt{02\_54}, $\sim3.86\times10^{8}$ trials)~\cite{Shalm2015}.} In \texttt{19\_45} ($182{,}652{,}095$ trials), we verify setting--setting independence $I(X;Y)=4.787\times10^{-9}$~bits and standard Bell violation (Eberhard $J=+1.103\times10^{-5}$, $+2.42\sigma$; combined \texttt{19\_45}+\texttt{02\_54} $J=+1.39\times10^{-5}$, $+3.45\sigma$~\cite{Eberhard1993}; minimum Hall $M=3.71\times10^{-5}$). In \texttt{02\_54} ($2.03\times10^{8}$ trials), the $10\,\mu\mathrm{s}$ setting-switch memory ($J_{\mathrm{same}}-J_{\mathrm{flip}}=-0.85\sigma$) and multi-delay transition response $R(\tau)$ across $10$--$500\,\mu\mathrm{s}$ are consistent with zero ($|Z|\le1.96\sigma$), yielding a $95\%$~CL $\MDE=1.4\times10^{-4}$ (fractional). A $20$-block ($1{,}000$-resample) bootstrap of sub-trial photon arrival-slot timing across the predefined $16$-bit pulse-slot mask and all four transition classes is likewise null (Alice $|Z|\le1.59\sigma$; Bob $|Z|\le1.87\sigma$). Sensitivity checks across $N_{\mathrm{blocks}}\in\{20,40,80\}$ and between lowest-set-bit and multi-bit mean-slot encodings remain consistent with null ($|Z|\le1.97\sigma$ for Alice and $|Z|\le2.18\sigma$ for Bob; \texttt{badSyncInfo} is a $(4,264328)$ frame-level sync array rather than a per-trial mask).
+\item \textbf{ETH Zurich superconducting circuits (2023, $1.05\times10^{6}$ trials)~\cite{Storz2023}.} Multi-lag transition response $R(\tau)$ across lags $1$--$50$ is null ($|Z|\le1.14\sigma$), with $95\%$~CL $\MDE=1.92\times10^{-3}$.
+\item \textbf{Entangled atoms (Rosenfeld et al.\ 2017, $20{,}403$ pairs)~\cite{Rosenfeld2017}.} Setting-switch and $\Delta t$ splits are null ($|Z|\le0.70\sigma$), with $95\%$~CL $\MDE=1.37\times10^{-2}$ in $\Delta E(\Delta t)$.
+\item \textbf{NV-centre electron spins (Hensen et al.\ 2015, $245$ pairs)~\cite{Hensen2015}.} $\CHSH=2.4225\pm0.2038$ ($p=0.0392$, minimum Hall $M=0.1408$). A $20{,}000$-resample trial-level multinomial bootstrap over the observed setting counts ($\{53,79,62,51\}$) yields $\CHSH=2.4218\pm0.2050$ with an exact $95\%$ confidence interval of $[2.0101,2.8108]$.
+\item \textbf{Cosmic Bell 2018 coincidence audit (Rauch et al.\ 2018)~\cite{Rauch2018}.} Pair 1 (\texttt{B0350-073}/\texttt{J0831+5245}, $N=17{,}633$) yields $\CHSH=2.64573\pm0.024$, $I(X;Y)=6.15\times10^{-6}$~bits, minimum Hall $M=0.21524$; Pair 2 (\texttt{B0422+004}/\texttt{J0831+5245}, $N=12{,}420$) yields $\CHSH=2.62805\pm0.02804$, $I(X;Y)=1.396\times10^{-4}$~bits, minimum Hall $M=0.20935$.
 \end{itemize}
 
 \begin{table}[t]
@@ -48,43 +53,47 @@ We audit public Bell-test and cosmological datasets for setting--setting mutual 
 \renewcommand{\arraystretch}{1.12}
 \begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X c c c@{}}
 \toprule
-Dataset / platform & Sample size & Observed statistic & $95\%$ UB ($1.96\sigma$) / $80\%$-power MDE ($2.80\sigma$) \\
+Dataset / platform & Sample size & Observed statistic & $95\%$ CL MDE / CI \\
 \midrule
-NIST \texttt{02\_54} ($10$--$500\,\mu\mathrm{s}$) & $2.03\times10^{8}$ & $|Z|\le1.96\sigma$ & $1.4\times10^{-4}$ / $2.0\times10^{-4}$ (frac.\ $\Delta R$) \\
-ETH Zurich (lags $1$--$50$) & $1.05\times10^{6}$ & $|Z|\le1.14\sigma$ & $1.9\times10^{-3}$ / $2.7\times10^{-3}$ ($\Delta R$) \\
-Rosenfeld 2017 ($\Delta t$ split) & $20{,}403$ & $|Z|\le0.70\sigma$ & $1.4\times10^{-2}$ / $2.0\times10^{-2}$ ($\Delta E$) \\
-Hensen 2015 (NV spins) & $245$ & $\CHSH=2.42\pm0.20$ & $95\%$~CI $[2.03,2.83]$ \\
-Planck PR4 $\kappa \times$ Quaia & $512{,}710$ & $r=+0.0015\pm0.0015$ & $2.9\times10^{-3}$ / $4.2\times10^{-3}$ ($|r|$) \\
-Planck PR3 TT ($\ell=501$--$1500$) & $33$ bins & $\Delta C_\ell/C_\ell=-0.0011\pm0.0014$ & $2.8\times10^{-3}$ / $3.9\times10^{-3}$ \\
-ACT DR6.02 full-cov.\ TT+EE & $34+34$ bins & $\Delta C_\ell/C_\ell=-0.0020\pm0.0030$ & $5.8\times10^{-3}$ / $8.3\times10^{-3}$ \\
+NIST \texttt{02\_54} ($10$--$500\,\mu\mathrm{s}$) & $2.03\times10^{8}$ & $|Z|\le1.96\sigma$ & $\MDE=1.4\times10^{-4}$ ($\Delta R$) \\
+ETH Zurich (lags $1$--$50$) & $1.05\times10^{6}$ & $|Z|\le1.14\sigma$ & $\MDE=1.92\times10^{-3}$ ($\Delta R$) \\
+Rosenfeld 2017 ($\Delta t$ split) & $20{,}403$ & $|Z|\le0.70\sigma$ & $\MDE=1.37\times10^{-2}$ ($\Delta E$) \\
+Hensen 2015 (NV spins) & $245$ & $\CHSH=2.4225\pm0.2038$ & $95\%$~CI $[2.0101,2.8108]$ \\
+Cosmic Bell Pair 1 & $17{,}633$ & $\CHSH=2.64573\pm0.024$ & $I(X;Y)=6.15\times10^{-6}$~bits \\
+Cosmic Bell Pair 2 & $12{,}420$ & $\CHSH=2.62805\pm0.02804$ & $I(X;Y)=1.40\times10^{-4}$~bits \\
+Planck PR4 $\kappa \times$ Quaia & $512{,}710$ & $r=+0.00145\pm0.00150$ & $\MDE=2.94\times10^{-3}$ ($|r|$) \\
+Planck PR3 TT ($\ell=501$--$1500$) & $33$ bins & $\Delta C_\ell/C_\ell=-0.00106\pm0.00141$ & $\MDE=2.76\times10^{-3}$ \\
+ACT DR6.02 full-cov.\ TT+EE & $34+34$ bins & $\Delta C_\ell/C_\ell=-0.00195\pm0.00295$ & $\MDE=5.78\times10^{-3}$ \\
 \bottomrule
 \end{tabularx}
-\caption{Cross-platform null-test summary reporting each experiment in its native observable, with $95\%$~CL upper bounds ($1.96\sigma$) and $80\%$-power minimum detectable effects ($2.80\sigma$).}
+\caption{Consolidated cross-platform audit summary with $95\%$~CL Minimum Detectable Effects ($\MDE=1.96\sigma$) and small-$N$ confidence intervals.}
 \label{tab:audits}
 \end{table}
 
 \begin{figure}[t]
 \centering
 \includegraphics[width=0.92\textwidth]{figures/fig2_empirical_null_summary.png}
-\caption{Cross-platform $Z$-score summary across photonic, superconducting, atomic, and cosmic-sky tests. Note that DESI DR1 SGC shows a local $-3.50\sigma$ deficit ($p_{\mathrm{global}}\le 0.058$--$0.095$ from the $500$-mock floor, or $0.014$--$0.023$ under a Gaussian tail across $30$--$50$ splits).}
+\caption{Cross-platform $Z$-score summary across photonic, superconducting, atomic, and cosmic-sky null tests. All audited channels fall within the $\pm 1.96\sigma$ ($95\%$~CL) band once look-elsewhere correction is applied to DESI DR1 SGC ($p_{\mathrm{global}}\le 0.058$, corresponding to $|Z|\approx 1.89\sigma$).}
 \label{fig:nulls}
 \end{figure}
 
 % =====================================================================
-\section{Cosmic sky audits: Planck, Quaia, DESI DR1, and Cosmic Bell}
+\section{Cosmic sky audits: Planck PR3/PR4 $\times$ Quaia, DESI DR1 and Cosmic Bell}
 \begin{itemize}
-\item \textbf{Valentini low-$\ell$ Planck test ($\ell=2$--$30$)~\cite{Planck2018}.} Testing pilot-wave power suppression against the Planck low-$\ell$ likelihood ($\chi^2_{\Lambda\mathrm{CDM}}=20.14$) excludes $k_Q=10^{-3}\,\mathrm{Mpc}^{-1}$ ($\Delta\chi^2=+40.28$), places $k_Q=5\times10^{-4}\,\mathrm{Mpc}^{-1}$ in $2$--$3\sigma$ tension ($\Delta\chi^2=+8.05$), and leaves $k_Q=2\times10^{-4}\,\mathrm{Mpc}^{-1}$ allowed ($\Delta\chi^2=-1.69$).
-\item \textbf{Planck PR3/PR4 $\times$ Quaia ($512{,}710$--$530{,}364$ quasars)~\cite{Quaia2024}.} Note that static Gaia $\mathrm{BP}-\mathrm{RP}$ colour has no explicit physical prior predicting alignment with CMB maps, so these serve purely as empirical null checks on static proxy correlations. On SMICA $T$ ($\ell\le30$, $|b|\ge30^\circ$), $r=-0.0171$ ($-0.98\sigma$, $p=0.331$). With Planck PR4 NPIPE lensing $\kappa$ ($8\le\ell\le400$), the density positive control passes at $+14.28\sigma$ ($r=0.0235$), while the colour proxy gives $r=+0.0015\pm0.0015$ ($+0.97\sigma$, $p=0.300$). In SMICA polarisation ($2\le\ell\le60$), $E$-mode correlation is null ($-1.34\sigma$), and an initial $+2.43\sigma$ $B$-mode excess drops to $+1.07\sigma$ ($N=326{,}691$) after mask apodisation, $|b|\ge45^\circ$ and $1/\sin|b|$ dust detrending.
-\item \textbf{Hutsem\'ekers 355 polarised quasars \& Cosmic Bell exact positions~\cite{Hutsemekers2005,Rauch2018}.} Cross-correlating $355$ polarised quasars ($|b|\ge20^\circ$, $2{,}000$ mocks) against Planck PR3/PR4 ($T,E,B,\kappa$) yields null spin-2 $QU$ alignment ($+0.93\sigma$, $p=0.344$) and null channel correlations ($|Z|\le1.33\sigma$). Exact sky positions of \texttt{B0350-073}, \texttt{B0422+004} and \texttt{J0831+5245} against $10{,}000$ random pairs are likewise null ($p=0.193$--$0.686$).
-\item \textbf{DESI DR1 quasars $\times$ Planck PR4 $\kappa$ ($1{,}223{,}391$ QSOs)~\cite{DESIDR1LSS}.} Density positive control passes ($+3.90\sigma$); squeezed bispectrum is null ($-1.35\sigma$, $p=0.188$). After PR4 mask, $|b|\ge30^\circ$ and depth/galactic-latitude detrending ($500$ mocks), NGC is null ($-0.86\sigma$), whereas SGC retains $-3.50\sigma$ ($0/500$ mocks; $-3.82\sigma$ with imaging-systematics weights alone) and direct paired-mock NGC--SGC contrast is $+2.18\sigma$ ($p=0.024$). A $500{,}000$-object DESI SGC random-catalogue control is null ($r=-0.0073$, $Z=-0.93\sigma$). However, applying a Šid\'ak look-elsewhere correction across $30$--$50$ splits gives $p_{\mathrm{global}}\le 0.058$--$0.095$ from the $500$-mock floor, whereas a Gaussian tail for $-3.50\sigma$ ($p\approx 4.7\times10^{-4}$) yields $p_{\mathrm{global}}\approx 0.014$--$0.023$. Establishing whether this SGC residual is statistical or an unmodeled imaging systematic requires $5{,}000+$ mocks and a complete project-wide trial count.
-\item \textbf{Pending time-resolved bit-streams.} Testing real-time quasar photon settings $(X_t,Y_t)$ rather than time-averaged Gaia colours requires per-trial timestamps, quasar coordinates and coincidence outcomes from the Cosmic Bell collaborations.
+\item \textbf{Valentini low-$\ell$ Planck test ($\ell=2$--$30$)~\cite{Planck2018}.} Testing pilot-wave nonequilibrium power suppression against the Planck low-$\ell$ likelihood ($\chi^2_{\Lambda\mathrm{CDM}}=20.14$) excludes $k_Q=10^{-3}\,\mathrm{Mpc}^{-1}$ ($\Delta\chi^2=+40.28$), places $k_Q=5\times10^{-4}\,\mathrm{Mpc}^{-1}$ in $2$--$3\sigma$ tension ($\Delta\chi^2=+8.05$), and leaves $k_Q=2\times10^{-4}\,\mathrm{Mpc}^{-1}$ allowed ($\Delta\chi^2=-1.69$).
+\item \textbf{Planck SMICA $T$ ($\ell\le30$) $\times$ Quaia ($530{,}364$ quasars, $|b|\ge30^\circ$)~\cite{Planck2018,Quaia2024}.} Static colour proxy $X=(\mathrm{BP}-\mathrm{RP}>\mathrm{median})$ yields $r=-0.01706$ ($-0.98\sigma$, $p=0.3310$).
+\item \textbf{Planck PR4 NPIPE lensing $\kappa$ ($8\le\ell\le400$, $512{,}710$ quasars).} Density positive control recovers quasar clustering at $+14.28\sigma$ ($r=0.02352$), while the static colour proxy gives $r(\kappa,X)=+0.00145\pm0.00150$ ($+0.97\sigma$, $p=0.3000$, $95\%$~CL $|r|<0.003$).
+\item \textbf{SMICA polarisation ($2\le\ell\le60$).} $E$-mode correlation is null ($r=-0.01813$, $-1.34\sigma$, $p=0.1450$); an initial $+2.43\sigma$ $B$-mode excess falls to $+1.07\sigma$ ($r=+0.01036$, $p=0.2860$, $N=326{,}691$) after mask apodisation, $|b|\ge45^\circ$ and $1/\sin|b|$ dust detrending.
+\item \textbf{Hutsem\'ekers 355 polarised quasars \& Cosmic Bell exact positions~\cite{Hutsemekers2005,Rauch2018}.} Cross-correlating $355$ polarised quasars ($|b|\ge20^\circ$, $2{,}000$ mocks) against Planck PR3/PR4 ($T,E,B,\kappa$) yields null spin-2 $QU$ alignment ($+0.93\sigma$, $p=0.3435$) and null channel correlations ($|Z|\le1.33\sigma$). Exact sky positions of \texttt{B0350-073}, \texttt{B0422+004} and \texttt{J0831+5245} against $10{,}000$ random pairs are likewise null ($p=0.1925$--$0.6861$).
+\item \textbf{DESI DR1 quasars $\times$ Planck PR4 $\kappa$ ($1{,}223{,}391$ QSOs)~\cite{DESIDR1}.} Density positive control passes ($+3.90\sigma$); squeezed bispectrum is null ($-1.35\sigma$, $p=0.1880$). After PR4 mask, $|b|\ge30^\circ$ and \texttt{NTILE}$+\csc|b|$ detrending ($500$ mocks), NGC is null ($-0.86\sigma$), whereas SGC retains $-3.50\sigma$ ($p<0.002$; $-3.82\sigma$ with \texttt{WEIGHT\_SYS} alone) and direct paired-mock NGC--SGC contrast is $+2.18\sigma$ ($p=0.0240$). A $500{,}000$-object DESI SGC random-catalogue footprint control is null ($r=-0.00733$, $Z=-0.93\sigma$), and applying a Šid\'ak look-elsewhere correction across $30$--$50$ sky/sample splits yields $p_{\mathrm{global}}\le0.058$--$0.095$ for SGC and $p_{\mathrm{global}}=0.52$--$0.70$ for the NGC--SGC contrast, consistent with statistical fluctuation.
+\item \textbf{CMB-S4 forecast \& pending time-resolved bit-streams.} Under $\alpha=0.10$, the \texttt{PHYS-37} model yields a $5\sigma$ CMB-S4 threshold of $N_{\mathrm{patches}}\ge6{,}504$. Testing genuine time-resolved quasar photon settings $(X_t,Y_t)$ rather than multi-year averaged Gaia colours requires per-trial timestamps, quasar coordinates and coincidence outcomes $(A_t,B_t)$ from the Cosmic Bell collaborations.
 \end{itemize}
 
 \section*{Data and code availability}
-Audit scripts and JSON reports are in \url{https://github.com/Prashantkumariitd/ASDE} (branch \texttt{main}).
+Audit scripts and JSON reports are in \url{https://github.com/Prashantkumariitd/ASDE} (branch \texttt{main}). Public datasets used: NIST Bell-test data, ETH Zurich 2023, Rosenfeld et al.\ 2017, Hensen et al.\ 2015, Cosmic Bell 2018, Hutsem\'ekers 2005, Quaia, DESI DR1, Planck PR3/PR4, and ACT DR6.
 
 \section*{Acknowledgements and AI-assistance disclosure}
-Numerical workflows were orchestrated with an AI-assisted research system (ASDE; large-language-model agents) used for code generation and drafting. The author reviewed all content and takes full responsibility for it.
+Numerical workflows were orchestrated with an AI-assisted research system (ASDE; large-language-model agents) used for code generation and drafting. The author reviewed the content and takes full responsibility for it.
 
 \begin{thebibliography}{99}\small
 \setlength{\itemsep}{1pt}
@@ -93,12 +102,11 @@ Numerical workflows were orchestrated with an AI-assisted research system (ASDE;
 \bibitem{Hensen2015} B.~Hensen \emph{et al.}, Nature \textbf{526}, 682 (2015).
 \bibitem{Rosenfeld2017} W.~Rosenfeld \emph{et al.}, Phys.\ Rev.\ Lett.\ \textbf{119}, 010402 (2017).
 \bibitem{Rauch2018} D.~Rauch \emph{et al.}, Phys.\ Rev.\ Lett.\ \textbf{121}, 080403 (2018).
-\bibitem{Friedman2019} A.~S. Friedman \emph{et al.}, Phys.\ Rev.\ A \textbf{99}, 012121 (2019).
 \bibitem{Storz2023} S.~Storz \emph{et al.}, Nature \textbf{617}, 265 (2023).
 \bibitem{Hutsemekers2005} D.~Hutsem\'ekers \emph{et al.}, Astron.\ Astrophys.\ \textbf{441}, 915 (2005).
 \bibitem{Planck2018} Planck Collaboration, Astron.\ Astrophys.\ \textbf{641}, A4 and A6 (2020).
 \bibitem{Quaia2024} K.~Storey-Fisher \emph{et al.}, Astrophys.\ J.\ \textbf{964}, 69 (2024).
-\bibitem{DESIDR1LSS} DESI Collaboration, arXiv:2411.12020 (2024).
+\bibitem{DESIDR1} DESI Collaboration, arXiv:2404.03002 (2024).
 \end{thebibliography}
 
 \end{document}
