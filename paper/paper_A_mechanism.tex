@@ -100,7 +100,44 @@ Simulation & Cont.\ RMS & CHSH $|S|$ \\
 \section{True causal-past symplectic Klein--Gordon (\phys{38})}
 To eliminate phenomenological $(a,b)$ insertion in \phys{36B}/\phys{37}, \phys{38} evolves $(\Ef_1,\Ef_2)$ via energy-conserving Velocity-Verlet Klein--Gordon dynamics ($|\Delta H/H|=1.23\times10^{-3}$, zero damping/noise) from $t=0$ to $t_S=1.0$ and $t_M=2.0$ ($2{,}500$ events). The source $S$ weights $\lam$ using only local fields at $(0,t_S)$, while Alice and Bob read forward-propagated phases at $(\pm d_{\mathrm{sep}},t_M)$. This yields $\NS_{\max}\le5.55\times10^{-17}$ and natural causal decay with separation: $\CHSH=2.79945$ ($d_{\mathrm{sep}}=0.5$) $\to2.34895$ ($1.0$) $\to2.03106$ ($2.0$) $\to1.88317$ ($4.0$).
 
-\input{paper_A_addendum_information_cost}
+% =====================================================================
+\section{Information cost and structure of frozen local mechanisms (planar toy)}
+\label{sec:infocost}
+
+The simulations above fix the dynamics and ask whether the resulting correlations are quantum-like. This section asks the converse, model-independent question: \emph{how much dependence between settings and the hidden variable does any frozen, local, conditionally independent mechanism need}, and what structure must it have? The answer gives a target for the field dynamics. It is a planar, discretised toy, and the optimiser is local, so all costs below are upper bounds on the true minimum.
+
+\paragraph{Setup.} The hidden variable is an angle $\psi\in S^1$ on $M=144$ bins. Each party has $N$ measurement angles $\alpha_i=\beta_i=i\cdot180^\circ/N$. Responses are fixed and deterministic: $A=-\mathrm{sgn}\cos(\psi-\alpha)$, $B=+\mathrm{sgn}\cos(\psi-\beta)$ (outcome $+1$ for $A$ when $\cos<0$). The joint law is product-form,
+\begin{equation}
+P(\alpha,\beta,\psi)\;\propto\;f(\alpha,\psi)\,g(\beta,\psi)\,w(\psi),
+\end{equation}
+so that Alice's and Bob's setting generators are \emph{conditionally independent given $\psi$} (local RNGs), with $P(\alpha,\beta)$ constrained to be uniform ($\max|P-1/N^2|<10^{-3}$). The target is $E(\alpha,\beta)=-\cos(\alpha-\beta)$ for all $N^2$ angle pairs simultaneously, to $\max|E-E_{\mathrm{QM}}|<2\times10^{-3}$. We minimise $I(\alpha,\beta;\psi)$ by a penalty method (constraint weight raised from $10^{1}$ to $10^{6}$, L-BFGS, four random starts, one seed).
+
+\paragraph{Baselines (validation of the linear programmes).} For two settings per party, the best measurement-independent local model misses the singlet table by a worst-case probability error $(2\sqrt2-2)/16=0.051777$, which our LP reproduces. With four fixed responses on a $\psi$ grid and exact reproduction required, the minimum of the maximal pairwise total-variation distance between $P(\psi|x,y)$ is $0.138071=(\sqrt2-1)/3$, reproducing the finite-model benchmark of Phase~5.1.
+
+\begin{table}[t]
+\centering
+\small
+\renewcommand{\arraystretch}{1.1}
+\begin{tabularx}{\textwidth}{@{}c c c >{\centering\arraybackslash}X c c@{}}
+\toprule
+$N$ & $I(\alpha,\beta;\psi)$ (bits) & $\max|E-E_{\mathrm{QM}}|$ & Guess accuracy of a setting from $\psi$ (Alice / Bob; chance) & pair (chance) & Full encoding (bits) \\
+\midrule
+4  & $0.128$ & $<10^{-5}$ & $0.300\,/\,0.303$ (0.250) & $0.088$ ($0.0625$) & $4.00$ \\
+8  & $0.178$ & $<10^{-5}$ & $0.199\,/\,0.145$ (0.125) & $0.029$ ($0.0156$) & $6.00$ \\
+12 & $0.189$ & $<10^{-5}$ & not analysed & not analysed & $7.17$ \\
+\bottomrule
+\end{tabularx}
+\caption{Minimum dependence found for a frozen product-form mechanism reproducing $-\cos(\alpha-\beta)$ on all $N^2$ angle pairs. Local-optimiser upper bounds; accuracies computed from the stored $N=4,8$ solutions.}
+\label{tab:infocost}
+\end{table}
+
+\paragraph{Result 1: the cost is small and grows slowly.} Table~\ref{tab:infocost} shows $0.13$--$0.19$~bits, against $4$--$7$~bits for full encoding of the settings in $\psi$. A setting can be guessed from $\psi$ only slightly above chance, so the mechanism does \emph{not} require the source to predict the settings; this contrasts with the $>99\%$ predictability found for the Hall-density source construction of Section~\ref{sec:noise} and shows that figure is a property of that construction, not a general requirement. Three points do not establish saturation of the cost with $N$.
+
+\paragraph{Result 2: the dependence is spin-2.} The Fourier content of $P(\alpha|\psi)$ and $P(\beta|\psi)$ in the stored solutions is dominated by the second harmonic ($69\%$ and $74\%$ of the modulation energy at $N=4$; $89\%$ and $69\%$ at $N=8$), with $\lesssim2\%$ in the first harmonic. Consistently, restricting $P(x|\psi)$ and $P(y|\psi)$ to first-harmonic (vector) coupling gives exactly the measurement-independent error $0.05178$, i.e.\ no improvement, while two harmonics suffice for exact reproduction on the CHSH-optimal four-angle set. For that set the solution is $P(x{=}1|\psi)=\tfrac12-0.0982\cos2\psi$, $P(y{=}1|\psi)=\tfrac12-0.2519\sin2\psi$ with uniform $\psi$ ($I(XY;\psi)=0.109$~bits, error $<10^{-15}$; Monte-Carlo check $\CHSH=2.8288$ with $2\times10^{7}$ samples). Because the four correlators collapse by symmetry to about two independent equations, two amplitudes can always solve them; the solution is not predictive, and with four fitted parameters the same family fails on less symmetric angle sets (best error $\approx0.03$ for $(0^\circ,60^\circ),(20^\circ,80^\circ)$ and $(0^\circ,30^\circ),(15^\circ,45^\circ)$). The robust conclusion is therefore the negative one: \emph{vector (spin-1) couplings are useless}, and a viable field dynamics must couple the setting generators to a tensor (spin-2) component of the source field.
+
+\paragraph{Result 3: a frozen low-parameter mechanism fails the rotation test.} A concrete spin-2 realisation reads the quadrupole components $s_1^2-s_2^2$ and $2s_1s_2$ of a 2D Gaussian source vector through noisy thresholds (two gains, $0.0928$ and $0.4950$) and reproduces the singlet table exactly at the tuned angles with $P(x,y)=1/4$. With the gains frozen and \emph{all} detector angles rotated by $\delta$ (the singlet table is rotation-invariant), the CHSH value falls from $2.829$ at $\delta=0$ to $2.730$ ($15^\circ$), $2.474$ ($30^\circ$), $2.093$ ($45^\circ$), $1.616$ ($60^\circ$) and $0.985$ ($90^\circ$), with period $180^\circ$. Moving only Bob's pair by $\epsilon=\pm30^\circ$ gives $2.801$ where quantum mechanics gives $2.450$. A source field fixed in an inertial frame would therefore imply a large sidereal modulation of the CHSH value, which is not observed; a field that co-rotates with the detectors makes the couplings depend on the detector geometry. A viable mechanism must either derive this alignment or pass the same sweep without retuning. We propose this frozen angle sweep as an acceptance test for any candidate dynamics.
+
+\paragraph{Limitations.} Planar hidden variable; discretised angles and bins; local optimisation from random starts with one seed ($N=12$ not analysed further); responses fixed to Hall's form; no spatial or relativistic dynamics. The numbers are an existence statement and a design target, not a derivation of $f$ and $g$ from a field theory.
 
 % =====================================================================
 \section{Limitations and open theoretical gaps}
