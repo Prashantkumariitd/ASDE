@@ -38,29 +38,19 @@
 
 \begin{abstract}
 \noindent
-We ask whether a local, relativistically causal, measurement-dependent hidden-variable field in the shared past of source and detectors can approximate quantum singlet correlations across continuous measurement angles while respecting setting--setting independence. Using 1+1D and 3+1D Klein--Gordon simulations, forward Langevin dynamics on $S^2$, and planar information-cost optimisation, we find:
-(i)~a single-mode Gaussian common cause forces $I(X;Y)\ge 6.75\times10^{-3}$~bits;
-(ii)~a two-mode $U(1)$ Mexican-hat Goldstone field ($\lambda_{\MH}=20$--$50$) removes $I(X;Y)$, stabilises radial blow-up, and approximates $-\cos\Delta\theta$ to $3.65\%$--$4.28\%$ RMS in 3+1D ($\CHSH=2.70821$--$2.81801$);
-(iii)~a causal-past symplectic Klein--Gordon model (\phys{38}) with zero future-setting insertion achieves $\CHSH=2.79945$ at $d_{\mathrm{sep}}=0.5$ ($\NS_{\max}\le 5.55\times10^{-17}$) and decays naturally to $1.88317$ at $d_{\mathrm{sep}}=4.0$; and
-(iv)~a model-independent planar product-form audit shows that $0.13$--$0.19$~bits of spin-2 (tensor) dependence suffice, whereas spin-1 (vector) couplings yield zero improvement.
-Crucially, we document key limitations: high source--setting predictability ($r_{SX}=0.99355$) in the Hall-source construction degrades from $\CHSH=2.5951$ to $2.2464$ under $\sigma_{\mathrm{RNG}}=0.25$ noise, couplings $g_1\ge2.4$ overshoot Tsirelson's bound, and frozen spin-2 thresholds fail global detector-angle rotation sweeps.
+We investigate whether a local, relativistically causal, measurement-dependent hidden-variable field in the shared causal past of source and detectors can approximate quantum singlet correlations across continuous measurement angles while preserving setting--setting independence. Using 1+1D and 3+1D Klein--Gordon field simulations, forward Langevin dynamics on $S^2$, and planar information-cost optimisation, we establish four main results. First, a single-mode Gaussian common cause induces setting--setting mutual information $I(X;Y)\ge 6.75\times10^{-3}$~bits. Second, a two-mode $U(1)$ Mexican-hat Goldstone field removes $I(X;Y)$, suppresses radial blow-up, and approximates $-\cos\Delta\theta$ to $3.7\%$--$4.3\%$ RMS error in 3+1D ($\CHSH=2.71$--$2.82$ at tuned coupling, with Tsirelson overshoot for $g_1\ge2.4$). Third, a purely causal-past symplectic Klein--Gordon evolution without future-setting insertion reaches $\CHSH\approx2.80$ at short separation ($d_{\mathrm{sep}}=0.5$), but fails to preserve entanglement across distance ($\CHSH\to1.88$ at $d_{\mathrm{sep}}=4.0$), is sensitive to time-step and angular-binning choices, and drops to classical correlations ($\CHSH\le1.98$) under 3+1D $1/r$ wave dilution. Fourth, a model-independent planar product-form analysis shows that $0.13$--$0.19$~bits of spin-2 (tensor) dependence suffice across $N=4$--$12$ angles, whereas spin-1 (vector) couplings yield no improvement over measurement-independent bounds. We also document structural obstructions: Hall-source constructions degrade rapidly under injected local RNG noise, and frozen spin-2 models fail global detector-rotation sweeps.
 \end{abstract}
 
 % =====================================================================
 \section{Introduction and scope}
-Bell's theorem~\cite{Bell1964,CHSH1969} excludes local hidden-variable models that satisfy measurement independence, $P(\lambda\mid x,y)=P(\lambda)$. Relaxing measurement independence through a common cause $\Omega$ in the shared causal past $J^-(S)\cap J^-(X)\cap J^-(Y)$ remains logically open~\cite{Hall2010,HallBranciard2020,HossenfelderPalmer2020,tHooft2016,BarrettGisin2011,Putz2014,Degorre2005,Friedman2019}, but requires an explicit relativistic field dynamics that avoids per-angle optimisation, preserves no-signalling, and avoids fine-tuning~\cite{WoodSpekkens2015}. We report the theoretical and simulation track (\phys{09-08} to \phys{38}) together with a model-independent planar information-cost audit. Across the relativistic models tested here, singlet correlations are reproduced only approximately ($3.65\%$--$4.28\%$ RMS error at tuned coupling, with post-quantum overshoot for $g_1\ge 2.4$), and the purely causal-past symplectic variants exhibit structural failures under distance scaling and 3+1D wave dilution.
+Bell's theorem~\cite{Bell1964,CHSH1969,Brunner2014} excludes local hidden-variable models that satisfy measurement independence, $P(\lambda\mid x,y)=P(\lambda)$, a conclusion reinforced by loophole-free laboratory and cosmic-photon experiments~\cite{Aspect1982,Weihs1998,Giustina2015,Handsteiner2017}. Relaxing measurement independence through a common cause $\Omega$ in the shared causal past $J^-(S)\cap J^-(X)\cap J^-(Y)$ remains logically open~\cite{Hall2010,HallBranciard2020,HossenfelderPalmer2020,tHooft2016,BarrettGisin2011,Putz2014,Degorre2005,Friedman2019}, but requires an explicit relativistic field dynamics that avoids per-angle optimisation, preserves no-signalling, and avoids fine-tuning~\cite{WoodSpekkens2015}. Here we report a systematic numerical and analytical study of causal-past field models alongside a model-independent planar information-cost analysis. Across the relativistic models tested, singlet correlations are reproduced only approximately ($3.7\%$--$4.3\%$ RMS error at tuned coupling, with post-quantum overshoot for $g_1\ge 2.4$), and the purely causal-past symplectic variants exhibit structural failures under distance scaling and 3+1D wave dilution.
 
 % =====================================================================
 \section{Causal-cone obstructions and setting predictability}
 \label{sec:noise}
-In a 1+1D Lorentz-invariant causal-cone embedding (\phys{10}--\phys{12}), a single shared scalar field forces $I(X;Y)\ge 6.75\times10^{-3}$~bits. Earlier explorations (\phys{05}--\phys{08}) likewise showed that stochastic local strategies (\phys{07}) suffer out-of-sample no-signalling violations and single-field 1+1D $\phi^4$ dynamics (\phys{08}) remain constrained. Introducing two independent fields $(\Ef_1,\Ef_2)\in\mathbb R^2$ (spanning the equatorial $S^1\subset S^2$ submanifold) eliminates $I(X;Y)=0$, yet fixed rotationally invariant detector laws on uniform $\lam\in S^2$ remain classically bounded ($\CHSH=1.95172\le2$, \phys{16}). Using the 2-parameter $SO(3)$-invariant source potential (\phys{17}--\phys{27}), causal-past emission reaches $\CHSH=2.408$ compared against $\CHSH=2.8284$ ($1.2\%$ continuous RMS) in the ideal equilibrium limit.
+In a 1+1D Lorentz-invariant causal-cone embedding, a single shared scalar field forces $I(X;Y)\ge 6.75\times10^{-3}$~bits. Earlier finite-model explorations likewise showed that stochastic local strategies suffer out-of-sample no-signalling violations and single-field 1+1D $\phi^4$ dynamics remain constrained. Introducing two independent fields $(\Ef_1,\Ef_2)\in\mathbb R^2$ (spanning the equatorial $S^1\subset S^2$ submanifold) eliminates setting--setting mutual information ($I(X;Y)=0$), yet fixed rotationally invariant detector laws on uniform $\lam\in S^2$ remain classically bounded ($\CHSH=1.95\le2$). Using a two-parameter $SO(3)$-invariant source potential, causal-past emission reaches $\CHSH=2.41$ compared against $\CHSH=2.828$ ($1.2\%$ continuous RMS) in the ideal equilibrium limit.
 
-To generate local settings without retrocausality, Alice and Bob read their binary settings $X,Y\in\{0,1\}$ from the local field phases $\theta_A=\arg(\Ef_1(x_A,t_M))$ and $\theta_B=\arg(\Ef_2(x_B,t_M))$ within $0.45\,\mathrm{rad}$ canonical windows. In the predictability-threshold audit (\phys{18}--\phys{19}), varying the correlation length $\ell_0\in[0.5,16.0]$ and additive RNG noise $\sigma_{\mathrm{RNG}}\in[0.0,1.0]$ reveals a strict trade-off:
-\begin{itemize}
-\item At $\ell_0=16.0$ and $\sigma_{\mathrm{RNG}}=0$, source--setting predictability reaches $r_{SX}=0.99355$ with $\CHSH=2.59510$ ($5.47\%$ RMS).
-\item Adding moderate local RNG noise ($\sigma_{\mathrm{RNG}}=0.25$) drops predictability to $r_{SX}=0.96392$ and degrades $\CHSH$ to $2.24635$ ($10.23\%$ RMS); at $\ell_0=0.5$, $\CHSH$ remains near the classical boundary ($2.0004$--$2.0647$).
-\end{itemize}
-Thus, Hall-density causal-past constructions are highly sensitive to genuine local RNG entropy.
+To generate local settings without retrocausality, Alice and Bob read their binary settings $X,Y\in\{0,1\}$ from the local field phases $\theta_A=\arg(\Ef_1(x_A,t_M))$ and $\theta_B=\arg(\Ef_2(x_B,t_M))$ within $0.45\,\mathrm{rad}$ canonical windows. Varying the correlation length $\ell_0\in[0.5,16.0]$ and additive RNG noise $\sigma_{\mathrm{RNG}}\in[0.0,1.0]$ reveals a strict trade-off: at $\ell_0=16.0$ and $\sigma_{\mathrm{RNG}}=0$, source--setting predictability reaches $r_{SX}=0.994$ with $\CHSH=2.60$ ($5.5\%$ RMS), whereas adding moderate local RNG noise ($\sigma_{\mathrm{RNG}}=0.25$) drops predictability to $r_{SX}=0.964$ and degrades $\CHSH$ to $2.25$ ($10.2\%$ RMS). At short correlation length ($\ell_0=0.5$), $\CHSH$ remains near the classical boundary ($2.00$--$2.06$). Thus, Hall-density causal-past constructions are highly sensitive to genuine local RNG entropy.
 
 % =====================================================================
 \section{3+1D Mexican-hat Goldstone PDE and forward Langevin SDE}
@@ -69,7 +59,7 @@ We evolve two independent two-component fields $\Ef_1,\Ef_2\in\mathbb R^2$ gover
 \partial_t^2\Ef_a-\nabla^2\Ef_a+\lambda_{\MH}\bigl(\lVert\Ef_a\rVert^2-1\bigr)\Ef_a=0,\qquad a\in\{1,2\}.
 \label{eq:kg}
 \end{equation}
-Unstabilised Gaussian amplitudes ($\lambda_{\MH}=0$) suffer fourth-power Boltzmann blow-up ($\CHSH=3.996$, \phys{29}--\phys{30}). At $\lambda_{\MH}=20$--$50$ the radial mode stabilises onto $S^1$. At the source $S$, an initially uniform spin $\lam_0\in S^2$ evolves forward in time under the parity-symmetric tangent-plane Langevin SDE
+Unstabilised Gaussian amplitudes ($\lambda_{\MH}=0$) suffer fourth-power Boltzmann blow-up ($\CHSH\approx4.00$). At $\lambda_{\MH}=20$--$50$ the radial mode stabilises onto $S^1$. At the source $S$, an initially uniform spin $\lam_0\in S^2$ evolves forward in time under the parity-symmetric tangent-plane Langevin SDE
 \begin{equation}
 d\lam=-\nabla_{S^2}V(\lam;\Ef_1,\Ef_2)\,dt+\sqrt2\,d\mathbf{W}_{S^2},
 \label{eq:sde}
@@ -93,13 +83,13 @@ Simulation & Cont.\ RMS & CHSH $|S|$ \\
 3+1D algebraic mediator ($\alpha_1=0.5,\ \alpha_2=4.4$) & $0.03688$ & $2.81424$ \\
 \bottomrule
 \end{tabularx}
-\caption{Relativistic PDE, forward Langevin SDE and 3+1D reweighting approximations (\phys{31C}--\phys{37}). For symmetric $2\times2$ binary tables, NPA $Q_1$ feasibility reduces to $|S|\le2\sqrt2\simeq2.82843$ and is not an independent discriminator.}
+\caption{Relativistic PDE, forward Langevin SDE and 3+1D reweighting approximations. For symmetric $2\times2$ binary tables, NPA level-$1$ ($Q_1$) feasibility~\cite{NPA2007} reduces to $|S|\le2\sqrt2\simeq2.828$ and is not an independent discriminator.}
 \label{tab:sims}
 \end{table}
 
 % =====================================================================
-\section{True causal-past symplectic Klein--Gordon (\phys{38})}
-To eliminate phenomenological $(a,b)$ insertion in \phys{36B}/\phys{37}, \phys{38} evolves $(\Ef_1,\Ef_2)$ via energy-conserving Velocity-Verlet Klein--Gordon dynamics ($|\Delta H/H|=1.23\times10^{-3}$, zero damping/noise) from $t=0$ to $t_S=1.0$ and $t_M=2.0$ ($2{,}500$ events). The source $S$ weights $\lam$ using only local fields at $(0,t_S)$, while Alice and Bob read forward-propagated phases at $(\pm d_{\mathrm{sep}},t_M)$. The baseline run (\texttt{dt}=0.05) yields a construction-consistent no-signalling residual $\NS_{\max}\le5.55\times10^{-17}$ (guaranteed by the local readout structure up to floating-point rounding), but fails to maintain quantum mechanics' distance-independent singlet violation, decaying with separation as $\CHSH=2.79945$ ($d_{\mathrm{sep}}=0.5$) $\to2.34895$ ($1.0$) $\to2.03106$ ($2.0$) $\to1.88317$ ($4.0$) (Figure~\ref{fig:phys38_rot}). An independent $5$-seed, grid-refinement, and bin-width audit at $d_{\mathrm{sep}}=0.5$ ($\mathrm{dt}=0.025$) obtains $\CHSH=2.10217\pm0.05306$ ($\NS_{\max}\le1.67\times10^{-16}$) at $dx=0.10$, $\CHSH=2.24168$ ($\NS_{\max}=5.55\times10^{-17}$) at $dx=0.05$, and $\CHSH=1.94885$ ($\le2$, $N_{\mathrm{bin}}=140$) when tightening the setting window from $0.45$ to $0.25\,\mathrm{rad}$, demonstrating substantial sensitivity to time-step and angular-binning choices. Extending the same symplectic Klein--Gordon dynamics to full 3+1D ($16^3$ lattice, $L=12.0$, $dx=0.75$, $dt=0.05$, $1{,}200$ events) yields classical correlations across all tested separations ($\CHSH=1.98121$ at $d_{\mathrm{sep}}=0.75$, $1.86841$ at $1.50$, and $1.94093$ at $3.00$, with $\NS_{\max}\le1.11\times10^{-16}$), showing that 3+1D $1/r$ wave dilution suppresses causal-past phase coherence unless countered by cosmological expansion or a propagating mediator.
+\section{Causal-past symplectic Klein--Gordon evolution}
+To eliminate phenomenological $(a,b)$ insertion in the 3+1D reweighting models, we evolve $(\Ef_1,\Ef_2)$ via energy-conserving Velocity-Verlet Klein--Gordon dynamics ($|\Delta H/H|=1.2\times10^{-3}$, zero damping or noise) from $t=0$ to $t_S=1.0$ and $t_M=2.0$ ($2{,}500$ events). The source $S$ weights $\lam$ using only local fields at $(0,t_S)$, while Alice and Bob read forward-propagated phases at $(\pm d_{\mathrm{sep}},t_M)$. The baseline run ($\Delta t=0.05$) yields a construction-consistent no-signalling residual $\NS_{\max}\le5.6\times10^{-17}$ (guaranteed by the local readout structure up to floating-point rounding), but fails to maintain quantum mechanics' distance-independent singlet violation, decaying with separation as $\CHSH=2.80$ ($d_{\mathrm{sep}}=0.5$) $\to2.35$ ($1.0$) $\to2.03$ ($2.0$) $\to1.88$ ($4.0$) (Figure~\ref{fig:phys38_rot}). An independent $5$-seed, grid-refinement, and bin-width check at $d_{\mathrm{sep}}=0.5$ ($\Delta t=0.025$) obtains $\CHSH=2.10\pm0.05$ at $dx=0.10$, $\CHSH=2.24$ at $dx=0.05$, and $\CHSH=1.95$ ($\le2$, $N_{\mathrm{bin}}=140$) when tightening the setting window from $0.45$ to $0.25\,\mathrm{rad}$, demonstrating substantial sensitivity to time-step and angular-binning choices. Extending the same symplectic Klein--Gordon dynamics to full 3+1D ($16^3$ lattice, $L=12.0$, $dx=0.75$, $\Delta t=0.05$, $1{,}200$ events) yields classical correlations across all tested separations ($\CHSH=1.98$ at $d_{\mathrm{sep}}=0.75$, $1.87$ at $1.50$, and $1.94$ at $3.00$, with $\NS_{\max}\le1.1\times10^{-16}$), showing that 3+1D $1/r$ wave dilution suppresses causal-past phase coherence unless countered by cosmological expansion or a propagating mediator.
 
 \begin{figure}[t]
 \centering
@@ -150,13 +140,13 @@ $N$ & $I(\alpha,\beta;\psi)$ (bits) & $\max|E-E_{\mathrm{QM}}|$ & Guess accuracy
 % =====================================================================
 \section{Limitations and open theoretical gaps}
 \begin{enumerate}
-\item \textbf{Approximate, tuned reproduction.} The 3+1D models approximate $-\cos\Delta\theta$ to $3.65\%$--$4.28\%$ RMS rather than exact QM reproduction; coupling $g_1$ is tuned to $[2.0,2.3]$, and $g_1\ge2.4$ overshoots Tsirelson's bound ($|S|>2\sqrt2$).
-\item \textbf{Missing covariant mediator.} \phys{37} uses an algebraic auxiliary field $\mathcal L_{\mathrm{med}}=\chi\,[\alpha_1 u+\alpha_2(\Ef_1\!\cdot\!\Ef_2)]-\tfrac12\chi^2$ without a propagating $\partial_\mu\chi\,\partial^\mu\chi$ kinetic term.
-\item \textbf{RNG noise sensitivity.} Hall-source causal-past models degrade rapidly under injected local RNG noise (\phys{18}--\phys{19}).
+\item \textbf{Approximate, tuned reproduction.} The 3+1D models approximate $-\cos\Delta\theta$ to $3.7\%$--$4.3\%$ RMS rather than exact QM reproduction; coupling $g_1$ is tuned to $[2.0,2.3]$, and $g_1\ge2.4$ overshoots Tsirelson's bound ($|S|>2\sqrt2$).
+\item \textbf{Missing covariant mediator.} The auxiliary-mediator model uses an algebraic field $\mathcal L_{\mathrm{med}}=\chi\,[\alpha_1 u+\alpha_2(\Ef_1\!\cdot\!\Ef_2)]-\tfrac12\chi^2$ without a propagating $\partial_\mu\chi\,\partial^\mu\chi$ kinetic term.
+\item \textbf{RNG noise sensitivity.} Hall-source causal-past models degrade rapidly under injected local RNG noise.
 \end{enumerate}
 
 \section*{Data and code availability}
-Simulation code, JSON checkpoints and notebooks are in \url{https://github.com/Prashantkumariitd/ASDE} (branch \texttt{main}).
+Simulation code (indexed as \texttt{PHYS-05}--\texttt{PHYS-38} in the repository), JSON checkpoints, and notebooks are archived at \url{https://github.com/Prashantkumariitd/ASDE} (branch \texttt{main}).
 
 \section*{Acknowledgements and AI-assistance disclosure}
 Numerical workflows were orchestrated with an AI-assisted research system (ASDE; large-language-model agents) used for code generation and drafting. The author reviewed the content and takes full responsibility for it.
@@ -175,6 +165,12 @@ Numerical workflows were orchestrated with an AI-assisted research system (ASDE;
 \bibitem{tHooft2016} G.~'t~Hooft, \emph{The Cellular Automaton Interpretation of Quantum Mechanics} (Springer, 2016).
 \bibitem{WoodSpekkens2015} C.~J. Wood and R.~W. Spekkens, New J.\ Phys.\ \textbf{17}, 033002 (2015).
 \bibitem{Tsirelson1980} B.~S. Cirel'son, Lett.\ Math.\ Phys.\ \textbf{4}, 93 (1980).
+\bibitem{Brunner2014} N.~Brunner, D.~Cavalcanti, S.~Pironio, V.~Scarani, and S.~Wehner, Rev.\ Mod.\ Phys.\ \textbf{86}, 419 (2014).
+\bibitem{Aspect1982} A.~Aspect, J.~Dalibard, and G.~Roger, Phys.\ Rev.\ Lett.\ \textbf{49}, 1804 (1982).
+\bibitem{Weihs1998} G.~Weihs, T.~Jennewein, C.~Simon, H.~Weinfurter, and A.~Zeilinger, Phys.\ Rev.\ Lett.\ \textbf{81}, 5039 (1998).
+\bibitem{Giustina2015} M.~Giustina \emph{et al.}, Phys.\ Rev.\ Lett.\ \textbf{115}, 250401 (2015).
+\bibitem{Handsteiner2017} J.~Handsteiner \emph{et al.}, Phys.\ Rev.\ Lett.\ \textbf{118}, 060401 (2017).
+\bibitem{NPA2007} M.~Navascu\'es, S.~Pironio, and A.~Ac\'in, Phys.\ Rev.\ Lett.\ \textbf{98}, 010401 (2007).
 \end{thebibliography}
 
 \end{document}
