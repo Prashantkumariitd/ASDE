@@ -2,6 +2,7 @@
 \usepackage[margin=0.75in]{geometry}
 \usepackage{amsmath,amssymb}
 \usepackage{booktabs}
+\usepackage{tabularx,array}
 \usepackage{hyperref}
 
 \title{Causal-Past Goldstone Field Dynamics for Bell Correlations:\\
@@ -20,6 +21,7 @@ We investigate whether a local, relativistically causal, measurement-dependent h
 Bell's theorem excludes local hidden-variable models satisfying measurement independence, $P(\lambda\mid x,y)=P(\lambda)$. Relaxing measurement independence via a common cause in the shared causal past $J^-(S)\cap J^-(X)\cap J^-(Y)$ remains logically open, but requires an explicit relativistic field dynamics that avoids per-angle optimization, preserves no-signalling, and respects setting-independence bounds. Here we report the theoretical and numerical progression (\texttt{PHYS-09-08} through \texttt{PHYS-38}) within the Autonomous Scientific Discovery Engine (ASDE), foregrounding both working causal approximations and their failure modes.
 
 \section{Causal-Cone Obstructions and Setting Predictability}
+\label{sec:noise}
 In a 1+1D Lorentz-invariant causal-cone embedding (\texttt{PHYS-10}--\texttt{12}), a single shared scalar field forces $I(X;Y)\ge 6.75\times 10^{-3}$~bits. Introducing two independent fields $(\mathbf{E}_1,\mathbf{E}_2)\in\mathbb{R}^2$ (spanning the equatorial $S^1\subset S^2$ submanifold) eliminates $I(X;Y)=0$, yet fixed rotationally invariant detector laws on uniform $\boldsymbol{\lambda}\in S^2$ remain classically bounded ($\mathrm{CHSH}=1.95172\le 2$, \texttt{PHYS-16}). Using the 2-parameter $SO(3)$-invariant source potential (\texttt{PHYS-17}--\texttt{27}), causal-past emission reaches $\mathrm{CHSH}=2.408$ compared against $\mathrm{CHSH}=2.8284$ ($1.2\%$ continuous RMS) in the ideal equilibrium limit.
 
 To generate local settings without retrocausality, Alice and Bob read their binary settings $X,Y\in\{0,1\}$ from the local field phases $\theta_A=\arg(\mathbf{E}_1(x_A,t_M))$ and $\theta_B=\arg(\mathbf{E}_2(x_B,t_M))$ (within $0.45\,\mathrm{rad}$ canonical windows). In the predictability-threshold audit (\texttt{PHYS-18/19}), varying the correlation length $\ell_0\in[0.5,16.0]$ and additive RNG noise $\sigma_{\mathrm{RNG}}\in[0.0,1.0]$ reveals a strict trade-off:
@@ -61,6 +63,8 @@ Simulation & Cont. RMS & CHSH $|S|$ \\
 
 \section{True Causal-Past Symplectic Klein--Gordon (\texttt{PHYS-38})}
 To eliminate phenomenological $(a,b)$ insertion in \texttt{PHYS-36B/37}, \texttt{PHYS-38} evolves $(\mathbf{E}_1,\mathbf{E}_2)$ via energy-conserving Velocity-Verlet Klein--Gordon dynamics ($|\Delta H/H|=1.23\times 10^{-3}$, zero damping/noise) from $t=0$ to $t_S=1.0$ and $t_M=2.0$ ($2{,}500$ events). The source $S$ weights $\boldsymbol{\lambda}$ using only local fields at $(0,t_S)$, while Alice and Bob read forward-propagated phases at $(\pm d_{\mathrm{sep}},t_M)$. This yields $\mathrm{NS}_{\max}\le 5.55\times 10^{-17}$ and natural causal decay with separation: $\mathrm{CHSH}=2.79945$ ($d_{\mathrm{sep}}=0.5$) $\to 2.34895$ ($1.0$) $\to 2.03106$ ($2.0$) $\to 1.88317$ ($4.0$).
+
+\input{paper_A_addendum_information_cost}
 
 \section{Limitations and Open Theoretical Gaps}
 \begin{enumerate}
