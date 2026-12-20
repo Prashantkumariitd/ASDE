@@ -7,6 +7,7 @@
 \usepackage[margin=1in]{geometry}
 \usepackage{amsmath,amssymb}
 \usepackage{booktabs,array,tabularx}
+\usepackage{graphicx}
 \usepackage{microtype}
 \usepackage{enumitem}
 \usepackage[font=small,labelfont=bf,justification=justified]{caption}
@@ -23,8 +24,8 @@
 \newcommand{\MDE}{\mathrm{MDE}}
 
 % ---------- title ----------
-\title{Cross-Platform Empirical Bounds on Measurement-Dependent Correlations:\\[2pt]
-\large NIST, ETH Zurich, Rosenfeld, Hensen, Cosmic Bell, DESI DR1, and Planck $\times$ Quaia}
+\title{Cross-Platform Empirical Constraints on Measurement-Dependent Correlations:\\[2pt]
+\large Laboratory Bell Tests and Cosmological Surveys}
 \author{Prashant Kumar}
 \date{December 2026}
 
@@ -68,6 +69,13 @@ ACT DR6.02 full-cov.\ TT+EE & $34+34$ bins & $\Delta C_\ell/C_\ell=-0.00195\pm0.
 \caption{Consolidated cross-platform audit summary with $95\%$~CL Minimum Detectable Effects ($\MDE=1.96\sigma$) and small-$N$ confidence intervals.}
 \label{tab:audits}
 \end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.92\textwidth]{figures/fig2_empirical_null_summary.png}
+\caption{Cross-platform $Z$-score summary across photonic, superconducting, atomic, and cosmic-sky null tests. All audited channels fall within the $\pm 1.96\sigma$ ($95\%$~CL) band once look-elsewhere correction is applied to DESI DR1 SGC ($p_{\mathrm{global}}\le 0.058$, corresponding to $|Z|\approx 1.89\sigma$).}
+\label{fig:nulls}
+\end{figure}
 
 % =====================================================================
 \section{Cosmic sky audits: Planck PR3/PR4 $\times$ Quaia, DESI DR1 and Cosmic Bell}

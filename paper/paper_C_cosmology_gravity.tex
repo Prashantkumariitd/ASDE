@@ -7,6 +7,7 @@
 \usepackage[margin=1in]{geometry}
 \usepackage{amsmath,amssymb}
 \usepackage{booktabs,array,tabularx}
+\usepackage{graphicx}
 \usepackage{microtype}
 \usepackage{enumitem}
 \usepackage[font=small,labelfont=bf,justification=justified]{caption}
@@ -27,8 +28,7 @@
 \newcommand{\MH}{\mathrm{MH}}
 
 % ---------- title ----------
-\title{Cosmological Phase Space, Dark-Goldstone $\Delta\Neff$,\\
-Fat-Fractal, and Symplectic Gravity Constraints on Superdeterminism}
+\title{Cosmological Phase-Space, Dark-Radiation, and Gravitational-Dephasing Constraints on Measurement-Dependent Hidden-Variable Models}
 \author{Prashant Kumar}
 \date{December 2026}
 
@@ -101,7 +101,14 @@ $0.0078$ & $0.9889$ & $0.514^\circ$  & $0.00078$ & $0.00177$ & Pass $0.1\%$ \\
 \label{tab:fractal}
 \end{table}
 
-Finally, replacing stochastic Di\'osi--Penrose collapse~\cite{Diosi1989,Penrose1996} with energy-conserving symplectic gravitational dephasing ($\omega_G=Gm^2/(\hbar R_0)$ at $R_0=0.54\times10^{-10}\,\mathrm{m}$~\cite{Donadi2021}) avoids Gran Sasso X-ray heating and predicts Bell collapse ($\phi_G>1.3916\,\mathrm{rad}$) at $\tau_{\mathrm{crit}}=1.19\,\mu\mathrm{s}$ for $m=10^{-14}\,\mathrm{kg}$ and $0.30\,\mu\mathrm{s}$ for BMV~\cite{Bose2017,Marletto2017} ($2\times10^{-14}\,\mathrm{kg}$).
+Finally, replacing stochastic Di\'osi--Penrose collapse~\cite{Diosi1989,Penrose1996} with energy-conserving symplectic gravitational dephasing ($\omega_G=Gm^2/(\hbar R_0)$ at $R_0=0.54\times10^{-10}\,\mathrm{m}$~\cite{Donadi2021}) avoids Gran Sasso X-ray heating and, assuming uniform gravitational phase jitter $\delta\phi\in[-\omega_G\tau_{\mathrm{exp}},+\omega_G\tau_{\mathrm{exp}}]$, yields visibility $V=|\sin(\omega_G\tau_{\mathrm{exp}})/(\omega_G\tau_{\mathrm{exp}})|$. This predicts a deterministic Bell collapse ($\phi_G>1.3916\,\mathrm{rad}$) at $\tau_{\mathrm{crit}}=1.19\,\mu\mathrm{s}$ for $m=10^{-14}\,\mathrm{kg}$ and $0.30\,\mu\mathrm{s}$ for BMV~\cite{Bose2017,Marletto2017} ($2\times10^{-14}\,\mathrm{kg}$) (Figure~\ref{fig:qg}).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.90\textwidth]{figures/fig3_qg_phase_diagram.png}
+\caption{Quantum--gravity--determinism phase diagram in the $(m,\tau_{\mathrm{exp}})$ plane at $R_0=0.54\times10^{-10}\,\mathrm{m}$. Fein et al.\ (2019) and Marinkovi\'c et al.\ (2018) lie in the quantum-coherent regime, whereas the proposed BMV test sits deep inside the deterministic collapse region.}
+\label{fig:qg}
+\end{figure}
 
 \section*{Data and code availability}
 Simulation scripts and JSON checkpoints are in \url{https://github.com/Prashantkumariitd/ASDE} (branch \texttt{main}).

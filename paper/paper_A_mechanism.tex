@@ -7,6 +7,7 @@
 \usepackage[margin=1in]{geometry}
 \usepackage{amsmath,amssymb}
 \usepackage{booktabs,array,tabularx}
+\usepackage{graphicx}
 \usepackage{microtype}
 \usepackage{enumitem}
 \usepackage[font=small,labelfont=bf,justification=justified]{caption}
@@ -28,7 +29,7 @@
 
 % ---------- title ----------
 \title{Causal-Past Goldstone Field Dynamics for Bell Correlations:\\[2pt]
-\large 3+1D Simulations, Predictability Limits, and Structural Obstructions}
+\large Relativistic Simulations, Information-Cost Bounds, and Structural Obstructions}
 \author{Prashant Kumar}
 \date{December 2026}
 
@@ -98,7 +99,14 @@ Simulation & Cont.\ RMS & CHSH $|S|$ \\
 
 % =====================================================================
 \section{True causal-past symplectic Klein--Gordon (\phys{38})}
-To eliminate phenomenological $(a,b)$ insertion in \phys{36B}/\phys{37}, \phys{38} evolves $(\Ef_1,\Ef_2)$ via energy-conserving Velocity-Verlet Klein--Gordon dynamics ($|\Delta H/H|=1.23\times10^{-3}$, zero damping/noise) from $t=0$ to $t_S=1.0$ and $t_M=2.0$ ($2{,}500$ events). The source $S$ weights $\lam$ using only local fields at $(0,t_S)$, while Alice and Bob read forward-propagated phases at $(\pm d_{\mathrm{sep}},t_M)$. This yields $\NS_{\max}\le5.55\times10^{-17}$ and natural causal decay with separation: $\CHSH=2.79945$ ($d_{\mathrm{sep}}=0.5$) $\to2.34895$ ($1.0$) $\to2.03106$ ($2.0$) $\to1.88317$ ($4.0$). This remains a single-pipeline computational result awaiting independent code, seed, and grid-convergence replication.
+To eliminate phenomenological $(a,b)$ insertion in \phys{36B}/\phys{37}, \phys{38} evolves $(\Ef_1,\Ef_2)$ via energy-conserving Velocity-Verlet Klein--Gordon dynamics ($|\Delta H/H|=1.23\times10^{-3}$, zero damping/noise) from $t=0$ to $t_S=1.0$ and $t_M=2.0$ ($2{,}500$ events). The source $S$ weights $\lam$ using only local fields at $(0,t_S)$, while Alice and Bob read forward-propagated phases at $(\pm d_{\mathrm{sep}},t_M)$. This yields $\NS_{\max}\le5.55\times10^{-17}$ and natural causal decay with separation: $\CHSH=2.79945$ ($d_{\mathrm{sep}}=0.5$) $\to2.34895$ ($1.0$) $\to2.03106$ ($2.0$) $\to1.88317$ ($4.0$) (Figure~\ref{fig:phys38_rot}). This remains a single-pipeline computational result awaiting independent code, seed, and grid-convergence replication.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig1_mechanism_decay_rotation.png}
+\caption{(a)~Separation-dependent decay of $\CHSH$ in the causal-past symplectic Klein--Gordon model (\phys{38}). (b)~Global detector-angle rotation sweep on the frozen spin-2 mechanism, demonstrating severe violation of rotational invariance ($\CHSH: 2.829 \to 0.985$).}
+\label{fig:phys38_rot}
+\end{figure}
 
 % =====================================================================
 \section{Information cost and structure of frozen local mechanisms (planar toy)}
